@@ -1,0 +1,595 @@
+---
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const { title = 'Custom Conveyor Systems | Overhead & Floor Conveyors | RSI', description = 'Industry-leading custom conveyor systems since 1961. Patented overhead & floor tow line conveyors for assembly, material handling & finishing. Get a quote today!' } = Astro.props;
+const currentPath = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="description" content={description} />
+		<link rel="icon" type="image/png" href="/cropped-logoz-small-1-1-180x180.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<script data-project="rhodesconveyors" data-source="multipage" src="https://analytics.vberkoz.com/track.js"></script>
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<a href="/" class="logo">
+				<img src="/rsi.png" alt="RSI Logo" />
+			</a>
+				<nav>
+					<a href="/" class:list={[{active: currentPath === '/'}]}>Home</a>
+					<div class="dropdown" class:list={[{active: currentPath.startsWith('/overhead-conveyors/') || currentPath.startsWith('/towline/') || currentPath === '/products' || currentPath === '/products/'}]}>
+						<a href="/products" class="dropbtn">Products</a>
+						<div class="dropdown-content">
+							<div class="dropdown-section">
+								<a href="/overhead-conveyors/" style="font-weight: 600; color: #003D7A; margin-bottom: 8px; display: block;">Overhead Conveyors</a>
+								<a href="/overhead-conveyors/rhodes-highline/" class:list={[{active: currentPath.startsWith('/overhead-conveyors/rhodes-highline/')}]}>Rhodes Highline</a>
+								<a href="/overhead-conveyors/power-free-i-beam/" class:list={[{active: currentPath.startsWith('/overhead-conveyors/power-free-i-beam/')}]}>Power & Free I-Beam</a>
+								<a href="/overhead-conveyors/monorail-enclosed-track/" class:list={[{active: currentPath.startsWith('/overhead-conveyors/monorail-enclosed-track/')}]}>Monorail Enclosed Track</a>
+							</div>
+							<div class="dropdown-section">
+								<a href="/towline/" style="font-weight: 600; color: #003D7A; margin-bottom: 8px; display: block;">Tow Cart Conveyors</a>
+								<a href="/towline/inline-tow-conveyor-system/" class:list={[{active: currentPath.startsWith('/towline/inline-tow-conveyor-system/')}]}>Inline Tow Conveyor System</a>
+								<a href="/towline/center-tow-cart-system/" class:list={[{active: currentPath.startsWith('/towline/center-tow-cart-system/')}]}>Center Tow Cart System</a>
+								<a href="/towline/side-tow/" class:list={[{active: currentPath.startsWith('/towline/side-tow/')}]}>Side Tow Cart System</a>
+								<a href="/towline/custom-designs/" class:list={[{active: currentPath.startsWith('/towline/custom-designs/')}]}>Custom Designs</a>
+								<a href="/towline/applications/" class:list={[{active: currentPath.startsWith('/towline/applications/')}]}>Applications</a>
+							</div>
+						</div>
+					</div>
+					<a href="/about-rsi/" class:list={[{active: currentPath.startsWith('/about-rsi/')}]}>About</a>
+					<a href="/recent-client-project-list/" class:list={[{active: currentPath.startsWith('/recent-client-project-list/')}]}>Projects</a>
+					<a href="/gallery/" class:list={[{active: currentPath.startsWith('/gallery/')}]}>Gallery</a>
+					<a href="/news/" class:list={[{active: currentPath.startsWith('/news/')}]}>News</a>
+					<a href="/contact-us" class:list={[{active: currentPath.startsWith('/contact-us')}]}>Contact</a>
+				</nav>
+				<a href="/contact-us" class="btn-cta">Get a Quote</a>
+				<button class="hamburger" aria-label="Menu" id="hamburger">
+					<span></span>
+					<span></span>
+					<span></span>
+				</button>
+			</div>
+		</header>
+		<div class="mobile-menu" id="mobile-menu">
+			<a href="/">Home</a>
+			<div class="mobile-dropdown">
+				<button class="mobile-dropbtn">Products</button>
+				<div class="mobile-dropdown-content">
+					<a href="/overhead-conveyors/" style="font-weight: 600; color: #003D7A; margin-bottom: 8px; display: block;">Overhead Conveyors</a>
+					<a href="/overhead-conveyors/rhodes-highline/">Rhodes Highline</a>
+					<a href="/overhead-conveyors/power-free-i-beam/">Power & Free I-Beam</a>
+					<a href="/overhead-conveyors/monorail-enclosed-track/">Monorail Enclosed Track</a>
+					<a href="/towline/" style="font-weight: 600; color: #003D7A; margin-bottom: 8px; display: block;">Tow Cart Conveyors</a>
+					<a href="/towline/inline-tow-conveyor-system/">Inline Tow Conveyor System</a>
+					<a href="/towline/center-tow-cart-system/">Center Tow Cart System</a>
+					<a href="/towline/side-tow/">Side Tow Cart System</a>
+					<a href="/towline/custom-designs/">Custom Designs</a>
+					<a href="/towline/applications/">Applications</a>
+				</div>
+			</div>
+			<a href="/about-rsi/">About</a>
+			<a href="/recent-client-project-list/">Projects</a>
+			<a href="/gallery/">Gallery</a>
+			<a href="/news/">News</a>
+			<a href="/contact-us">Contact</a>
+			<a href="/contact-us" class="btn-primary">Get a Quote</a>
+		</div>
+		<slot />
+		<script>
+			const hamburger = document.getElementById('hamburger');
+			const mobileMenu = document.getElementById('mobile-menu');
+			const mobileDropbtn = document.querySelector('.mobile-dropbtn');
+			const mobileDropdownContent = document.querySelector('.mobile-dropdown-content');
+
+			hamburger?.addEventListener('click', () => {
+				mobileMenu?.classList.toggle('active');
+			});
+
+			mobileDropbtn?.addEventListener('click', () => {
+				mobileDropdownContent?.classList.toggle('active');
+			});
+		</script>
+		<footer>
+			<div class="container">
+				<div class="footer-grid">
+					<div>
+						<h4>Rhodes Systems International, Inc.</h4>
+						<p>Three generations of innovation in custom conveyor systems since 1961.</p>
+					</div>
+					<div>
+						<h4>Quick Links</h4>
+						<a href="/about-rsi/">About</a>
+						<a href="/recent-client-project-list/">Projects</a>
+						<a href="/gallery/">Gallery</a>
+						<a href="/news/">News</a>
+						<a href="/patents">Patents</a>
+					</div>
+					<div>
+						<h4>Products</h4>
+						<a href="/overhead-conveyors/rhodes-highline/">Rhodes Highline</a>
+						<a href="/towline/">Tow Line Conveyor</a>
+						<a href="/towline/inline-tow-conveyor-system/">Inline Tow Conveyor</a>
+					</div>
+					<div>
+						<h4>Contact</h4>
+						<p>Office: (502) 213-3865</p>
+						<p>Fax: (502) 213-0096</p>
+						<p>RhodesConveyors.com</p>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p>&copy; {new Date().getFullYear()} Rhodes Systems International, Inc. All rights reserved.</p>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--color-primary: #003D7A;
+		--color-primary-dark: #002147;
+		--color-accent: #FF6B35;
+		--color-gray: #6C757D;
+		--color-light-gray: #F8F9FA;
+		--color-white: #FFFFFF;
+		--color-text: #212529;
+		--spacing-xs: 8px;
+		--spacing-sm: 16px;
+		--spacing-md: 24px;
+		--spacing-lg: 40px;
+		--spacing-xl: 64px;
+		--spacing-xxl: 96px;
+	}
+
+	* {
+		box-sizing: border-box;
+		margin: 0;
+		padding: 0;
+	}
+
+	html {
+		font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+		color: var(--color-text);
+		line-height: 1.6;
+	}
+
+	body {
+		margin: 0;
+	}
+
+	h1, h2, h3, h4 {
+		font-family: 'Abril Fatface', serif;
+		line-height: 1.2;
+		letter-spacing: 0.04em;
+	}
+
+	h1 { font-size: 3rem; font-weight: 700; }
+	h2 { font-size: 2.25rem; font-weight: 700; }
+	h3 { font-size: 1.75rem; font-weight: 600; }
+	h4 { font-size: 1.5rem; font-weight: 600; letter-spacing: 0.06em; }
+
+	@media (max-width: 767px) {
+		h1 { font-size: 2rem; }
+		h2 { font-size: 1.75rem; }
+		h3 { font-size: 1.5rem; }
+		h4 { font-size: 1.25rem; }
+		h1, h2, h3, h4 { letter-spacing: 0.06em; }
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 20px;
+	}
+
+	.btn-primary {
+		background: #FF6B35;
+		color: white;
+		padding: 16px 32px;
+		font-size: 16px;
+		font-weight: 600;
+		border: none;
+		border-radius: 4px;
+		cursor: pointer;
+		transition: all 200ms;
+		text-decoration: none;
+		display: inline-block;
+	}
+
+	.btn-primary:hover {
+		background: #E55A2B;
+		transform: scale(1.05);
+		box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+	}
+
+	.btn-secondary {
+		background: transparent;
+		border: 2px solid #003D7A;
+		color: #003D7A;
+		padding: 14px 32px;
+		font-size: 16px;
+		font-weight: 600;
+		border-radius: 4px;
+		cursor: pointer;
+		transition: all 200ms;
+		text-decoration: none;
+		display: inline-block;
+	}
+
+	.btn-secondary:hover {
+		background: #003D7A;
+		color: white;
+	}
+
+	header {
+		background: white;
+		height: 80px;
+		box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+		position: sticky;
+		top: 0;
+		z-index: 1000;
+	}
+
+	header .container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		height: 100%;
+	}
+
+	.logo {
+		display: flex;
+		align-items: center;
+		text-decoration: none;
+	}
+
+	.logo img {
+		height: 50px;
+		width: auto;
+	}
+
+	nav {
+		display: flex;
+		gap: 32px;
+		align-items: center;
+	}
+
+	nav a, .dropbtn {
+		color: #002147;
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 16px;
+		transition: color 200ms;
+		background: none;
+		border: none;
+		cursor: pointer;
+		font-family: inherit;
+		padding: 0;
+	}
+
+	nav a:hover, .dropbtn:hover {
+		color: #FF6B35;
+	}
+
+	nav a.active {
+		color: #FF6B35;
+		position: relative;
+	}
+
+	.dropdown.active .dropbtn {
+		color: #FF6B35;
+	}
+
+	nav > a.active::after {
+		content: '';
+		position: absolute;
+		bottom: -28px;
+		left: 0;
+		right: 0;
+		height: 3px;
+		background: #FF6B35;
+	}
+
+	.dropdown {
+		position: relative;
+	}
+
+	.dropdown.active::after {
+		content: '';
+		position: absolute;
+		bottom: -28px;
+		left: 0;
+		right: 0;
+		height: 3px;
+		background: #FF6B35;
+	}
+
+	.dropbtn {
+		position: relative;
+	}
+
+	.dropdown-content {
+		display: none;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		background: white;
+		box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+		border-radius: 4px;
+		padding: 16px;
+		min-width: 400px;
+		gap: 24px;
+		margin-top: 8px;
+		opacity: 0;
+		pointer-events: none;
+		transition: opacity 200ms ease;
+		z-index: 1001;
+	}
+
+	.dropdown:hover .dropdown-content {
+		display: flex;
+		opacity: 1;
+		pointer-events: auto;
+	}
+
+	.dropdown-content::before {
+		content: '';
+		position: absolute;
+		top: -16px;
+		left: 0;
+		right: 0;
+		height: 16px;
+	}
+
+	.dropdown-section {
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+	}
+
+	.dropdown-section strong {
+		color: #003D7A;
+		margin-bottom: 4px;
+	}
+
+	.dropdown-section a {
+		font-weight: 400;
+		font-size: 14px;
+		transition: color 200ms;
+	}
+
+	.dropdown-section a:hover {
+		color: #FF6B35;
+	}
+
+	.dropdown-section a.active {
+		color: #003D7A;
+		font-weight: 600;
+	}
+
+	.btn-cta {
+		background: #FF6B35;
+		color: white;
+		padding: 12px 24px;
+		border-radius: 4px;
+		text-decoration: none;
+		font-weight: 600;
+		transition: all 200ms;
+	}
+
+	.btn-cta:hover {
+		background: #E55A2B;
+	}
+
+	.hamburger {
+		display: none;
+		flex-direction: column;
+		gap: 4px;
+		background: none;
+		border: none;
+		cursor: pointer;
+	}
+
+	.hamburger span {
+		width: 24px;
+		height: 3px;
+		background: #003D7A;
+		border-radius: 2px;
+	}
+
+	.mobile-menu {
+		display: none;
+		position: fixed;
+		top: 80px;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: white;
+		padding: 32px 24px;
+		overflow-y: auto;
+		z-index: 999;
+		transform: translateX(100%);
+		transition: transform 300ms ease;
+		box-shadow: -4px 0 16px rgba(0,0,0,0.1);
+	}
+
+	.mobile-menu.active {
+		transform: translateX(0);
+	}
+
+	.mobile-menu a {
+		display: block;
+		padding: 18px 0;
+		color: #002147;
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 20px;
+		border-bottom: 1px solid #F8F9FA;
+		transition: none;
+	}
+
+	.mobile-menu a:active {
+		color: #FF6B35;
+	}
+
+	.mobile-dropdown-content {
+		display: none;
+		padding-left: 20px;
+		margin-top: 12px;
+	}
+
+	.mobile-dropdown-content.active {
+		display: block;
+	}
+
+	.mobile-dropdown-content strong {
+		display: block;
+		color: #003D7A;
+		margin-top: 16px;
+		margin-bottom: 12px;
+		font-size: 14px;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+
+	.mobile-dropdown-content a {
+		font-size: 17px;
+		font-weight: 400;
+		padding: 12px 0;
+		border: none;
+	}
+
+	.mobile-dropbtn {
+		width: 100%;
+		text-align: left;
+		padding: 18px 0;
+		background: none;
+		border: none;
+		border-bottom: 1px solid #F8F9FA;
+		color: #002147;
+		font-weight: 600;
+		font-size: 20px;
+		cursor: pointer;
+		font-family: inherit;
+		transition: none;
+	}
+
+	.mobile-dropbtn:active {
+		color: #FF6B35;
+	}
+
+	.mobile-menu .btn-primary {
+		margin-top: 24px;
+		width: 100%;
+		text-align: center;
+		border: none;
+	}
+
+	@media (max-width: 1023px) {
+		nav {
+			display: none;
+		}
+		.hamburger {
+			display: flex;
+		}
+		.btn-cta {
+			display: none;
+		}
+		.mobile-menu {
+			display: block;
+		}
+	}
+
+	footer {
+		background: #002147;
+		color: white;
+		padding: 64px 0 24px;
+	}
+
+	.footer-grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 40px;
+		margin-bottom: 40px;
+	}
+
+	@media (max-width: 767px) {
+		.footer-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	footer h4 {
+		margin-bottom: 16px;
+		color: white;
+		font-size: 1.25rem;
+	}
+
+	footer a {
+		color: rgba(255,255,255,0.8);
+		text-decoration: none;
+		display: block;
+		margin-bottom: 8px;
+		transition: color 200ms;
+	}
+
+	footer a:hover {
+		color: white;
+	}
+
+	footer p {
+		color: rgba(255,255,255,0.8);
+		margin-bottom: 8px;
+		line-height: 1.6;
+	}
+
+	.footer-bottom {
+		border-top: 1px solid rgba(255,255,255,0.1);
+		padding-top: 24px;
+		text-align: center;
+		font-size: 14px;
+	}
+
+	.checkmark-list {
+		list-style: none;
+		padding: 0;
+	}
+
+	.checkmark-list li {
+		padding: 12px 0;
+		border-bottom: 1px solid #E9ECEF;
+		font-size: 16px;
+		color: #212529;
+		position: relative;
+		padding-left: 32px;
+	}
+
+	.checkmark-list li::before {
+		/* padding: 12px 0; */
+		content: '✓';
+		position: absolute;
+		left: 0;
+		color: #28A745;
+		font-weight: bold;
+		font-size: 18px;
+	}
+
+	.checkmark-list li:last-child {
+		border-bottom: none;
+	}
+</style>
