@@ -1,0 +1,50 @@
+---
+import type { LucideIcon } from 'lucide-astro';
+
+interface Props {
+	icon: typeof LucideIcon;
+	title: string;
+	description: string;
+	iconSize?: number;
+	strokeWidth?: number;
+}
+
+const { icon: Icon, title, description, iconSize = 48, strokeWidth = 1.5 } = Astro.props;
+---
+
+<div class="feature-card">
+	<Icon size={iconSize} strokeWidth={strokeWidth} />
+	<h3>{title}</h3>
+	<p>{description}</p>
+</div>
+
+<style>
+	.feature-card {
+		background: white;
+		padding: 32px;
+		border-radius: 8px;
+		box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+		text-align: center;
+		transition: transform 300ms ease, box-shadow 300ms ease;
+	}
+
+	.feature-card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+	}
+
+	.feature-card :global(svg) {
+		color: #003D7A;
+		margin: 0 auto 24px;
+	}
+
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	p {
+		line-height: 1.6;
+	}
+</style>

@@ -1,0 +1,109 @@
+---
+interface Card {
+	icon?: any;
+	title: string;
+	description: string;
+}
+
+interface Props {
+	title: string;
+	cards: Card[];
+	columns?: 2 | 3 | 4;
+	background?: 'white' | 'gray';
+}
+
+const { title, cards, columns = 3, background = 'gray' } = Astro.props;
+---
+
+<section class={background === 'white' ? 'section-white' : 'section-gray'}>
+	<div class="container">
+		<h2 style="text-align: center;">{title}</h2>
+		<div class={`cards-grid cols-${columns}`}>
+			{cards.map(card => {
+				const Icon = card.icon;
+				return (
+					<div class="icon-card">
+						{Icon && <Icon size={48} strokeWidth={1.5} color="#003D7A" />}
+						<h3>{card.title}</h3>
+						<p>{card.description}</p>
+					</div>
+				);
+			})}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.cards-grid {
+		display: grid;
+		gap: 24px;
+		margin-top: 48px;
+	}
+
+	.cols-2 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.cols-3 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.cols-4 {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.icon-card {
+		text-align: center;
+		padding: 32px 24px;
+	}
+
+	.icon-card svg {
+		margin: 0 auto 16px;
+	}
+
+	.icon-card h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 12px;
+	}
+
+	.icon-card p {
+		font-size: 15px;
+		line-height: 1.6;
+		color: #6C757D;
+	}
+
+	@media (max-width: 1023px) {
+		.cols-2 {
+			grid-template-columns: 1fr;
+		}
+
+		.cols-3,
+		.cols-4 {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.cols-2,
+		.cols-3,
+		.cols-4 {
+			grid-template-columns: 1fr;
+		}
+
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

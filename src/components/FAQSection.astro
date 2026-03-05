@@ -1,0 +1,118 @@
+---
+import { ChevronDown } from 'lucide-astro';
+
+interface FAQ {
+	question: string;
+	answer: string;
+}
+
+interface Props {
+	title: string;
+	faqs: FAQ[];
+}
+
+const { title, faqs } = Astro.props;
+---
+
+<section class="section-white">
+	<div class="container">
+		<h2 class="section-title">{title}</h2>
+		<div class="faq-container">
+			{faqs.map(faq => (
+				<div class="faq-item">
+					<button class="faq-question" type="button">
+						<span>{faq.question}</span>
+						<ChevronDown size={24} />
+					</button>
+					<div class="faq-answer">
+						<p>{faq.answer}</p>
+					</div>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<script>
+	const faqItems = document.querySelectorAll('.faq-item');
+	faqItems.forEach(item => {
+		const question = item.querySelector('.faq-question');
+		question?.addEventListener('click', () => {
+			item.classList.toggle('active');
+		});
+	});
+</script>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-title {
+		text-align: center;
+		color: #002147;
+		margin-bottom: 48px;
+	}
+
+	.faq-container {
+		max-width: 900px;
+		margin: 0 auto;
+	}
+
+	.faq-item {
+		border-bottom: 1px solid #E9ECEF;
+	}
+
+	.faq-question {
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 24px 0;
+		background: none;
+		border: none;
+		text-align: left;
+		font-size: 18px;
+		font-weight: 600;
+		color: #002147;
+		cursor: pointer;
+		transition: color 200ms;
+		font-family: inherit;
+	}
+
+	.faq-question:hover {
+		color: #FF6B35;
+	}
+
+	.faq-question svg {
+		flex-shrink: 0;
+		transition: transform 300ms;
+	}
+
+	.faq-item.active .faq-question svg {
+		transform: rotate(180deg);
+	}
+
+	.faq-answer {
+		max-height: 0;
+		overflow: hidden;
+		transition: max-height 300ms ease;
+	}
+
+	.faq-item.active .faq-answer {
+		max-height: 500px;
+	}
+
+	.faq-answer p {
+		padding-bottom: 24px;
+		color: #6C757D;
+		line-height: 1.6;
+	}
+
+	@media (max-width: 767px) {
+		.section-white {
+			padding: 40px 16px;
+		}
+	}
+</style>

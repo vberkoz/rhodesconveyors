@@ -1,0 +1,76 @@
+---
+interface Capability {
+	icon: any;
+	title: string;
+	description: string;
+}
+
+interface Props {
+	title: string;
+	capabilities: Capability[];
+}
+
+const { title, capabilities } = Astro.props;
+---
+
+<section class="section-gray">
+	<div class="container">
+		<h2 style="text-align: center;">{title}</h2>
+		<div class="capabilities-grid">
+			{capabilities.map(cap => (
+				<div class="capability-card">
+					<cap.icon size={64} strokeWidth={1.5} color="#003D7A" />
+					<h3>{cap.title}</h3>
+					<p>{cap.description}</p>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.capabilities-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+		margin-top: 48px;
+	}
+
+	.capability-card {
+		text-align: center;
+		padding: 32px;
+	}
+
+	.capability-card svg {
+		margin: 0 auto 24px;
+	}
+
+	.capability-card h3 {
+		font-size: 24px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.capability-card p {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #212529;
+	}
+
+	@media (max-width: 1023px) {
+		.capabilities-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

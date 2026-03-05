@@ -1,0 +1,189 @@
+---
+import { FileText, Download } from 'lucide-astro';
+
+interface Patent {
+	number: string;
+	title: string;
+	year: string;
+	generation: string;
+	description: string;
+	pdf: string;
+}
+
+interface Props {
+	title: string;
+	subtitle?: string;
+	patents: Patent[];
+}
+
+const { title, subtitle, patents } = Astro.props;
+---
+
+<section id="patents-grid" class="section-gray">
+	<div class="container">
+		<h2>{title}</h2>
+		{subtitle && <p class="section-subtitle">{subtitle}</p>}
+		
+		<div class="patents-grid">
+			{patents.map((patent) => (
+				<div class="patent-card">
+					<div class="patent-header">
+						<FileText size={48} strokeWidth={1.5} color="#003D7A" />
+						<span class="patent-generation">{patent.generation}</span>
+					</div>
+					<h3>{patent.number}</h3>
+					<h4>{patent.title}</h4>
+					<p class="patent-year">Granted: {patent.year}</p>
+					<p class="patent-description">{patent.description}</p>
+					<div class="patent-actions">
+						<a href={patent.pdf} target="_blank" rel="noopener noreferrer" class="btn-view-patent">
+							<FileText size={20} />
+							View Patent PDF
+						</a>
+						<a href={patent.pdf} download class="btn-download-patent">
+							<Download size={20} />
+						</a>
+					</div>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.section-subtitle {
+		text-align: left;
+		font-size: 18px;
+		color: #6C757D;
+		margin-top: 8px;
+		margin-bottom: 24px;
+	}
+
+	.patents-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+		margin-top: 48px;
+	}
+
+	.patent-card {
+		background: white;
+		border-radius: 12px;
+		padding: 32px;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+		transition: transform 300ms ease, box-shadow 300ms ease;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.patent-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	}
+
+	.patent-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		margin-bottom: 16px;
+	}
+
+	.patent-generation {
+		font-size: 12px;
+		font-weight: 600;
+		color: #FF6B35;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+
+	.patent-card h3 {
+		font-size: 24px;
+		color: #003D7A;
+		margin-bottom: 8px;
+		font-family: 'Abril Fatface', serif;
+	}
+
+	.patent-card h4 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 8px;
+		font-weight: 600;
+	}
+
+	.patent-year {
+		font-size: 14px;
+		color: #6C757D;
+		margin-bottom: 16px;
+	}
+
+	.patent-description {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #212529;
+		margin-bottom: 24px;
+		flex-grow: 1;
+	}
+
+	.patent-actions {
+		display: flex;
+		gap: 8px;
+		margin-top: auto;
+	}
+
+	.btn-view-patent {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		padding: 12px 20px;
+		background: #003D7A;
+		color: white;
+		text-decoration: none;
+		border-radius: 4px;
+		font-size: 14px;
+		font-weight: 600;
+		transition: background 200ms ease;
+	}
+
+	.btn-view-patent:hover {
+		background: #002147;
+	}
+
+	.btn-download-patent {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 12px 16px;
+		background: #F8F9FA;
+		color: #003D7A;
+		text-decoration: none;
+		border-radius: 4px;
+		transition: background 200ms ease;
+	}
+
+	.btn-download-patent:hover {
+		background: #E9ECEF;
+	}
+
+	@media (max-width: 1023px) {
+		.patents-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.patents-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

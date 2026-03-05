@@ -1,0 +1,72 @@
+---
+import type { LucideIcon } from 'lucide-astro';
+
+interface Props {
+	icon: typeof LucideIcon;
+	value: string;
+	title: string;
+	label: string;
+	iconSize?: number;
+	strokeWidth?: number;
+}
+
+const { icon: Icon, value, title, label, iconSize = 64, strokeWidth = 2 } = Astro.props;
+---
+
+<div class="stat-card">
+	<div class="stat-icon">
+		<Icon size={iconSize} strokeWidth={strokeWidth} />
+	</div>
+	<div class="stat-value">{value}</div>
+	<div class="stat-title">{title}</div>
+	<div class="stat-label">{label}</div>
+</div>
+
+<style>
+	.stat-card {
+		text-align: center;
+		padding: 48px 32px;
+		background: white;
+		border-radius: 12px;
+		box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+		transition: transform 300ms ease, box-shadow 300ms ease;
+	}
+
+	.stat-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+	}
+
+	.stat-icon {
+		margin: 0 auto 32px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.stat-icon :global(svg) {
+		color: #003D7A;
+	}
+
+	.stat-value {
+		font-size: 48px;
+		font-weight: 700;
+		color: #003D7A;
+		line-height: 1;
+		margin-bottom: 0;
+	}
+
+	.stat-title {
+		font-size: 28px;
+		font-weight: 700;
+		color: #003D7A;
+		line-height: 1.2;
+		margin-bottom: 16px;
+	}
+
+	.stat-label {
+		font-size: 16px;
+		color: #6C757D;
+		line-height: 1.4;
+	}
+</style>

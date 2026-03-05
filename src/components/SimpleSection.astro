@@ -1,0 +1,64 @@
+---
+interface Props {
+  title: string;
+  intro?: string;
+  background?: 'white' | 'gray';
+}
+
+const { title, intro, background = 'white' } = Astro.props;
+---
+
+<section class={`section-${background}`}>
+  <div class="container">
+    <h2 class="section-title">{title}</h2>
+    {intro && <p class="section-intro">{intro}</p>}
+  </div>
+</section>
+
+<style>
+  .section-white {
+    background: white;
+    padding: 80px 20px;
+  }
+
+  .section-gray {
+    background: #F8F9FA;
+    padding: 80px 20px;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: 36px;
+    color: #002147;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .section-intro {
+    font-size: 18px;
+    color: #6C757D;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 48px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 767px) {
+    .section-white,
+    .section-gray {
+      padding: 40px 16px;
+    }
+
+    .section-title {
+      font-size: 28px;
+    }
+
+    .section-intro {
+      font-size: 16px;
+    }
+  }
+</style>

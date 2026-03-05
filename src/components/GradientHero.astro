@@ -1,0 +1,130 @@
+---
+interface Props {
+	title: string;
+	subtitle: string;
+	backgroundImage?: string;
+	primaryCta?: { text: string; href: string };
+	secondaryCta?: { text: string; href: string };
+}
+
+const { title, subtitle, backgroundImage, primaryCta, secondaryCta } = Astro.props;
+---
+
+<section class="hero-gradient">
+	{backgroundImage && <div class="hero-overlay" style={`background: url('${backgroundImage}') center/cover;`}></div>}
+	<div class="container hero-content">
+		<h1>{title}</h1>
+		<p class="hero-subtitle">{subtitle}</p>
+		{(primaryCta || secondaryCta) && (
+			<div class="hero-cta-group">
+				{primaryCta && <a href={primaryCta.href} class="btn-primary">{primaryCta.text}</a>}
+				{secondaryCta && <a href={secondaryCta.href} class="btn-secondary-light">{secondaryCta.text}</a>}
+			</div>
+		)}
+	</div>
+</section>
+
+<style>
+	.hero-gradient {
+		position: relative;
+		min-height: 500px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background: linear-gradient(135deg, #002147 0%, #003D7A 100%);
+		color: white;
+		text-align: center;
+		padding: 80px 20px;
+	}
+
+	.hero-overlay {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		opacity: 0.15;
+	}
+
+	.hero-content {
+		position: relative;
+		z-index: 1;
+		max-width: 900px;
+	}
+
+	.hero-gradient h1 {
+		font-size: 48px;
+		margin-bottom: 24px;
+		color: white;
+	}
+
+	.hero-subtitle {
+		font-size: 20px;
+		margin-bottom: 40px;
+		color: rgba(255, 255, 255, 0.9);
+	}
+
+	.hero-cta-group {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.btn-primary {
+		background: #FF6B35;
+		color: white;
+		padding: 16px 32px;
+		text-decoration: none;
+		border-radius: 4px;
+		font-size: 16px;
+		font-weight: 600;
+		transition: all 200ms ease;
+		display: inline-block;
+	}
+
+	.btn-primary:hover {
+		background: #E55A28;
+		transform: scale(1.05);
+		box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+	}
+
+	.btn-secondary-light {
+		background: transparent;
+		color: white;
+		padding: 16px 32px;
+		text-decoration: none;
+		border-radius: 4px;
+		border: 2px solid white;
+		font-size: 16px;
+		font-weight: 600;
+		transition: all 200ms ease;
+		display: inline-block;
+	}
+
+	.btn-secondary-light:hover {
+		background: white;
+		color: #002147;
+	}
+
+	@media (max-width: 767px) {
+		.hero-gradient h1 {
+			font-size: 32px;
+		}
+
+		.hero-subtitle {
+			font-size: 18px;
+		}
+
+		.hero-cta-group {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.hero-cta-group .btn-primary,
+		.hero-cta-group .btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

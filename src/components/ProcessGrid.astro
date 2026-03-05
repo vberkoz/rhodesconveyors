@@ -1,0 +1,94 @@
+---
+import type { LucideIcon } from 'lucide-astro';
+
+interface Step {
+	icon: any;
+	title: string;
+	description: string;
+}
+
+interface Props {
+	title: string;
+	steps: Step[];
+}
+
+const { title, steps } = Astro.props;
+---
+
+<section class="section-gray">
+	<div class="container">
+		<h2 class="section-title">{title}</h2>
+		<div class="process-grid">
+			{steps.map(step => (
+				<div class="process-card">
+					<step.icon size={64} strokeWidth={2} />
+					<h3>{step.title}</h3>
+					<p>{step.description}</p>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.section-title {
+		text-align: center;
+		color: #002147;
+		margin-bottom: 48px;
+	}
+
+	.process-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	.process-card {
+		background: white;
+		padding: 48px 32px;
+		border-radius: 12px;
+		text-align: center;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+		transition: transform 300ms ease, box-shadow 300ms ease;
+	}
+
+	.process-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	}
+
+	.process-card svg {
+		color: #003D7A;
+		margin-bottom: 24px;
+	}
+
+	.process-card h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.process-card p {
+		color: #6C757D;
+		line-height: 1.6;
+	}
+
+	@media (max-width: 1023px) {
+		.process-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

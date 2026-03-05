@@ -1,0 +1,97 @@
+---
+interface Spec {
+	label: string;
+	value: string;
+}
+
+interface Column {
+	title: string;
+	specs: Spec[];
+}
+
+interface Props {
+	title: string;
+	background?: 'white' | 'gray';
+	columns: Column[];
+}
+
+const { title, background = 'gray', columns } = Astro.props;
+---
+
+<section class={`section-${background}`}>
+	<div class="container">
+		<h2 style="text-align: center;">{title}</h2>
+		<div class="specs-grid">
+			{columns.map(column => (
+				<div class="specs-column">
+					<h3>{column.title}</h3>
+					<ul>
+						{column.specs.map(spec => (
+							<li><strong>{spec.label}:</strong> {spec.value}</li>
+						))}
+					</ul>
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.specs-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 48px;
+		margin-top: 48px;
+	}
+
+	.specs-column h3 {
+		font-size: 24px;
+		color: #002147;
+		margin-bottom: 24px;
+	}
+
+	.specs-column ul {
+		list-style: none;
+		padding: 0;
+	}
+
+	.specs-column li {
+		padding-top: 12px;
+		padding-bottom: 12px;
+		border-bottom: 1px solid #E9ECEF;
+		font-size: 16px;
+		color: #212529;
+	}
+
+	.specs-column li:last-child {
+		border-bottom: none;
+	}
+
+	@media (max-width: 1023px) {
+		.specs-grid {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+
+		.specs-grid {
+			gap: 24px;
+		}
+	}
+</style>

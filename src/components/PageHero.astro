@@ -1,0 +1,101 @@
+---
+interface Props {
+	title: string;
+	subtitle: string;
+	backgroundImage?: string;
+	primaryCta?: { text: string; href: string };
+	secondaryCta?: { text: string; href: string };
+}
+
+const { title, subtitle, backgroundImage, primaryCta, secondaryCta } = Astro.props;
+const bgStyle = backgroundImage 
+	? `background: linear-gradient(rgba(0, 33, 71, 0.7), rgba(0, 33, 71, 0.7)), url('${backgroundImage}') center/cover;`
+	: 'background: linear-gradient(135deg, #002147 0%, #003D7A 100%);';
+---
+
+<section class="hero" style={bgStyle}>
+	<div class="container">
+		<div class="hero-content">
+			<h1>{title}</h1>
+			<p class="hero-subheading">{subtitle}</p>
+			{(primaryCta || secondaryCta) && (
+				<div class="hero-cta">
+					{primaryCta && <a href={primaryCta.href} class="btn-primary">{primaryCta.text}</a>}
+					{secondaryCta && <a href={secondaryCta.href} class="btn-secondary-light">{secondaryCta.text}</a>}
+				</div>
+			)}
+		</div>
+	</div>
+</section>
+
+<style>
+	.hero {
+		min-height: 500px;
+		display: flex;
+		align-items: center;
+		color: white;
+		text-align: center;
+	}
+
+	.hero-content {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.hero-content h1 {
+		font-size: 48px;
+		margin-bottom: 16px;
+	}
+
+	.hero-subheading {
+		font-size: 20px;
+		margin-bottom: 32px;
+		opacity: 0.95;
+	}
+
+	.hero-cta {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.btn-secondary-light {
+		background: transparent;
+		border: 2px solid white;
+		color: white;
+		padding: 14px 32px;
+		font-size: 16px;
+		font-weight: 600;
+		border-radius: 4px;
+		text-decoration: none;
+		display: inline-block;
+		transition: all 200ms;
+	}
+
+	.btn-secondary-light:hover {
+		background: white;
+		color: #002147;
+	}
+
+	@media (max-width: 767px) {
+		.hero-content h1 {
+			font-size: 32px;
+		}
+
+		.hero-subheading {
+			font-size: 18px;
+		}
+
+		.hero-cta {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.hero-cta .btn-primary,
+		.hero-cta .btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

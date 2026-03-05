@@ -1,0 +1,75 @@
+---
+interface Props {
+	href: string;
+	variant?: 'primary' | 'secondary' | 'secondary-light';
+	class?: string;
+}
+
+const { href, variant = 'primary', class: className } = Astro.props;
+---
+
+<a href={href} class:list={[`btn-${variant}`, className]}>
+	<slot />
+</a>
+
+<style is:global>
+	.btn-primary {
+		background: #FF6B35;
+		color: white;
+		padding: 16px 32px;
+		border-radius: 4px;
+		text-decoration: none;
+		font-weight: 600;
+		display: inline-block;
+		transition: all 200ms ease;
+	}
+
+	.btn-primary:hover {
+		background: #e55a2b;
+		transform: translateY(-2px);
+		box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+	}
+
+	.btn-secondary {
+		background: transparent;
+		border: 2px solid #003D7A;
+		color: #003D7A;
+		padding: 14px 32px;
+		border-radius: 4px;
+		text-decoration: none;
+		font-weight: 600;
+		display: inline-block;
+		transition: all 200ms ease;
+	}
+
+	.btn-secondary:hover {
+		background: #003D7A;
+		color: white;
+	}
+
+	.btn-secondary-light {
+		background: transparent;
+		border: 2px solid white;
+		color: white;
+		padding: 14px 32px;
+		border-radius: 4px;
+		text-decoration: none;
+		font-weight: 600;
+		display: inline-block;
+		transition: all 200ms ease;
+	}
+
+	.btn-secondary-light:hover {
+		background: white;
+		color: #002147;
+	}
+
+	@media (max-width: 767px) {
+		.btn-primary,
+		.btn-secondary,
+		.btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

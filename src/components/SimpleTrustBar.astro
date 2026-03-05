@@ -1,0 +1,71 @@
+---
+interface Props {
+	text: string;
+	clients: string[];
+	subtext?: string;
+}
+
+const { text, clients, subtext } = Astro.props;
+---
+
+<section class="trust-bar">
+	<div class="container">
+		<p class="trust-text">{text}</p>
+		<div class="client-logos">
+			{clients.map(client => <div class="client-logo">{client}</div>)}
+		</div>
+		{subtext && <p class="subtext">{subtext}</p>}
+	</div>
+</section>
+
+<style>
+	.trust-bar {
+		background: white;
+		padding: 40px 0;
+		text-align: center;
+		border-bottom: 1px solid #F8F9FA;
+	}
+
+	.trust-text {
+		font-size: 14px;
+		color: #6C757D;
+		margin-bottom: 16px;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.client-logos {
+		display: flex;
+		gap: 40px;
+		justify-content: center;
+		flex-wrap: wrap;
+		align-items: center;
+	}
+
+	.client-logo {
+		font-family: 'Open Sans', sans-serif;
+		font-weight: 700;
+		color: #6C757D;
+		opacity: 0.6;
+		font-size: 16px;
+		letter-spacing: 1.5px;
+		text-transform: uppercase;
+		transition: all 300ms ease;
+		cursor: default;
+		height: 60px;
+		display: flex;
+		align-items: center;
+	}
+
+	.client-logo:hover {
+		opacity: 1;
+		color: #002147;
+	}
+
+	.subtext {
+		font-size: 14px;
+		color: #6C757D;
+		margin-top: 24px;
+		font-style: italic;
+	}
+</style>

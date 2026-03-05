@@ -1,0 +1,87 @@
+---
+interface Props {
+	title: string;
+	description: string;
+	primaryCta: { text: string; href: string };
+	secondaryCta?: { text: string; href: string };
+}
+
+const { title, description, primaryCta, secondaryCta } = Astro.props;
+---
+
+<section class="cta-section">
+	<div class="container">
+		<h2>{title}</h2>
+		<p>{description}</p>
+		<div class="cta-buttons">
+			<a href={primaryCta.href} class="btn-primary">{primaryCta.text}</a>
+			{secondaryCta && <a href={secondaryCta.href} class="btn-secondary-light">{secondaryCta.text}</a>}
+		</div>
+	</div>
+</section>
+
+<style>
+	.cta-section {
+		background: #002147;
+		color: white;
+		text-align: center;
+		padding: 96px 20px;
+	}
+
+	.cta-section h2 {
+		font-size: 36px;
+		margin-bottom: 16px;
+	}
+
+	.cta-section p {
+		font-size: 18px;
+		margin-bottom: 32px;
+		opacity: 0.9;
+	}
+
+	.cta-buttons {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.btn-secondary-light {
+		background: transparent;
+		border: 2px solid white;
+		color: white;
+		padding: 14px 32px;
+		font-size: 16px;
+		font-weight: 600;
+		border-radius: 4px;
+		text-decoration: none;
+		display: inline-block;
+		transition: all 200ms;
+	}
+
+	.btn-secondary-light:hover {
+		background: white;
+		color: #002147;
+	}
+
+	@media (max-width: 767px) {
+		.cta-section {
+			padding: 64px 16px;
+		}
+
+		.cta-section h2 {
+			font-size: 28px;
+		}
+
+		.cta-buttons {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.cta-buttons .btn-primary,
+		.cta-buttons .btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

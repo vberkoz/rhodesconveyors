@@ -1,0 +1,86 @@
+---
+interface Props {
+	title: string;
+	background?: 'white' | 'gray';
+}
+
+const { title, background = 'white' } = Astro.props;
+---
+
+<section class={background === 'white' ? 'section-white' : 'section-gray'}>
+	<div class="container">
+		<h2 style="text-align: center;">{title}</h2>
+		<div class="two-column">
+			<slot />
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.two-column {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 48px;
+		margin-top: 48px;
+	}
+
+	.two-column :global(h3) {
+		font-size: 20px;
+		color: #002147;
+		margin-bottom: 16px;
+		margin-top: 32px;
+	}
+
+	.two-column :global(h3:first-child) {
+		margin-top: 0;
+	}
+
+	.two-column :global(p) {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #212529;
+		margin-bottom: 16px;
+	}
+
+	.two-column :global(ul) {
+		list-style: none;
+		padding-left: 0;
+	}
+
+	.two-column :global(ul li) {
+		padding-top: 8px;
+		padding-bottom: 8px;
+		font-size: 16px;
+		color: #212529;
+	}
+
+
+
+	@media (max-width: 1023px) {
+		.two-column {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+
+		.two-column {
+			gap: 24px;
+		}
+	}
+</style>

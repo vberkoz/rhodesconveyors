@@ -1,0 +1,309 @@
+---
+interface Props {
+	title: string;
+	projectTypes: { value: string; label: string }[];
+	industries: { value: string; label: string }[];
+	sources?: { value: string; label: string }[];
+}
+
+const { title, projectTypes, industries, sources } = Astro.props;
+---
+
+<div class="contact-form-wrapper" id="contact-form">
+	<h2>{title}</h2>
+	<form class="contact-form" id="quoteForm">
+		<div class="form-group">
+			<label for="name">Your Name*</label>
+			<input type="text" id="name" name="name" placeholder="John Smith" required>
+		</div>
+
+		<div class="form-group">
+			<label for="company">Company Name*</label>
+			<input type="text" id="company" name="company" placeholder="Your Company" required>
+		</div>
+
+		<div class="form-group">
+			<label for="email">Email Address*</label>
+			<input type="email" id="email" name="email" placeholder="john@company.com" required>
+		</div>
+
+		<div class="form-group">
+			<label for="phone">Phone Number*</label>
+			<input type="tel" id="phone" name="phone" placeholder="(502) 555-1234" required>
+		</div>
+
+		<div class="form-group">
+			<label for="projectType">Project Type*</label>
+			<div class="custom-select" data-name="projectType" data-required="true">
+				<div class="select-trigger">
+					<span class="select-value">Select Project Type</span>
+					<svg class="select-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+						<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+				</div>
+				<div class="select-dropdown">
+					<div class="select-option" data-value="">Select Project Type</div>
+					{projectTypes.map(type => (
+						<div class="select-option" data-value={type.value}>{type.label}</div>
+					))}
+				</div>
+				<input type="hidden" id="projectType" name="projectType" required />
+			</div>
+		</div>
+
+		<div class="form-group">
+			<label for="industry">Industry*</label>
+			<div class="custom-select" data-name="industry" data-required="true">
+				<div class="select-trigger">
+					<span class="select-value">Select Your Industry</span>
+					<svg class="select-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+						<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+				</div>
+				<div class="select-dropdown">
+					<div class="select-option" data-value="">Select Your Industry</div>
+					{industries.map(ind => (
+						<div class="select-option" data-value={ind.value}>{ind.label}</div>
+					))}
+				</div>
+				<input type="hidden" id="industry" name="industry" required />
+			</div>
+		</div>
+
+		<div class="form-group">
+			<label for="details">Project Details*</label>
+			<textarea id="details" name="details" rows="5" placeholder="Tell us about your project requirements, timeline, and any specific challenges you're facing..." required></textarea>
+		</div>
+
+		{sources && (
+			<div class="form-group">
+				<label for="source">How Did You Hear About Us?</label>
+				<div class="custom-select" data-name="source">
+					<div class="select-trigger">
+						<span class="select-value">Select One</span>
+						<svg class="select-arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+							<path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+						</svg>
+					</div>
+					<div class="select-dropdown">
+						<div class="select-option" data-value="">Select One</div>
+						{sources.map(src => (
+							<div class="select-option" data-value={src.value}>{src.label}</div>
+						))}
+					</div>
+					<input type="hidden" id="source" name="source" />
+				</div>
+			</div>
+		)}
+
+		<button type="submit" class="btn-primary btn-full">Get Your Custom Quote</button>
+
+		<p class="privacy-note">Your information is secure and will never be shared. We typically respond within 24 hours during business days.</p>
+	</form>
+</div>
+
+<script>
+	const form = document.getElementById('quoteForm') as HTMLFormElement;
+	
+	// Custom select functionality
+	document.querySelectorAll('.custom-select').forEach(select => {
+		const trigger = select.querySelector('.select-trigger');
+		const dropdown = select.querySelector('.select-dropdown');
+		const valueSpan = select.querySelector('.select-value');
+		const hiddenInput = select.querySelector('input[type="hidden"]') as HTMLInputElement;
+		const options = select.querySelectorAll('.select-option');
+
+		trigger?.addEventListener('click', () => {
+			const isOpen = select.classList.contains('open');
+			document.querySelectorAll('.custom-select.open').forEach(s => s.classList.remove('open'));
+			if (!isOpen) select.classList.add('open');
+		});
+
+		options.forEach(option => {
+			option.addEventListener('click', () => {
+				const value = option.getAttribute('data-value') || '';
+				const text = option.textContent || '';
+				if (valueSpan) valueSpan.textContent = text;
+				if (hiddenInput) hiddenInput.value = value;
+				options.forEach(o => o.classList.remove('selected'));
+				option.classList.add('selected');
+				select.classList.remove('open');
+			});
+		});
+	});
+
+	document.addEventListener('click', (e) => {
+		if (!(e.target as Element).closest('.custom-select')) {
+			document.querySelectorAll('.custom-select.open').forEach(s => s.classList.remove('open'));
+		}
+	});
+
+	form?.addEventListener('submit', (e) => {
+		e.preventDefault();
+		const formData = new FormData(form);
+		const details = formData.get('details') as string;
+		
+		if (details && details.length < 20) {
+			alert('Please provide more details about your project (minimum 20 characters)');
+			return;
+		}
+
+		alert('Thank you for contacting RSI! We\'ve received your inquiry and will respond within 24 hours during business days. If you need immediate assistance, please call us at (502) 213-3865.');
+		form.reset();
+		document.querySelectorAll('.select-value').forEach(el => {
+			const select = el.closest('.custom-select');
+			const firstOption = select?.querySelector('.select-option');
+			if (firstOption) el.textContent = firstOption.textContent;
+		});
+	});
+
+	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+		anchor.addEventListener('click', (e) => {
+			e.preventDefault();
+			const href = anchor.getAttribute('href');
+			if (href) {
+				const target = document.querySelector(href);
+				target?.scrollIntoView({ behavior: 'smooth' });
+			}
+		});
+	});
+</script>
+
+<style>
+	.contact-form-wrapper h2 {
+		margin-bottom: 32px;
+		color: #002147;
+	}
+
+	.form-group {
+		margin-bottom: 24px;
+	}
+
+	.form-group label {
+		display: block;
+		margin-bottom: 8px;
+		font-weight: 600;
+		color: #002147;
+	}
+
+	.form-group input,
+	.form-group textarea {
+		width: 100%;
+		padding: 12px 16px;
+		border: 1px solid #CED4DA;
+		border-radius: 4px;
+		font-size: 16px;
+		font-family: 'Open Sans', sans-serif;
+	}
+
+	.form-group input:focus,
+	.form-group textarea:focus {
+		outline: none;
+		border-color: #003D7A;
+		box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.1);
+	}
+
+	.custom-select {
+		position: relative;
+	}
+
+	.select-trigger {
+		width: 100%;
+		padding: 12px 40px 12px 16px;
+		border: 1px solid #CED4DA;
+		border-radius: 4px;
+		font-size: 16px;
+		font-family: 'Open Sans', sans-serif;
+		background: white;
+		cursor: pointer;
+		position: relative;
+		transition: all 200ms;
+	}
+
+	.select-trigger:hover {
+		border-color: #003D7A;
+	}
+
+	.custom-select.open .select-trigger {
+		border-color: #003D7A;
+		box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.1);
+	}
+
+	.select-value {
+		color: #212529;
+	}
+
+	.select-arrow {
+		position: absolute;
+		right: 16px;
+		top: 50%;
+		transform: translateY(-50%);
+		color: #6C757D;
+		transition: transform 200ms;
+		pointer-events: none;
+	}
+
+	.custom-select.open .select-arrow {
+		transform: translateY(-50%) rotate(180deg);
+	}
+
+	.select-dropdown {
+		position: absolute;
+		top: calc(100% + 4px);
+		left: 0;
+		right: 0;
+		background: white;
+		border: 1px solid #CED4DA;
+		border-radius: 4px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+		max-height: 300px;
+		overflow-y: auto;
+		z-index: 1000;
+		opacity: 0;
+		visibility: hidden;
+		transform: translateY(-8px);
+		transition: all 200ms ease;
+	}
+
+	.custom-select.open .select-dropdown {
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(0);
+	}
+
+	.select-option {
+		padding: 12px 16px;
+		cursor: pointer;
+		transition: background 150ms;
+		font-size: 16px;
+	}
+
+	.select-option:hover {
+		background: #F8F9FA;
+	}
+
+	.select-option.selected {
+		background: #E7F3FF;
+		color: #003D7A;
+		font-weight: 600;
+	}
+
+	.select-option:first-child {
+		color: #6C757D;
+	}
+
+	.form-group textarea {
+		resize: vertical;
+	}
+
+	.btn-full {
+		width: 100%;
+	}
+
+	.privacy-note {
+		margin-top: 16px;
+		font-size: 14px;
+		color: #6C757D;
+		text-align: center;
+	}
+</style>

@@ -1,0 +1,201 @@
+---
+import { Phone, Mail, Printer, Clock, CheckCircle, ExternalLink } from 'lucide-astro';
+
+interface Props {
+	phone: string;
+	fax: string;
+	email: string;
+	hours: string;
+	address: { title: string; lines: string[] };
+	whyChoose?: string[];
+	resources?: { text: string; href: string }[];
+}
+
+const { phone, fax, email, hours, address, whyChoose, resources } = Astro.props;
+---
+
+<div class="contact-info">
+	<h2>Contact Information</h2>
+	
+	<div class="info-block">
+		<h3>{address.title}</h3>
+		<p>{address.lines.map((line, i) => <>{line}{i < address.lines.length - 1 && <br />}</>)}</p>
+	</div>
+
+	<div class="info-item">
+		<Phone size={24} />
+		<div>
+			<h4>OFFICE</h4>
+			<a href={`tel:${phone.replace(/\D/g, '')}`}>{phone}</a>
+		</div>
+	</div>
+
+	<div class="info-item">
+		<Printer size={24} />
+		<div>
+			<h4>FAX</h4>
+			<p>{fax}</p>
+		</div>
+	</div>
+
+	<div class="info-item">
+		<Mail size={24} />
+		<div>
+			<h4>EMAIL</h4>
+			<a href={`mailto:${email}`}>{email}</a>
+		</div>
+	</div>
+
+	<div class="info-item">
+		<Clock size={24} />
+		<div>
+			<h4>HOURS OF OPERATION</h4>
+			<p set:html={hours.replace('\n', '<br>')} />
+		</div>
+	</div>
+
+	{whyChoose && (
+		<div class="why-choose">
+			<h3>Why Choose RSI?</h3>
+			<ul>
+				{whyChoose.map(item => (
+					<li><CheckCircle size={20} /> {item}</li>
+				))}
+			</ul>
+		</div>
+	)}
+
+	{resources && (
+		<div class="resources">
+			<h3>Additional Resources</h3>
+			<ul>
+				{resources.map(resource => (
+					<li><a href={resource.href}><ExternalLink size={16} /> {resource.text} →</a></li>
+				))}
+			</ul>
+		</div>
+	)}
+</div>
+
+<style>
+	.contact-info h2 {
+		margin-bottom: 32px;
+		color: #002147;
+	}
+
+	.info-block {
+		margin-bottom: 32px;
+	}
+
+	.info-block h3 {
+		font-size: 14px;
+		font-weight: 700;
+		color: #002147;
+		margin-bottom: 8px;
+		letter-spacing: 0.5px;
+	}
+
+	.info-block p {
+		color: #6C757D;
+		line-height: 1.6;
+	}
+
+	.info-item {
+		display: flex;
+		gap: 16px;
+		margin-bottom: 24px;
+		align-items: flex-start;
+	}
+
+	.info-item svg {
+		color: #003D7A;
+		flex-shrink: 0;
+	}
+
+	.info-item h4 {
+		font-size: 12px;
+		font-weight: 700;
+		color: #002147;
+		margin-bottom: 4px;
+		letter-spacing: 0.5px;
+	}
+
+	.info-item p {
+		color: #6C757D;
+		margin: 0;
+	}
+
+	.info-item a {
+		color: #003D7A;
+		text-decoration: none;
+	}
+
+	.info-item a:hover {
+		color: #FF6B35;
+	}
+
+	.why-choose {
+		margin-top: 40px;
+		padding: 24px;
+		background: #F8F9FA;
+		border-radius: 8px;
+	}
+
+	.why-choose h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.why-choose ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.why-choose li {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin-bottom: 12px;
+		color: #212529;
+	}
+
+	.why-choose svg {
+		color: #28A745;
+		flex-shrink: 0;
+	}
+
+	.resources {
+		margin-top: 32px;
+	}
+
+	.resources h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.resources ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.resources li {
+		margin-bottom: 12px;
+	}
+
+	.resources a {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		color: #003D7A;
+		text-decoration: none;
+		font-weight: 600;
+	}
+
+	.resources a:hover {
+		color: #FF6B35;
+	}
+</style>

@@ -1,0 +1,105 @@
+---
+import type { LucideIcon } from 'lucide-astro';
+
+interface Props {
+	icon: typeof LucideIcon;
+	title: string;
+	years: string;
+	name: string;
+	description: string;
+	legacy: string;
+	highlight?: boolean;
+	vision?: string;
+}
+
+const { icon: Icon, title, years, name, description, legacy, highlight = false, vision } = Astro.props;
+---
+
+<div class:list={['generation-card', { 'generation-highlight': highlight }]}>
+	<div class="generation-icon">
+		<Icon size={64} strokeWidth={1.5} />
+	</div>
+	<h3>{title}</h3>
+	<p class="generation-years">{years}</p>
+	<h4>{name}</h4>
+	<p>{description}</p>
+	{vision && <p class="vision">{vision}</p>}
+	<p class="legacy"><em>Legacy: {legacy}</em></p>
+</div>
+
+<style>
+	.generation-card {
+		background: white;
+		padding: 40px 32px;
+		border-radius: 12px;
+		box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+		text-align: center;
+		transition: transform 300ms ease, box-shadow 300ms ease;
+		position: relative;
+	}
+
+	.generation-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+	}
+
+	.generation-highlight {
+		border: 2px solid #003D7A;
+	}
+
+	.generation-icon {
+		margin: 0 auto 24px;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.generation-icon :global(svg) {
+		color: #003D7A;
+	}
+
+	h3 {
+		font-size: 22px;
+		color: #002147;
+		margin-bottom: 8px;
+		text-align: center;
+	}
+
+	.generation-years {
+		font-size: 14px;
+		color: #6C757D;
+		margin-bottom: 20px;
+		text-align: center;
+	}
+
+	h4 {
+		font-size: 18px;
+		color: #003D7A;
+		margin-bottom: 16px;
+		text-align: center;
+		font-weight: 700;
+	}
+
+	p {
+		text-align: left;
+		margin-bottom: 16px;
+		line-height: 1.7;
+	}
+
+	.legacy {
+		color: #003D7A;
+		margin-top: 24px;
+		text-align: left;
+		font-size: 15px;
+		line-height: 1.6;
+	}
+
+	.vision {
+		text-align: center;
+		font-size: 18px;
+		color: #FF6B35;
+		margin: 24px 0;
+		font-style: italic;
+		font-weight: 600;
+	}
+</style>

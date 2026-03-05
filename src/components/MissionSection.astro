@@ -1,0 +1,93 @@
+---
+interface Props {
+	title: string;
+	heading: string;
+	paragraphs: string[];
+	quote: { text: string; author: string };
+	image: string;
+	imageAlt: string;
+	ctaText?: string;
+	ctaHref?: string;
+}
+
+const { title, heading, paragraphs, quote, image, imageAlt, ctaText, ctaHref } = Astro.props;
+---
+
+<section class="mission">
+	<div class="container">
+		<h2>{title}</h2>
+		<div class="mission-content">
+			<div class="mission-text">
+				<h3>{heading}</h3>
+				{paragraphs.map(p => <p set:html={p} />)}
+				<blockquote>"{quote.text}" <br>- {quote.author}</blockquote>
+				{ctaText && ctaHref && <a href={ctaHref} class="btn-secondary">{ctaText}</a>}
+			</div>
+			<div class="mission-image">
+				<img src={image} alt={imageAlt} />
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.mission {
+		padding: 64px 24px;
+		background: white;
+	}
+
+	.mission h2 {
+		text-align: center;
+		margin-bottom: 64px;
+		color: #002147;
+		position: relative;
+	}
+
+	.mission h2::after {
+		content: '';
+		display: block;
+		width: 60px;
+		height: 4px;
+		background: #FF6B35;
+		margin: 24px auto 0;
+	}
+
+	.mission-content {
+		max-width: 1200px;
+		margin: 0 auto;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 48px;
+		align-items: center;
+	}
+
+	.mission-text h3 {
+		color: #003D7A;
+		margin-bottom: 16px;
+		font-size: 1.75rem;
+	}
+
+	.mission-text p {
+		margin-bottom: 16px;
+	}
+
+	.mission-text blockquote {
+		border-left: 4px solid #FF6B35;
+		padding-left: 24px;
+		margin: 24px 0;
+		font-style: italic;
+		color: #6C757D;
+	}
+
+	.mission-image img {
+		width: 100%;
+		border-radius: 8px;
+		box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+	}
+
+	@media (max-width: 767px) {
+		.mission-content {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

@@ -1,0 +1,119 @@
+---
+interface Industry {
+	icon: any;
+	name: string;
+	description?: string;
+}
+
+interface Props {
+	title: string;
+	industries: Industry[];
+	subtext?: string;
+}
+
+const { title, industries, subtext } = Astro.props;
+---
+
+<section class="industries">
+	<div class="container">
+		<h2>{title}</h2>
+		{subtext && <p class="industries-subtext-top">{subtext}</p>}
+		<div class="industries-grid">
+			{industries.map(industry => (
+				<div class="industry-item">
+					<industry.icon size={48} strokeWidth={1.5} />
+					<span class="industry-name">{industry.name}</span>
+					{industry.description && <p class="industry-description">{industry.description}</p>}
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.industries {
+		padding: 64px 24px;
+		background: #F8F9FA;
+		text-align: center;
+	}
+
+	.industries h2 {
+		margin-bottom: 64px;
+		color: #002147;
+		position: relative;
+	}
+
+	.industries h2::after {
+		content: '';
+		display: block;
+		width: 60px;
+		height: 4px;
+		background: #FF6B35;
+		margin: 24px auto 0;
+	}
+
+	.industries-subtext-top {
+		color: #6C757D;
+		font-size: 18px;
+		margin-top: 16px;
+		margin-bottom: 48px;
+	}
+
+	.industries-grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 24px;
+		margin-bottom: 24px;
+		max-width: 1200px;
+		margin: 0 auto 24px;
+	}
+
+	.industry-item {
+		background: white;
+		padding: 32px 24px;
+		border-radius: 8px;
+		color: #002147;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 12px;
+		text-align: center;
+		transition: transform 300ms, box-shadow 300ms;
+		box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	}
+
+	.industry-name {
+		font-weight: 600;
+		font-size: 16px;
+		color: #002147;
+	}
+
+	.industry-description {
+		font-size: 14px;
+		color: #6C757D;
+		line-height: 1.5;
+		margin: 0;
+	}
+
+	.industry-item:active {
+		transform: translateY(-4px);
+		box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+	}
+
+	.industry-item svg {
+		color: #003D7A;
+		flex-shrink: 0;
+	}
+
+	@media (max-width: 1023px) {
+		.industries-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.industries-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

@@ -1,0 +1,69 @@
+---
+interface Props {
+	title: string;
+	images: string[];
+}
+
+const { title, images } = Astro.props;
+---
+
+<section class="section-gray">
+	<div class="container">
+		<h2>{title}</h2>
+		<div class="gallery-grid">
+			{images.map((image) => (
+				<div class="gallery-item">
+					<img src={image} alt="RSI conveyor system installation" loading="lazy" />
+				</div>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.gallery-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 16px;
+		margin-top: 48px;
+	}
+
+	.gallery-item {
+		aspect-ratio: 4/3;
+		overflow: hidden;
+		border-radius: 8px;
+		cursor: pointer;
+		transition: transform 300ms ease;
+	}
+
+	.gallery-item:hover {
+		transform: scale(1.05);
+	}
+
+	.gallery-item img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	@media (max-width: 1023px) {
+		.gallery-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.gallery-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

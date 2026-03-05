@@ -1,0 +1,128 @@
+---
+interface Props {
+	icon: any;
+	iconSize?: number;
+	iconColor?: string;
+	title: string;
+	content?: string;
+	paragraphs?: string[];
+	features?: string[];
+	ctaText?: string;
+	ctaHref?: string;
+}
+
+const { icon: Icon, iconSize = 64, iconColor = '#003D7A', title, content, paragraphs, features, ctaText, ctaHref } = Astro.props;
+---
+
+<section class="section-light">
+	<div class="container">
+		<div class="intro-content">
+			<Icon size={iconSize} strokeWidth={1.5} color={iconColor} />
+			<h2>{title}</h2>
+			{content && <p>{content}</p>}
+			{paragraphs && paragraphs.map(p => <p>{p}</p>)}
+			{features && (
+				<ul class="features-list checkmark-list">
+					{features.map(feature => <li>{feature}</li>)}
+				</ul>
+			)}
+			{ctaText && ctaHref && (
+				<a href={ctaHref} class="btn-secondary">{ctaText}</a>
+			)}
+		</div>
+	</div>
+</section>
+
+<style>
+	.section-light {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.intro-content {
+		max-width: 1000px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.intro-content svg {
+		margin: 0 auto 32px;
+		opacity: 0.9;
+	}
+
+	.intro-content h2 {
+		margin-bottom: 32px;
+		font-size: 2.25rem;
+		color: #002147;
+	}
+
+	.intro-content p {
+		font-size: 18px;
+		line-height: 1.8;
+		color: #212529;
+		margin-bottom: 32px;
+	}
+
+	.features-list {
+		list-style: none;
+		padding: 0;
+		margin: 40px 0;
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 0px 32px;
+		max-width: 900px;
+		margin-left: auto;
+		margin-right: auto;
+		text-align: left;
+	}
+
+	.features-list li {
+		font-size: 16px;
+		color: #212529;
+		font-weight: 500;
+	}
+
+	.btn-secondary {
+		display: inline-block;
+		margin-top: 32px;
+		padding: 16px 40px;
+		background: transparent;
+		border: 2px solid #003D7A;
+		color: #003D7A;
+		text-decoration: none;
+		font-weight: 600;
+		font-size: 16px;
+		border-radius: 4px;
+		transition: all 200ms ease;
+	}
+
+	.btn-secondary:hover {
+		background: #003D7A;
+		color: white;
+		transform: translateY(-2px);
+		box-shadow: 0 4px 12px rgba(0, 61, 122, 0.2);
+	}
+
+	@media (max-width: 767px) {
+		.section-light {
+			padding: 40px 16px;
+		}
+
+		.intro-content h2 {
+			font-size: 1.75rem;
+		}
+
+		.intro-content p {
+			font-size: 16px;
+		}
+
+		.features-list {
+			grid-template-columns: 1fr;
+			gap: 12px;
+		}
+
+		.features-list li {
+			font-size: 15px;
+		}
+	}
+</style>

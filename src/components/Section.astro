@@ -1,0 +1,38 @@
+---
+interface Props {
+	background?: 'white' | 'gray';
+	class?: string;
+}
+
+const { background = 'white', class: className } = Astro.props;
+---
+
+<section class:list={[background === 'gray' ? 'section-gray' : 'section-white', className]}>
+	<div class="container">
+		<slot />
+	</div>
+</section>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (max-width: 767px) {
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+	}
+</style>

@@ -1,0 +1,117 @@
+---
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const { 
+	title = "Stay Updated on RSI Innovations",
+	description = "Subscribe to receive the latest news, product updates, and industry insights from Rhodes Systems International."
+} = Astro.props;
+---
+
+<section class="newsletter-section">
+	<div class="container">
+		<div class="newsletter-content">
+			<h2>{title}</h2>
+			<p>{description}</p>
+			<form class="newsletter-form">
+				<input type="email" placeholder="Enter your email address" required />
+				<button type="submit" class="btn-primary">Subscribe</button>
+			</form>
+			<p class="privacy-note">We respect your privacy. Unsubscribe anytime.</p>
+		</div>
+	</div>
+</section>
+
+<style>
+	.newsletter-section {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.newsletter-content {
+		max-width: 700px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.newsletter-content h2 {
+		font-size: 2.25rem;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.newsletter-content p {
+		font-size: 18px;
+		color: #6C757D;
+		margin-bottom: 32px;
+	}
+
+	.newsletter-form {
+		display: flex;
+		gap: 12px;
+		max-width: 500px;
+		margin: 0 auto 16px;
+	}
+
+	.newsletter-form input {
+		flex: 1;
+		padding: 14px 16px;
+		border: 1px solid #CED4DA;
+		border-radius: 4px;
+		font-size: 16px;
+	}
+
+	.newsletter-form input:focus {
+		outline: none;
+		border-color: #003D7A;
+		box-shadow: 0 0 0 3px rgba(0, 61, 122, 0.1);
+	}
+
+	.newsletter-form .btn-primary {
+		background: #FF6B35;
+		color: white;
+		padding: 14px 32px;
+		border: none;
+		border-radius: 4px;
+		font-size: 16px;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 200ms ease;
+		white-space: nowrap;
+	}
+
+	.newsletter-form .btn-primary:hover {
+		background: #E55A28;
+		transform: scale(1.05);
+	}
+
+	.privacy-note {
+		font-size: 14px;
+		color: #6C757D;
+		margin-top: 16px;
+	}
+
+	@media (max-width: 767px) {
+		.newsletter-section {
+			padding: 40px 16px;
+		}
+
+		.newsletter-content h2 {
+			font-size: 1.75rem;
+		}
+
+		.newsletter-content p {
+			font-size: 16px;
+		}
+
+		.newsletter-form {
+			flex-direction: column;
+		}
+
+		.newsletter-form .btn-primary {
+			width: 100%;
+		}
+	}
+</style>

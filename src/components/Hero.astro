@@ -1,0 +1,80 @@
+---
+interface Props {
+	title: string;
+	subtitle: string;
+	backgroundImage: string;
+	primaryCta: { text: string; href: string };
+	secondaryCta?: { text: string; href: string };
+}
+
+const { title, subtitle, backgroundImage, primaryCta, secondaryCta } = Astro.props;
+---
+
+<section class="hero" style={`background: url('${backgroundImage}') center/cover;`}>
+	<div class="hero-overlay"></div>
+	<div class="hero-content">
+		<h1 set:html={title}></h1>
+		<p class="hero-subtitle">{subtitle}</p>
+		<div class="hero-cta">
+			<a href={primaryCta.href} class="btn-primary">{primaryCta.text}</a>
+			{secondaryCta && <a href={secondaryCta.href} class="btn-secondary">{secondaryCta.text}</a>}
+		</div>
+	</div>
+</section>
+
+<style>
+	.hero {
+		min-height: 600px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: white;
+		text-align: center;
+		padding: 64px 24px;
+		position: relative;
+	}
+
+	.hero-overlay {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: rgba(0, 33, 71, 0.7);
+		z-index: 1;
+	}
+
+	.hero-content {
+		max-width: 800px;
+		position: relative;
+		z-index: 2;
+	}
+
+	.hero h1 {
+		margin-bottom: 24px;
+		color: white;
+	}
+
+	.hero-subtitle {
+		font-size: 20px;
+		margin-bottom: 40px;
+		opacity: 0.95;
+	}
+
+	.hero-cta {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.hero .btn-secondary {
+		border-color: white;
+		color: white;
+	}
+
+	.hero .btn-secondary:hover {
+		background: white;
+		color: #002147;
+	}
+</style>
