@@ -1,0 +1,254 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Car, Plane, Tractor, Droplet, Factory, Weight, Settings, Layers, Gauge } from 'lucide-astro';
+---
+
+<Layout 
+	title="Power & Free I-Beam Conveyor | RSI" 
+	description="Power & Free I-Beam conveyors handle up to 6,800 lbs per load bar. Industry standard for automotive, aerospace, and heavy manufacturing. Built with 3, 4, or 6 I-beam construction."
+>
+	<GradientHero 
+		title="Heavy-Duty Overhead for Demanding Applications"
+		subtitle="Handle up to 6,800 lbs per load bar with proven durability in automotive, aerospace, and heavy manufacturing"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Heavy-Duty Overhead for Demanding Applications</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">Power & Free I-Beam conveyors are the industry standard for heavy overhead applications. Handle up to 6,800 lbs per load bar with proven durability in automotive, aerospace, and heavy manufacturing.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">Built with 3", 4", or 6" I-beam construction for long life and minimal maintenance. When you need serious load capacity overhead, I-beam is the answer.</p>
+			<img src="/ibeam.jpg" alt="Power & Free I-Beam Conveyor" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Handle Up to 6,800 Lbs Per Load Bar</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p style="margin-bottom: 24px;">When parts are too heavy for standard overhead conveyors, Power & Free I-Beam delivers.</p>
+					<h3>Load Capacity by Size:</h3>
+					<ul class="checkmark-list">
+						<li>3" I-Beam: Up to 2,000 lbs per load bar</li>
+						<li>4" I-Beam: Up to 4,000 lbs per load bar</li>
+						<li>6" I-Beam: Up to 6,800 lbs per load bar</li>
+					</ul>
+					<h3>Why It Matters:</h3>
+					<p style="margin-bottom: 16px;">Heavy assemblies like automotive bodies, aircraft components, and industrial equipment need robust overhead transport. Standard conveyors fail under these loads or require excessive maintenance.</p>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Move heavy assemblies without floor-level obstructions</li>
+						<li>Free up floor space for workstations and material flow</li>
+						<li>Eliminate forklift traffic in production areas</li>
+						<li>Reduce handling damage from manual moves</li>
+					</ul>
+					<p style="margin-top: 24px;">The heavy-duty construction means systems run for decades with minimal maintenance, even under continuous heavy loads.</p>
+				</div>
+				<div>
+					<img src="/ibeam.jpg" alt="I-Beam load capacity" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Proven in the Toughest Industries"
+		columns={3}
+		cards={[
+			{
+				icon: Car,
+				title: 'Automotive Assembly',
+				description: 'The most common application. Transport vehicle bodies, frames, and major assemblies through paint, assembly, and finishing operations. Example: Automotive body shop moving 1,500 lb bodies through multi-stage paint process. System running 20+ years, 24/7 operation.'
+			},
+			{
+				icon: Plane,
+				title: 'Aerospace Manufacturing',
+				description: 'Move aircraft fuselage sections, wing assemblies, and major components through production and finishing. 6" I-beam handles 4,000+ lb aircraft components with proper load bar spacing.'
+			},
+			{
+				icon: Tractor,
+				title: 'Heavy Equipment',
+				description: 'Farm equipment, construction machinery, military vehicles—if it\'s heavy and needs overhead transport, I-beam handles it. Overhead transport keeps floor clear for assembly work and material delivery.'
+			},
+			{
+				icon: Droplet,
+				title: 'Finishing Systems',
+				description: 'Paint, powder coat, and e-coat lines for heavy parts. I-beam provides the capacity while keeping products elevated through finishing processes. Eliminates floor-level conveyor maintenance in harsh finishing environments.'
+			},
+			{
+				icon: Factory,
+				title: 'General Manufacturing',
+				description: 'Any operation moving heavy assemblies, castings, or fabrications through multiple workstations. Power & Free functionality allows independent carrier control—stop, accumulate, or switch carriers without stopping the entire line.'
+			}
+		]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Heavy-Duty Construction for Long Life</h2>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Weight size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">I-Beam Track Design</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>3", 4", or 6" structural I-beam for load support</li>
+						<li>Two extruded channels for chain and trolley system</li>
+						<li>Steel yokes join components for rigid construction</li>
+						<li>Designed for decades of continuous operation</li>
+					</ul>
+				</div>
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Layers size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Power & Free Functionality</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Independent carrier control (stop without stopping line)</li>
+						<li>Accumulation zones for buffering between stations</li>
+						<li>Switching for multiple routing options</li>
+						<li>Variable speed control for different processes</li>
+					</ul>
+				</div>
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Gauge size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Load Bar Options</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Single or double load bar configurations</li>
+						<li>Custom lengths for different part sizes</li>
+						<li>Adjustable spacing for load distribution</li>
+						<li>Heavy-duty construction for maximum capacity</li>
+					</ul>
+				</div>
+			</div>
+			<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 32px;">
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Settings size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Versatile Layouts</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Straight runs, curves, and elevation changes</li>
+						<li>Horizontal curves with various radii</li>
+						<li>Inclines and declines for multi-level operations</li>
+						<li>Custom configurations to fit facility constraints</li>
+					</ul>
+				</div>
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Settings size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Minimal Maintenance</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Robust construction reduces wear</li>
+						<li>Accessible lubrication points</li>
+						<li>Standard replacement parts</li>
+						<li>Designed for 20+ year service life</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 18px; color: #6C757D;">The heavy-duty design means fewer breakdowns and lower lifetime costs compared to lighter systems pushed beyond their capacity.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">Proven Heavy-Duty Performance</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 32px; text-align: center;">Power & Free I-Beam is the industry standard because it works. Decades of installations in automotive, aerospace, and heavy manufacturing prove the design.</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Why I-Beam</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>Maximum load capacity (up to 6,800 lbs)</li>
+						<li>Proven durability in harsh environments</li>
+						<li>Standard design means readily available parts</li>
+						<li>Established installation and maintenance practices</li>
+					</ul>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">vs. Lighter Overhead Systems</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>3-5x higher load capacity</li>
+						<li>Longer service life under heavy loads</li>
+						<li>Lower maintenance costs over time</li>
+					</ul>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">vs. Floor Conveyors</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>Frees up valuable floor space</li>
+						<li>Eliminates forklift traffic conflicts</li>
+						<li>Cleaner operation (elevated above floor debris)</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 20px; font-weight: 600; color: #002147;">When you need heavy-duty overhead transport, I-beam is the proven choice.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">Decades of Heavy-Duty Service</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">Power & Free I-Beam systems installed in major automotive plants, aerospace facilities, and heavy manufacturing operations worldwide.</p>
+			<ul class="checkmark-list" style="max-width: 600px; margin: 0 auto; text-align: left;">
+				<li>Systems running 20+ years in continuous operation</li>
+				<li>Handling 2,000-6,800 lb loads daily</li>
+				<li>Minimal maintenance in harsh environments</li>
+				<li>Installations at major manufacturers globally</li>
+			</ul>
+			<p style="font-size: 20px; font-weight: 600; color: #002147; margin-top: 32px;">The industry standard for heavy overhead conveyance.</p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Get Heavy-Duty Overhead Transport"
+		description="Tell us your load requirements and facility layout. We'll design an I-beam system that handles your heaviest assemblies."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'View All Products', href: '/products' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 32px 0 16px;
+	}
+
+	section div[style*="grid-template-columns"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(2, 1fr)"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 32px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+
+		section div[style*="grid-template-columns"] {
+			gap: 24px !important;
+		}
+	}
+</style>

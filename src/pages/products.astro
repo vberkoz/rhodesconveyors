@@ -1,0 +1,282 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GradientHero from '../components/GradientHero.astro';
+import ProductGrid from '../components/ProductGrid.astro';
+import CTASection from '../components/CTASection.astro';
+---
+
+<Layout 
+	title="Conveyor Systems | Floor Towline & Overhead Conveyors | RSI" 
+	description="RSI manufactures floor towline and overhead conveyor systems. Custom-designed solutions from 30 to 7,200+ feet. 23+ patents, 60+ years experience, 1,200+ installations worldwide."
+>
+	<GradientHero 
+		title="Patented Conveyor Systems for Every Application"
+		subtitle="Floor Towline Conveyors and Overhead Conveyors custom-designed for your specific needs"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Patented Conveyor Systems for Every Application</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">RSI manufactures two main conveyor system families: Floor Towline Conveyors and Overhead Conveyors. Each system is custom-designed for your specific application, from 30 feet to 7,200+ feet.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">With 23+ US patents and 60+ years of engineering expertise, we solve material handling challenges other companies can't. Whether you need floor-level transport for assembly lines or overhead conveyance for finishing operations, RSI has the proven solution.</p>
+			<img src="/logox4.png" alt="RSI Conveyor Systems" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+				<div style="background: #F8F9FA; padding: 40px; border-radius: 8px;">
+					<h2 style="font-size: 32px; color: #002147; margin-bottom: 24px;">Floor Towline Conveyors</h2>
+					<p style="font-size: 16px; line-height: 1.6; color: #212529; margin-bottom: 24px;">In-floor and on-floor systems for assembly, finishing, and material handling. Power & free operation with variable cart spacing and close-pack accumulation.</p>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Load Capacity:</p>
+						<p style="color: #6C757D;">Up to 5,000 lbs per cart</p>
+					</div>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Configurations:</p>
+						<p style="color: #6C757D;">Inline, loop, L-shape, U-shape, zigzag</p>
+					</div>
+					<div style="margin-bottom: 32px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Applications:</p>
+						<p style="color: #6C757D;">Assembly lines, finishing systems, material transport</p>
+					</div>
+					<a href="#towline-systems" style="display: inline-block; color: #FF6B35; font-weight: 600; text-decoration: none; font-size: 16px;">View Towline Systems →</a>
+				</div>
+				<div style="background: #F8F9FA; padding: 40px; border-radius: 8px;">
+					<h2 style="font-size: 32px; color: #002147; margin-bottom: 24px;">Overhead Conveyors</h2>
+					<p style="font-size: 16px; line-height: 1.6; color: #212529; margin-bottom: 24px;">Overhead transport systems from light-duty enclosed track to heavy-duty I-beam. Free up floor space while moving products through your facility.</p>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Load Capacity:</p>
+						<p style="color: #6C757D;">500 lbs to 6,800 lbs per load bar</p>
+					</div>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Configurations:</p>
+						<p style="color: #6C757D;">Monorail, I-beam, patent-pending Highline</p>
+					</div>
+					<div style="margin-bottom: 32px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Applications:</p>
+						<p style="color: #6C757D;">Finishing operations, overhead transport, heavy assemblies</p>
+					</div>
+					<a href="#overhead-systems" style="display: inline-block; color: #FF6B35; font-weight: 600; text-decoration: none; font-size: 16px;">View Overhead Systems →</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="towline-systems" style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<ProductGrid
+				title="Towline Systems"
+				products={[
+					{
+						image: '/inline2-1.jpg',
+						title: 'RSI Inline Tow Conveyor',
+						description: 'The simplest towline solution for transporting products from one location to another. No loop required—carts travel in straight line, L-shape, U-shape, or zigzag configurations. Roll carts to the entry box where tow pins engage automatically using gravity.',
+						features: ['Straight line, L, U, or zigzag layouts', 'In-floor or on-floor installation', 'Minimal concrete work', 'Automatic pin engagement/disengagement', 'Up to 2,000 lbs per cart'],
+						link: '/towline/inline-tow-conveyor-system/'
+					},
+					{
+						image: '/axle-assembly-tow-line.jpg',
+						title: 'RSI Assembly Tow Conveyor',
+						description: 'Full-loop towline system with Power & Free functionality. Variable cart spacing, close-pack accumulation, and custom tow carts for any assembly or finishing application. Carts circulate continuously on a closed loop.',
+						features: ['Variable cart spacing (infinite centers)', 'Close-pack accumulation (100+ carts)', 'Cart rotation at workstations', 'Power & free operation', 'Up to 5,000 lbs per cart'],
+						link: '/towline/'
+					}
+				]}
+			/>
+		</div>
+	</section>
+
+	<section id="overhead-systems" style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<ProductGrid
+				title="Overhead Systems"
+				products={[
+					{
+						image: '/stevesnsons-1.png',
+						title: 'Monorail Enclosed Track',
+						description: 'Enclosed track overhead conveyor for light loads in finishing environments. No exposed moving parts means zero oil drips or debris contamination on finished products. Chain and trolleys run inside fully enclosed track.',
+						features: ['Fully enclosed chain and trolley', 'Zero oil drips onto products', 'Up to 500 lbs per carrier', 'Reduce finish defects by 80%+', '2-3x longer life in corrosive environments'],
+						link: '/overhead-conveyors/monorail-enclosed-track/'
+					},
+					{
+						image: '/ibeam.jpg',
+						title: 'Power & Free I-Beam',
+						description: 'Industry standard for heavy overhead applications. Built with 3", 4", or 6" I-beam construction for maximum load capacity and durability. Structural I-beam supports heavy loads with proven heavy-duty construction.',
+						features: ['Load capacity up to 6,800 lbs', 'Power & free functionality', 'Accumulation and switching', '20+ year service life', 'Free up valuable floor space'],
+						link: '/overhead-conveyors/power-free-i-beam/'
+					},
+					{
+						image: '/highline2.jpg',
+						title: 'RSI Highline Overhead Conveyor',
+						description: 'Patent-pending overhead conveyor combining heavy capacity with contamination control. Unique top-open enclosed track handles up to 1,000 lbs while keeping oil and debris contained. Zero-resistance trolleys reduce wear.',
+						features: ['Dripless top-open enclosed track', 'Up to 1,000 lbs per load bar', '2-foot minimum turn radius', 'HMI control with real-time data', '90%+ reduction in defects'],
+						link: '/overhead-conveyors/rhodes-highline/'
+					}
+				]}
+			/>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Which System Is Right for You?</h2>
+			<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px;">
+				<div style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose Towline When:</h3>
+					<ul class="checkmark-list">
+						<li>You need floor-level access to products</li>
+						<li>Load capacity exceeds 1,000 lbs per cart</li>
+						<li>Workers need to access products from all sides</li>
+						<li>You have floor space available</li>
+						<li>Assembly operations with variable cycle times</li>
+						<li>Finishing systems with cart rotation needs</li>
+					</ul>
+					<p style="margin-top: 24px; font-weight: 600; color: #002147;">Best Applications:</p>
+					<p style="color: #6C757D;">Assembly lines, heavy finishing, material handling</p>
+				</div>
+				<div style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose Monorail Enclosed Track When:</h3>
+					<ul class="checkmark-list">
+						<li>Contamination control is critical</li>
+						<li>Loads are under 500 lbs</li>
+						<li>Finishing quality must be perfect</li>
+						<li>You need overhead transport for light products</li>
+						<li>Harsh chemical environments</li>
+					</ul>
+					<p style="margin-top: 24px; font-weight: 600; color: #002147;">Best Applications:</p>
+					<p style="color: #6C757D;">Powder coating, paint lines, light assembly</p>
+				</div>
+				<div style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose I-Beam When:</h3>
+					<ul class="checkmark-list">
+						<li>Loads exceed 1,000 lbs per carrier</li>
+						<li>You need maximum overhead capacity</li>
+						<li>Floor space must remain clear</li>
+						<li>Heavy-duty durability required</li>
+						<li>Standard industry solution preferred</li>
+					</ul>
+					<p style="margin-top: 24px; font-weight: 600; color: #002147;">Best Applications:</p>
+					<p style="color: #6C757D;">Automotive assembly, aerospace, heavy manufacturing</p>
+				</div>
+				<div style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose Highline When:</h3>
+					<ul class="checkmark-list">
+						<li>You need both capacity AND contamination control</li>
+						<li>Loads are 500-1,000 lbs</li>
+						<li>Advanced control features required</li>
+						<li>Space is limited (tight turns needed)</li>
+						<li>Real-time monitoring desired</li>
+					</ul>
+					<p style="margin-top: 24px; font-weight: 600; color: #002147;">Best Applications:</p>
+					<p style="color: #6C757D;">Advanced finishing systems, heavy parts with quality requirements</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">Every System Is Custom-Designed</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">No two RSI systems are identical. We don't sell off-the-shelf solutions.</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 40px;">
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">1</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Analyze</h3>
+					<p style="color: #6C757D; font-size: 14px;">Your production flow and challenges</p>
+				</div>
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">2</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Design</h3>
+					<p style="color: #6C757D; font-size: 14px;">System layout and configuration</p>
+				</div>
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">3</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Engineer</h3>
+					<p style="color: #6C757D; font-size: 14px;">Custom carts and components</p>
+				</div>
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">4</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Build</h3>
+					<p style="color: #6C757D; font-size: 14px;">And test before installation</p>
+				</div>
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">5</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Install</h3>
+					<p style="color: #6C757D; font-size: 14px;">With minimal downtime</p>
+				</div>
+				<div>
+					<div style="width: 60px; height: 60px; background: #FF6B35; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: white; font-size: 24px; font-weight: 700;">6</div>
+					<h3 style="font-size: 18px; color: #002147; margin-bottom: 8px;">Support</h3>
+					<p style="color: #6C757D; font-size: 14px;">With after-sale service</p>
+				</div>
+			</div>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529;">If you have a unique challenge, we'll engineer the solution.</p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Find Your Perfect Conveyor Solution"
+		description="Tell us about your production challenges. We'll design a custom system that solves them."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'Call (502) 213-3865', href: 'tel:5022133865' }}
+	/>
+</Layout>
+
+<style>
+	.checkmark-list {
+		list-style: none;
+		padding-left: 0;
+		margin: 0;
+	}
+
+	.checkmark-list li {
+		padding-left: 32px;
+		margin-bottom: 12px;
+		position: relative;
+		line-height: 1.6;
+	}
+
+	.checkmark-list li::before {
+		content: '✓';
+		position: absolute;
+		left: 0;
+		color: #FF6B35;
+		font-weight: bold;
+		font-size: 20px;
+	}
+
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 0 0 16px;
+	}
+
+	section div[style*="grid-template-columns"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(2, 1fr)"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 24px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+	}
+</style>

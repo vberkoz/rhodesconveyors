@@ -1,0 +1,357 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import IntroSection from '../../components/IntroSection.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import SpecsGrid from '../../components/SpecsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Wrench, Zap, Target, RotateCw, Layers, Settings, Ruler, Package } from 'lucide-astro';
+import GradientHero from '../../components/GradientHero.astro';
+
+const title = 'Center Pin Tow Cart System | Gorilla Drive | RSI';
+const description = 'RSI Center Pin Tow Cart System with patented Gorilla Drive requires minimal concrete work. Dual pin crossover maintains exact spacing for synchronous applications.';
+---
+
+<Layout title={title} description={description}>
+	<GradientHero 
+		title="Center Pin Tow Cart System"
+		subtitle="Minimal Concrete Work with Patented Gorilla Drive"
+	/>
+
+	<IntroSection
+		icon={Wrench}
+		title="Revolutionary Drive Design"
+		content="There was once a time that we had to put our drive system within a 5 ft. square pit… those days are long gone! Now we utilize the RSI Gorilla Drive, which is surface-mounted and requires very little concrete work with center pin cart systems."
+		features={[
+			"Minimal concrete work (20″ x 15″ x 9″ cut only)",
+			"Surface-mounted Gorilla Drive",
+			"Patented design (US Patent #9,096,383)",
+			"Faster installation vs. traditional pit systems",
+			"Reduced installation costs",
+			"Ideal for retrofit applications"
+		]}
+		paragraphs={[
+			"Traditional System: 5 ft. x 5 ft. pit required | RSI Gorilla Drive: 20″ x 15″ x 9″ concrete cut"
+		]}
+	/>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Patented Gorilla Drive Technology</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<img src="/drive1.png" alt="RSI Gorilla Drive surface-mounted system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+				<div>
+					<h3>Surface-Mounted Innovation:</h3>
+					<p>The RSI Gorilla Drive eliminates the need for large concrete pits. With an in-floor chain box, we reduce the concrete cut to just 20″ x 15″ x 9″ deep—a far cry from the traditional 5 ft. square pit.</p>
+					<h4>Gorilla Drive Advantages:</h4>
+					<ul class="checkmark-list">
+						<li>95% less concrete work than traditional systems</li>
+						<li>Surface-mounted for easy access and maintenance</li>
+						<li>Faster installation (days vs. weeks)</li>
+						<li>Lower installation costs</li>
+						<li>Perfect for existing facilities (minimal disruption)</li>
+						<li>Protected by US Patent #9,096,383</li>
+					</ul>
+					<h4>Applications:</h4>
+					<ul class="checkmark-list">
+						<li>Assembly line conveyors</li>
+						<li>Material handling systems</li>
+						<li>Finishing line operations</li>
+						<li>Retrofit installations</li>
+						<li>Facilities with limited floor access</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Dual Pin Crossover Technology</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<h3>Precision Spacing Control:</h3>
+					<p>The Dual Pin Crossover is our newest development for crossing over the drive section, ensuring exact center spacing to maintain consistent takt times for synchronous conveying applications.</p>
+					<p><strong>Key Innovation:</strong> This design ELIMINATES the need for an air-actuated cylinder to push carts across the "dead zone" at the drive section. Carts maintain precise spacing automatically.</p>
+					<h4>Dual Pin Benefits:</h4>
+					<ul class="checkmark-list">
+						<li>Maintains exact cart spacing</li>
+						<li>Consistent takt times</li>
+						<li>No air cylinders required</li>
+						<li>Reduced maintenance</li>
+						<li>Lower operating costs</li>
+						<li>Ideal for synchronous operations</li>
+						<li>Protected by US Patent #9,096,383</li>
+					</ul>
+					<h4>Perfect For:</h4>
+					<ul class="checkmark-list">
+						<li>Synchronous assembly lines</li>
+						<li>Takt time-critical operations</li>
+						<li>Just-in-time manufacturing</li>
+						<li>Automated production systems</li>
+					</ul>
+				</div>
+				<img src="/accumulation.png" alt="Dual pin crossover system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Improve Takt Time with Accumulation</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<img src="/cptowcart.jpg" alt="Close-pack accumulation system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+				<div>
+					<h3>Close-Pack Accumulation:</h3>
+					<p>The Towline Conveyor is capable of queuing over 100+ carts in a chain reaction known as "close-pack". Close Pack enables the true benefits of a Power & Free system, as you can get more time in smaller areas.</p>
+					<h4>Accumulation Benefits:</h4>
+					<ul class="checkmark-list">
+						<li>Queue 100+ carts end-to-end</li>
+						<li>Zero-pressure accumulation</li>
+						<li>Save valuable floor space</li>
+						<li>Smaller ovens and flash tunnels required</li>
+						<li>Reduced capital equipment costs</li>
+						<li>Improved production efficiency</li>
+					</ul>
+					<h4>Applications:</h4>
+					<ul class="checkmark-list">
+						<li>Flash tunnels and drying zones</li>
+						<li>Oven accumulation areas</li>
+						<li>Buffer zones between operations</li>
+						<li>Cool-down zones</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Standard Center Pin Tow Carts</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<h3>Robust Construction:</h3>
+					<p>Our standard tow cart offers a 36″ x 34″ base using 2″ x 1″ 11-gauge tubing. All carts include the tow pin assembly for interaction with the main tow chain.</p>
+					<h4>Standard Features:</h4>
+					<ul class="checkmark-list">
+						<li>36″ x 34″ cart base</li>
+						<li>2″ x 1″ 11-gauge steel tubing</li>
+						<li>Center pin tow assembly included</li>
+						<li>5″ diameter casters (2 swivel front, 2 rigid rear)</li>
+						<li>36″ x 72″ rotary top</li>
+						<li>360° rotation on 4 lazy-susan wheels</li>
+						<li>90° locking detents</li>
+					</ul>
+					<h4>Rotary Top Feature:</h4>
+					<p>The cart is equipped with a 36″ x 72″ rotary top which rotates on 4 lazy-susan wheels. The top has detents on the underside so it locks into place every 90 degrees—allowing operators to rotate 5,000 lbs mechanically with one hand.</p>
+				</div>
+				<img src="/engine1.jpg" alt="Standard center pin tow cart" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Custom Cart Configurations</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 48px;">
+				<div style="text-align: center;">
+					<Settings size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Custom Tops</h3>
+					<p>Variety of top configurations to suit various application requirements. Custom sizes, shapes, and fixtures available.</p>
+				</div>
+				<div style="text-align: center;">
+					<Ruler size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Custom Dimensions</h3>
+					<p>Carts can be custom-designed to suit individual requirements as needed for specific applications.</p>
+				</div>
+				<div style="text-align: center;">
+					<Package size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Custom Fixtures</h3>
+					<p>Specialized fixtures, jigs, and tooling integrated into cart design for your specific product.</p>
+				</div>
+			</div>
+
+			<h4 style="font-size: 20px; margin-bottom: 16px;">Custom Design Capabilities:</h4>
+			<ul class="checkmark-list" style="columns: 2; column-gap: 32px;">
+				<li>Custom cart dimensions</li>
+				<li>Specialized top configurations</li>
+				<li>Integrated fixtures and tooling</li>
+				<li>Load capacity optimization</li>
+				<li>Ergonomic height adjustments</li>
+				<li>Product-specific designs</li>
+			</ul>
+		</div>
+	</section>
+
+	<SpecsGrid
+		title="Technical Specifications"
+		columns={[
+			{
+				title: "Standard Cart Specs",
+				specs: [
+					{ label: "Base Size", value: "36″ x 34″" },
+					{ label: "Frame", value: "2″ x 1″ 11-gauge tubing" },
+					{ label: "Rotary Top", value: "36″ x 72″" },
+					{ label: "Casters", value: "5″ diameter (4 total)" },
+					{ label: "Rotation", value: "360° with 90° detents" },
+					{ label: "Tow Pin", value: "Center-mounted" }
+				]
+			},
+			{
+				title: "Gorilla Drive Specs",
+				specs: [
+					{ label: "Concrete Cut", value: "20″ x 15″ x 9″ deep" },
+					{ label: "Mounting", value: "Surface-mounted" },
+					{ label: "Drive Type", value: "Chain-driven" },
+					{ label: "Patent", value: "US Patent #9,096,383" },
+					{ label: "Installation", value: "Minimal concrete work" },
+					{ label: "Maintenance", value: "Easy access" }
+				]
+			}
+		]}
+	/>
+
+	<IconCardsGrid
+		title="Why Choose Center Pin Tow Carts?"
+		columns={4}
+		cards={[
+			{
+				icon: Zap,
+				title: "Minimal Concrete",
+				description: "95% less concrete work than traditional pit systems. Faster installation with lower costs."
+			},
+			{
+				icon: Target,
+				title: "Exact Spacing",
+				description: "Dual pin crossover maintains precise cart spacing for synchronous operations."
+			},
+			{
+				icon: RotateCw,
+				title: "Rotary Tops",
+				description: "Rotate 5,000 lbs with one hand. 90° locking detents for operator convenience."
+			},
+			{
+				icon: Layers,
+				title: "Accumulation",
+				description: "Queue 100+ carts in close-pack configuration. Save floor space and equipment costs."
+			}
+		]}
+	/>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Ideal Applications</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;">
+				<div>
+					<h3 style="font-size: 24px; margin-bottom: 16px; color: #003D7A;">Assembly Operations</h3>
+					<ul class="checkmark-list">
+						<li>Automotive assembly lines</li>
+						<li>Engine assembly systems</li>
+						<li>Dashboard assembly</li>
+						<li>Synchronous production lines</li>
+						<li>Multi-station assembly</li>
+					</ul>
+				</div>
+				<div>
+					<h3 style="font-size: 24px; margin-bottom: 16px; color: #003D7A;">Material Handling</h3>
+					<ul class="checkmark-list">
+						<li>Point-to-point transport</li>
+						<li>Progressive workstations</li>
+						<li>Buffer and staging areas</li>
+						<li>Just-in-time delivery</li>
+						<li>Flexible routing</li>
+					</ul>
+				</div>
+				<div>
+					<h3 style="font-size: 24px; margin-bottom: 16px; color: #003D7A;">Finishing Systems</h3>
+					<ul class="checkmark-list">
+						<li>Paint line operations</li>
+						<li>Powder coating systems</li>
+						<li>Drying and curing zones</li>
+						<li>Multi-stage finishing</li>
+						<li>Accumulation zones</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">RSI Towline Conveyor Systems</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/sptowcart.jpg" alt="Side Tow Cart System" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Side Tow Cart System</h3>
+						<p style="margin-bottom: 16px;">Side pin tow carts with zero concrete work. Operators work on 3 sides without stepping over track.</p>
+						<a href="/towline/side-tow" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/inline2-1.jpg" alt="RSI Inline Tow Conveyor" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">RSI Inline Tow Conveyor</h3>
+						<p style="margin-bottom: 16px;">Transport systems for assembly lines and material handling. Multiple configurations available.</p>
+						<a href="/towline/inline-tow-conveyor-system" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/inline2-1.jpg" alt="Towline Applications" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Towline Applications</h3>
+						<p style="margin-bottom: 16px;">Explore how RSI Towline Systems solve real-world assembly and finishing challenges.</p>
+						<a href="/towline/applications" style="color: #FF6B35; font-weight: 600;">View Applications →</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTASection
+		title="Ready to Reduce Your Installation Costs?"
+		description="Discover how the patented Gorilla Drive can save you time and money on your next conveyor project."
+		primaryCta={{ text: "Request a Custom Quote", href: "/contact" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>
+
+<style>
+	ul {
+		line-height: 1.8;
+		margin-bottom: 24px;
+	}
+
+	h3 {
+		font-size: 24px;
+		color: #003D7A;
+		margin-bottom: 16px;
+		margin-top: 24px;
+	}
+
+	h3:first-child {
+		margin-top: 0;
+	}
+
+	h4 {
+		font-size: 20px;
+		color: #003D7A;
+		margin-bottom: 12px;
+		margin-top: 24px;
+	}
+
+	@media (max-width: 767px) {
+		section div[style*="grid-template-columns"] {
+			grid-template-columns: 1fr !important;
+		}
+
+		ul[style*="columns"] {
+			columns: 1 !important;
+		}
+	}
+</style>

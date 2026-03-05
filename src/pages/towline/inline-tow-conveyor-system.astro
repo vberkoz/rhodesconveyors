@@ -1,0 +1,316 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import IntroSection from '../../components/IntroSection.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { ArrowRight, CornerDownRight, Square, Zap, Factory, Package, Wrench, DollarSign, Layout as LayoutIcon } from 'lucide-astro';
+import GradientHero from '../../components/GradientHero.astro';
+
+const title = 'Inline Tow Conveyor System | Point-to-Point Transport | RSI';
+const description = 'RSI Inline Tow Conveyor transports product from point A to point B. Straight line, L-shape, U-shape, or zigzag configurations. Simple automatic operation.';
+---
+
+<Layout title={title} description={description}>
+	<GradientHero 
+		title="Inline Tow Conveyor System"
+		subtitle="Simple Point-to-Point Material Transport"
+	/>
+
+	<IntroSection
+		icon={ArrowRight}
+		title="Transport from Point A to Point B"
+		content="In some situations, a loop system does not suit the application, such as transporting product from one end of your facility to the other—this is where our Inline system comes in handy."
+		paragraphs={[
+			"How It Works: An inline system pulls a tow cart from one point to the other in a straight line, U-shape, L-shape, or zigzag configuration. This system is as simple as it gets!"
+		]}
+		features={[
+			"Simple automatic operation",
+			"Gravity-based cart engagement",
+			"Mechanical auto-disengagement",
+			"Multiple configuration options",
+			"No loop required",
+			"Ideal for facility-length transport"
+		]}
+	/>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px;">Automatic Cart Engagement</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<img src="/inline2-1.jpg" alt="Inline tow conveyor system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+				<div>
+					<h3>Simple Automatic Operation:</h3>
+					<p>Carts can be rolled directly to the entry box and pins will engage with the use of gravity. When the cart reaches the exit box, the tow pin mechanically disengages—automatically.</p>
+					
+					<h4>Operation Steps:</h4>
+					<ol>
+						<li>Roll cart to entry box</li>
+						<li>Tow pin engages automatically (gravity)</li>
+						<li>Cart transported along track</li>
+						<li>Cart reaches exit box</li>
+						<li>Tow pin disengages automatically (mechanical)</li>
+						<li>Cart rolls off for next operation</li>
+					</ol>
+
+					<h4>System Advantages:</h4>
+					<ul>
+						<li>No manual engagement required</li>
+						<li>No electrical controls for engagement</li>
+						<li>Gravity-based entry (simple and reliable)</li>
+						<li>Mechanical exit (fail-safe operation)</li>
+						<li>Minimal operator training</li>
+						<li>Reduced maintenance</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Flexible Layout Configurations"
+		columns={4}
+		cards={[
+			{
+				title: "Straight Line",
+				description: "Direct point-to-point transport. Move product from one end of facility to the other efficiently."
+			},
+			{
+				title: "L-Shape",
+				description: "90-degree turn configuration. Navigate around obstacles or connect perpendicular departments."
+			},
+			{
+				title: "U-Shape",
+				description: "180-degree return configuration. Bring product back to starting area or adjacent workstation."
+			},
+			{
+				title: "Zigzag",
+				description: "Multiple turns for complex routing. Maximize use of available floor space in tight layouts."
+			}
+		]}
+	/>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px;">Key System Features</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<img src="/dtrack.png" alt="Inline conveyor track system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+				<div>
+					<h3>Robust Design:</h3>
+					<p>The RSI Inline Tow Conveyor System is engineered for reliable, long-term operation with minimal maintenance requirements.</p>
+					
+					<h4>Standard Features:</h4>
+					<ul>
+						<li>In-floor or on-floor installation</li>
+						<li>Variable speed control</li>
+						<li>Adjustable cart spacing</li>
+						<li>Heavy-duty chain drive</li>
+						<li>Gravity engagement at entry</li>
+						<li>Mechanical disengagement at exit</li>
+						<li>90° and 180° turns available</li>
+					</ul>
+
+					<h4>System Capabilities:</h4>
+					<ul class="compact">
+						<li>System Length: 30 feet to 1,000+ feet</li>
+						<li>Load Capacity: Custom per application</li>
+						<li>Speed: Variable (adjustable drives)</li>
+						<li>Cart Types: Center pin or side pin</li>
+						<li>Installation: In-floor or on-floor</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Common Applications</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 48px;">
+				<div style="text-align: center;">
+					<Factory size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Manufacturing Transport</h3>
+					<p>Move product between manufacturing departments, from fabrication to assembly, or assembly to finishing.</p>
+				</div>
+				<div style="text-align: center;">
+					<Package size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Staging & Loading</h3>
+					<p>Transport product from production areas to staging zones, loading docks, or shipping departments.</p>
+				</div>
+				<div style="text-align: center;">
+					<Wrench size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Assembly Line Feeding</h3>
+					<p>Feed components or subassemblies to main assembly lines from preparation or kitting areas.</p>
+				</div>
+			</div>
+
+			<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px; text-align: center;">Industry Applications:</h3>
+			<ul style="columns: 2; column-gap: 32px; max-width: 800px; margin: 0 auto;">
+				<li>Automotive parts transport</li>
+				<li>Aerospace component handling</li>
+				<li>Furniture and cabinet movement</li>
+				<li>Industrial equipment assembly</li>
+				<li>General manufacturing material handling</li>
+			</ul>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Why Choose Inline Tow Conveyor?"
+		cards={[
+			{
+				icon: Zap,
+				title: "Simple Operation",
+				description: "Gravity engagement and mechanical disengagement. No complex controls or operator training required."
+			},
+			{
+				icon: DollarSign,
+				title: "Cost-Effective",
+				description: "Simpler than loop systems for point-to-point applications. Lower installation and maintenance costs."
+			},
+			{
+				icon: LayoutIcon,
+				title: "Flexible Routing",
+				description: "Straight line, L-shape, U-shape, or zigzag configurations adapt to any facility layout."
+			}
+		]}
+	/>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Compatible Cart Systems</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px;">
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px;">Center Pin Tow Carts</h3>
+					<ul>
+						<li>Minimal concrete work (Gorilla Drive)</li>
+						<li>Dual pin crossover for exact spacing</li>
+						<li>Rotary tops available</li>
+						<li>Standard or custom designs</li>
+					</ul>
+					<h4 style="font-size: 18px; margin-top: 24px; margin-bottom: 12px;">Perfect For:</h4>
+					<ul class="compact">
+						<li>Assembly line operations</li>
+						<li>Material handling</li>
+						<li>Finishing systems</li>
+					</ul>
+					<p style="margin-top: 24px;">
+						<a href="/towline/center-tow-cart-system" style="color: #FF6B35; font-weight: 600; font-size: 16px;">Learn More →</a>
+					</p>
+				</div>
+
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px;">Side Pin Tow Carts</h3>
+					<ul>
+						<li>Zero concrete work required</li>
+						<li>Work on 3 sides of cart</li>
+						<li>Easy cart removal</li>
+						<li>Loop or inline configurations</li>
+					</ul>
+					<h4 style="font-size: 18px; margin-top: 24px; margin-bottom: 12px;">Perfect For:</h4>
+					<ul class="compact">
+						<li>Retrofit installations</li>
+						<li>Existing facilities</li>
+						<li>Multi-sided work access</li>
+					</ul>
+					<p style="margin-top: 24px;">
+						<a href="/towline/side-tow" style="color: #FF6B35; font-weight: 600; font-size: 16px;">Learn More →</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">RSI Towline Conveyor Systems</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/cptowcart.jpg" alt="Center Tow Cart System" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Center Tow Cart System</h3>
+						<p style="margin-bottom: 16px;">Minimal concrete work with patented Gorilla Drive. Ideal for assembly and material handling.</p>
+						<a href="/towline/center-tow-cart-system" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/sptowcart.jpg" alt="Side Tow Cart System" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Side Tow Cart System</h3>
+						<p style="margin-bottom: 16px;">Zero concrete work. Operators work on 3 sides without stepping over track.</p>
+						<a href="/towline/side-tow" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/liftcart.png" alt="Custom Designs" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Custom Designs</h3>
+						<p style="margin-bottom: 16px;">Custom-engineered solutions for any application. No challenge too complex.</p>
+						<a href="/towline/custom-designs" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTASection
+		title="Ready to Streamline Your Material Transport?"
+		description="Let's discuss how an Inline Tow Conveyor can improve efficiency in your facility."
+		primaryCta={{ text: "Request a Custom Quote", href: "/contact" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>
+
+<style>
+	ul {
+		line-height: 1.8;
+		margin-bottom: 24px;
+	}
+
+	ul li {
+		margin-bottom: 8px;
+	}
+
+	ol {
+		line-height: 1.8;
+		margin-bottom: 24px;
+		padding-left: 24px;
+	}
+
+	ol li {
+		margin-bottom: 8px;
+	}
+
+	h3 {
+		font-size: 24px;
+		color: #003D7A;
+		margin-bottom: 16px;
+		margin-top: 24px;
+	}
+
+	h3:first-child {
+		margin-top: 0;
+	}
+
+	h4 {
+		font-size: 20px;
+		color: #003D7A;
+		margin-bottom: 12px;
+		margin-top: 24px;
+	}
+
+	@media (max-width: 767px) {
+		section div[style*="grid-template-columns"] {
+			grid-template-columns: 1fr !important;
+		}
+
+		ul[style*="columns"] {
+			columns: 1 !important;
+		}
+	}
+</style>

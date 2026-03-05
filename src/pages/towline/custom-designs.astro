@@ -1,0 +1,333 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import IntroSection from '../../components/IntroSection.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Lightbulb, RotateCw, ArrowUp, Grid, Layers, Search, Pencil, CheckCircle, Award, Wrench, Target } from 'lucide-astro';
+import GradientHero from '../../components/GradientHero.astro';
+
+const title = 'Custom Tow Cart Designs | Engineered Solutions | RSI';
+const description = 'RSI custom-designs tow carts and conveyor systems for any application. Rotate 5,000 lbs with one hand. No application too complex. Expert engineering solutions.';
+---
+
+<Layout title={title} description={description}>
+	<GradientHero 
+		title="Custom Tow Cart Designs"
+		subtitle="No Application Too Complex"
+	/>
+
+	<IntroSection
+		icon={Lightbulb}
+		title="Engineering Solutions for Every Challenge"
+		content="So far, there has not been an application that we couldn't tackle! Our team has come across many situations where concepts seemed impossible, but through critical thinking we have come up with clever and unique solutions."
+		features={[
+			"Custom tow carts for any application",
+			"Specialized conveyor configurations",
+			"Ergonomic material handling systems",
+			"Complex assembly line solutions",
+			"Unique fixtures and tooling",
+			"Multi-function cart designs"
+		]}
+		paragraphs={[
+			"Our Approach: We will look at your assembly or material handling process and generate the best possible solution to improve ergonomics and takt time."
+		]}
+	/>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px;">Proven Custom Engineering</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<h3>No Complexity Too Great:</h3>
+					<p>To date, we have not turned away from a project due to "complexity". Our engineering team thrives on solving challenging material handling problems that others can't.</p>
+					
+					<h4>Engineering Expertise:</h4>
+					<ul class="checkmark-list">
+						<li>Rotate 5,000 lbs mechanically with one hand</li>
+						<li>Zero concrete work installations</li>
+						<li>Multi-axis cart movement</li>
+						<li>Integrated lift systems</li>
+						<li>Custom fixture integration</li>
+						<li>Ergonomic workstation design</li>
+					</ul>
+
+					<h4>Custom Design Process:</h4>
+					<ol>
+						<li>Analyze your current process</li>
+						<li>Identify pain points and bottlenecks</li>
+						<li>Engineer optimal solution</li>
+						<li>Design custom carts and fixtures</li>
+						<li>Manufacture to specifications</li>
+						<li>Install and commission system</li>
+					</ol>
+
+					<h4>Benefits:</h4>
+					<ul class="checkmark-list">
+						<li>Improved ergonomics</li>
+						<li>Reduced takt time</li>
+						<li>Increased productivity</li>
+						<li>Lower operator fatigue</li>
+						<li>Enhanced safety</li>
+					</ul>
+				</div>
+				<img src="/liftcart.png" alt="Custom lift cart design" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px;">Side Pin Tow Cart System</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<img src="/sptowcart.jpg" alt="Side tow cart system" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+				<div>
+					<h3>Trend-Setter for Assembly Lines:</h3>
+					<p>The Side Tow Cart System has become a trend-setter for assembly line applications throughout the states. With the use of Side Pin Tow Carts, this system can be installed with absolutely no concrete work, whatsoever!</p>
+					
+					<h4>Side Tow Advantages:</h4>
+					<ul class="checkmark-list">
+						<li>Zero concrete work required</li>
+						<li>Work on 3 sides of cart (no track obstruction)</li>
+						<li>Carts easily pulled off line</li>
+						<li>Loop or inline configurations</li>
+						<li>Faster installation</li>
+						<li>Ideal for existing facilities</li>
+						<li>Protected by US Patent #9,096,383</li>
+					</ul>
+
+					<h4>Perfect For:</h4>
+					<ul class="checkmark-list">
+						<li>Assembly line operations</li>
+						<li>Retrofit installations</li>
+						<li>Facilities with limited floor access</li>
+						<li>Operations requiring cart removal</li>
+						<li>Multi-sided work access</li>
+					</ul>
+
+					<p style="margin-top: 24px;">
+						<a href="/towline/side-tow" style="color: #FF6B35; font-weight: 600; font-size: 16px;">Learn More About Side Tow Carts →</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Custom Cart Capabilities"
+		cards={[
+			{
+				icon: RotateCw,
+				title: "Rotary Carts",
+				description: "Rotate 5,000 lbs with one hand. 360° rotation with 90° locking detents for operator convenience."
+			},
+			{
+				icon: ArrowUp,
+				title: "Lift Carts",
+				description: "Vertical lift systems for ergonomic positioning. Raise and lower product to optimal work height."
+			},
+			{
+				icon: Grid,
+				title: "Fixture Carts",
+				description: "Custom fixtures and tooling integrated into cart design. Product-specific holding solutions."
+			},
+			{
+				icon: Layers,
+				title: "Multi-Function",
+				description: "Combine rotation, lift, tilt, and transfer functions in one cart for complex operations."
+			}
+		]}
+	/>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Our Custom Design Process</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 48px;">
+				<div style="text-align: center;">
+					<Search size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">1. Analyze</h3>
+					<p>We study your current assembly or material handling process to identify challenges and opportunities.</p>
+				</div>
+				<div style="text-align: center;">
+					<Pencil size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">2. Engineer</h3>
+					<p>Our team designs custom solutions that improve ergonomics, reduce takt time, and increase efficiency.</p>
+				</div>
+				<div style="text-align: center;">
+					<CheckCircle size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">3. Deliver</h3>
+					<p>We manufacture, install, and commission your custom system with full support and training.</p>
+				</div>
+			</div>
+
+			<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px; text-align: center;">What We Consider:</h3>
+			<ul style="columns: 2; column-gap: 32px; max-width: 800px; margin: 0 auto;" class="checkmark-list">
+				<li>Product dimensions and weight</li>
+				<li>Assembly process requirements</li>
+				<li>Operator ergonomics</li>
+				<li>Facility layout constraints</li>
+				<li>Takt time targets</li>
+				<li>Budget parameters</li>
+				<li>Future flexibility needs</li>
+			</ul>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Real Custom Solutions</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px;">
+				<div>
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px;">Automotive Assembly</h3>
+					<ul class="checkmark-list">
+						<li>Dashboard assembly carts with rotation</li>
+						<li>Engine assembly carts with lift systems</li>
+						<li>Fuel system assembly with custom fixtures</li>
+						<li>Axle transport with specialized carriers</li>
+					</ul>
+
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px; margin-top: 32px;">Aerospace & Industrial</h3>
+					<ul class="checkmark-list">
+						<li>Aerospace component handling carts</li>
+						<li>Heavy equipment assembly carriers</li>
+						<li>Multi-station progressive carts</li>
+						<li>Transfer carts for routing flexibility</li>
+					</ul>
+				</div>
+
+				<div>
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px;">Furniture & Finishing</h3>
+					<ul class="checkmark-list">
+						<li>Cabinet finishing carts with rotation</li>
+						<li>Furniture assembly with ergonomic lift</li>
+						<li>Store fixture handling systems</li>
+						<li>Custom gelcoat application carts</li>
+					</ul>
+
+					<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px; margin-top: 32px;">Specialized Applications</h3>
+					<ul class="checkmark-list">
+						<li>Medical device assembly carts</li>
+						<li>Electronics assembly carriers</li>
+						<li>Food processing transport carts</li>
+						<li>Military equipment handling systems</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="background: #FFFFFF; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Why Choose RSI for Custom Designs?</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 48px;">
+				<div style="text-align: center;">
+					<Award size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Proven Expertise</h3>
+					<p>Decades of experience solving complex material handling challenges across multiple industries.</p>
+				</div>
+				<div style="text-align: center;">
+					<Wrench size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">Complete Solution</h3>
+					<p>Design, engineering, manufacturing, installation, and support—all from one source.</p>
+				</div>
+				<div style="text-align: center;">
+					<Target size={48} color="#003D7A" style="margin: 0 auto 16px;" />
+					<h3 style="font-size: 20px; margin-bottom: 12px;">No Limits</h3>
+					<p>We've never turned away a project due to complexity. If you can imagine it, we can build it.</p>
+				</div>
+			</div>
+
+			<h3 style="font-size: 24px; color: #003D7A; margin-bottom: 16px; text-align: center;">Our Track Record:</h3>
+			<ul style="columns: 2; column-gap: 32px; max-width: 800px; margin: 0 auto; list-style: none; padding: 0;" class="checkmark-list">
+				<li>1,200+ custom systems installed</li>
+				<li>Multiple patented innovations</li>
+				<li>Systems running 20+ years</li>
+				<li>Major clients: Daimler, Mercedes, Volvo, Trane</li>
+			</ul>
+		</div>
+	</section>
+
+	<section style="background: #F8F9FA; padding: 80px 20px;">
+		<div class="container" style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">RSI Towline Conveyor Systems</h2>
+			
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/sptowcart.jpg" alt="Side Tow Cart System" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Side Tow Cart System</h3>
+						<p style="margin-bottom: 16px;">Zero concrete work. Work on 3 sides without stepping over track. Patented design.</p>
+						<a href="/towline/side-tow" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/cptowcart.jpg" alt="Center Tow Cart System" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Center Tow Cart System</h3>
+						<p style="margin-bottom: 16px;">Minimal concrete work with Gorilla Drive. Dual pin crossover for exact spacing.</p>
+						<a href="/towline/center-tow-cart-system" style="color: #FF6B35; font-weight: 600;">Learn More →</a>
+					</div>
+				</div>
+
+				<div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+					<img src="/inline2-1.jpg" alt="Towline Applications" style="width: 100%; height: 200px; object-fit: cover;" />
+					<div style="padding: 24px;">
+						<h3 style="font-size: 20px; margin-bottom: 12px;">Towline Applications</h3>
+						<p style="margin-bottom: 16px;">See how RSI custom solutions solve real-world assembly and finishing challenges.</p>
+						<a href="/towline/applications" style="color: #FF6B35; font-weight: 600;">View Applications →</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTASection
+		title="Let's Solve Your Material Handling Challenge"
+		description="Our engineering team is ready to design a custom solution for your unique application."
+		primaryCta={{ text: "Discuss Your Project", href: "/contact" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>
+
+<style>
+	ul {
+		margin-bottom: 24px;
+	}
+
+	ol {
+		margin-bottom: 24px;
+		padding-left: 24px;
+	}
+
+	h3 {
+		font-size: 24px;
+		color: #003D7A;
+		margin-bottom: 16px;
+		margin-top: 24px;
+	}
+
+	h3:first-child {
+		margin-top: 0;
+	}
+
+	h4 {
+		font-size: 20px;
+		color: #003D7A;
+		margin-bottom: 12px;
+		margin-top: 24px;
+	}
+
+	@media (max-width: 767px) {
+		section div[style*="grid-template-columns"] {
+			grid-template-columns: 1fr !important;
+		}
+
+		ul[style*="columns"] {
+			columns: 1 !important;
+		}
+	}
+</style>

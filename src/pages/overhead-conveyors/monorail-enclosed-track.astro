@@ -1,0 +1,212 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Droplet, Zap, Shield, Package, CheckCircle, Settings } from 'lucide-astro';
+---
+
+<Layout 
+	title="Monorail Enclosed Track Conveyor | RSI" 
+	description="Monorail Enclosed Track conveyors eliminate contamination in finishing operations. Zero oil drips, no chain debris. Ideal for powder coating, paint, and e-coat systems up to 500 lbs per carrier."
+>
+	<GradientHero 
+		title="Enclosed Track for Clean Finishing Operations"
+		subtitle="Zero contamination for powder coating, paint, and e-coat systems up to 500 lbs per carrier"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Enclosed Track for Clean Finishing Operations</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">Monorail Enclosed Track conveyors handle light loads in finishing and powder coating environments where contamination kills quality. No exposed moving parts means no oil drips, no chain debris, and no damage to freshly finished products.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">Ideal for operations handling up to 500 lbs per carrier where product finish quality is critical.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Protect Your Finish Quality</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p style="margin-bottom: 16px;">The #1 cause of rejected parts in finishing operations? Contamination from the conveyor itself.</p>
+					<p style="margin-bottom: 16px;">Traditional overhead conveyors expose chains, trolleys, and moving parts above your products. Oil drips onto wet paint. Metal debris falls onto powder coat. Every drip means rework or scrap.</p>
+					<h3>Monorail Enclosed Track eliminates this:</h3>
+					<ul class="checkmark-list">
+						<li>Fully enclosed chain and trolley system</li>
+						<li>No exposed moving parts above products</li>
+						<li>Zero oil drips onto finished surfaces</li>
+						<li>No metal-on-metal debris contamination</li>
+					</ul>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Reduce finish defects by 80%+</li>
+						<li>Eliminate rework from conveyor contamination</li>
+						<li>Lower reject rates in paint and powder coat lines</li>
+					</ul>
+					<p style="margin-top: 24px;">The enclosed design also protects the conveyor from harsh finishing chemicals, extending system life in corrosive environments.</p>
+				</div>
+				<div>
+					<img src="/stevesnsons-1.png" alt="Enclosed track system" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Built for Finishing Operations"
+		columns={2}
+		cards={[
+			{
+				icon: Droplet,
+				title: 'Powder Coating Lines',
+				description: 'The most common application. Enclosed track prevents powder buildup on exposed chains while protecting finished parts from oil contamination. Powder doesn\'t accumulate inside the enclosed track. System runs clean for years.'
+			},
+			{
+				icon: Zap,
+				title: 'Liquid Paint Systems',
+				description: 'Wet paint is unforgiving—any oil drip ruins the finish. Enclosed track keeps lubricants contained, away from painted surfaces. Example: Automotive parts finishing with zero defects from conveyor contamination over 10+ years.'
+			},
+			{
+				icon: Shield,
+				title: 'E-Coat Operations',
+				description: 'Harsh chemicals in e-coat tanks corrode traditional conveyors. Enclosed track protects internal components from chemical exposure. 2-3x longer system life vs. exposed chain conveyors in e-coat environments.'
+			},
+			{
+				icon: Package,
+				title: 'Light Assembly',
+				description: 'Clean assembly operations for electronics, medical devices, or precision components where contamination control matters. Load capacity up to 500 lbs per carrier for light to medium assemblies.'
+			}
+		]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Fewer Parts, Less Maintenance</h2>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<CheckCircle size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Enclosed Track Design</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Single enclosed channel contains chain and trolleys</li>
+						<li>Sealed bearings prevent contamination ingress</li>
+						<li>Minimal lubrication points (oil stays inside)</li>
+					</ul>
+				</div>
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<Settings size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Versatile Configurations</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Straight runs, curves, and elevation changes</li>
+						<li>Horizontal and vertical curves available</li>
+						<li>Custom layouts to fit your facility</li>
+					</ul>
+				</div>
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+						<CheckCircle size={32} color="#FF6B35" />
+						<h3 style="font-size: 20px; color: #002147; margin: 0;">Low Maintenance</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Protected components last 2-3x longer</li>
+						<li>Fewer lubrication intervals</li>
+						<li>No cleaning of exposed chains</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 18px; color: #6C757D;">The simplicity of the enclosed design means fewer failure points and less downtime compared to complex overhead systems.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">Designed for Clean Environments</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px; text-align: center;">Most overhead conveyors are adapted from material handling applications. Monorail Enclosed Track is purpose-built for finishing operations where contamination control is critical.</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px;">
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">The Difference</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>Enclosed design from the ground up (not an add-on)</li>
+						<li>Optimized for light loads and clean environments</li>
+						<li>Proven in 100+ finishing installations</li>
+					</ul>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">vs. Traditional I-Beam</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>No exposed chains dripping oil</li>
+						<li>No trolley debris falling on products</li>
+						<li>Lower profile fits in tighter spaces</li>
+					</ul>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">vs. Inverted Conveyors</h3>
+					<ul class="checkmark-list" style="text-align: left;">
+						<li>Simpler design, easier maintenance</li>
+						<li>Lower cost for light-load applications</li>
+						<li>Faster installation</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 20px; font-weight: 600; color: #002147;">If finish quality matters, enclosed track is the right choice.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">Proven in Finishing Operations</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">100+ monorail enclosed track systems installed in powder coating, liquid paint, and e-coat operations.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;"><strong>Industries Using Enclosed Track:</strong> Automotive parts finishing, Furniture powder coating, Industrial equipment painting, Electronics assembly.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529;">Systems running 15+ years with minimal maintenance in harsh finishing environments.</p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Protect Your Finish Quality"
+		description="Tell us about your finishing operation. We'll design an enclosed track system that eliminates contamination."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'View All Products', href: '/products' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 32px 0 16px;
+	}
+
+	section div[style*="grid-template-columns: 1fr 1fr"],
+	section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 32px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+
+		section div[style*="grid-template-columns"] {
+			gap: 24px !important;
+		}
+	}
+</style>

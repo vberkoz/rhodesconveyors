@@ -1,0 +1,248 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GradientHero from '../components/GradientHero.astro';
+import CTASection from '../components/CTASection.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import NewsletterSection from '../components/NewsletterSection.astro';
+import { Lightbulb } from 'lucide-astro';
+
+const articles = [
+	{
+		id: 1,
+		category: 'Innovation',
+		date: 'March 15, 2024',
+		author: 'Art Rhodes',
+		title: 'RSI Announces Patent-Pending Zero-Resistance Trolley Design',
+		excerpt: 'Rhodes Systems International is proud to announce our latest innovation: a patent-pending zero-resistance trolley design for the RSI Highline Overhead Conveyor System. This breakthrough technology allows operators to disengage trolleys with ease.',
+		benefits: [
+			'Effortless manual disengagement by operators',
+			'Reduced wear on conveyor components',
+			'Improved ergonomics for production staff',
+			'Extended system lifespan',
+			'Lower maintenance requirements'
+		],
+		quote: 'This innovation represents the culmination of decades of engineering expertise. We\'ve solved a problem that has plagued overhead conveyor systems since their inception. Our zero-resistance design is a game-changer for manufacturers.',
+		link: '/overhead-conveyors/rhodes-highline/'
+	},
+	{
+		id: 2,
+		category: 'Company News',
+		date: 'January 10, 2024',
+		author: 'RSI Team',
+		title: 'Six Decades of Innovation: RSI Celebrates 60+ Years of Excellence',
+		excerpt: 'From a small Chicago machine shop in 1961 to a world-leading conveyor manufacturer, Rhodes Systems International celebrates over 60 years of continuous innovation and customer service.',
+		timeline: [
+			'1961: A and B Products, Inc. founded in Chicago',
+			'1972: Rhodes Machinery International (RMI) established',
+			'1979: Invention of Rhodes Towline and Highline Conveyor Systems',
+			'2006: Rebranded as Rhodes Systems International, Inc.',
+			'2024: Continuing innovation with patent-pending technologies'
+		],
+		quote: 'Our longevity is a testament to our commitment to quality, innovation, and customer service. We\'re proud to serve third-generation customers who trust RSI just as their grandparents did.',
+		link: '/about-rsi/'
+	},
+	{
+		id: 3,
+		category: 'Product Update',
+		date: 'January 17, 2018',
+		author: 'Art Rhodes',
+		title: 'Legacy Drive Phase Out: Introducing Superior Heritage (H) Drives',
+		excerpt: 'We would like to inform our customers who are currently operating with our original conveyor drive systems, also known as the "Legacy Drive", that production of these systems will be phased out on February 9, 2018.',
+		benefits: [
+			'Enhanced reliability and performance',
+			'Reduced maintenance requirements',
+			'Improved energy efficiency',
+			'Automatic pneumatic take-up system',
+			'Extended component lifespan',
+			'Better integration with modern controls'
+		],
+		content: 'While the Legacy Drive application has proven itself in many regards through the years, we have since designed and achieved superior performance with our new drive systems through cutting-edge technology, innovative engineering, and improved capabilities. We refer to these new drive systems as our Heritage (H) Drives.',
+		link: '/contact-us/'
+	},
+	{
+		id: 4,
+		category: 'Innovation',
+		date: 'December 25, 2017',
+		author: 'Art Rhodes',
+		title: 'Surface-Mounted "Gorilla" Drive Eliminates Concrete Work',
+		excerpt: 'Our most recent innovation to the legendary Towline is the Surface Mounted "Gorilla" Drive! Say goodbye to monumental concrete pits, as this drive requires little to NO concrete work!',
+		benefits: [
+			'Surface-mounted installation (no pit required)',
+			'Suitable for in-floor or on-floor applications',
+			'Virtually maintenance-free operation',
+			'Very few moving parts',
+			'Standard spring-operated take-up system',
+			'Automatic chain oiler included',
+			'Rapid installation with minimal facility disruption'
+		],
+		quote: 'The Gorilla Drive has transformed how we approach conveyor installations. Customers can now install a complete system in days instead of weeks, with minimal disruption to their existing operations.',
+		link: '/towline/'
+	},
+	{
+		id: 5,
+		category: 'Patents',
+		date: 'September 8, 2023',
+		author: 'RSI Engineering Team',
+		title: 'RSI Awarded US Patent #9,096,383 for Dual Pin Crossover System',
+		excerpt: 'Rhodes Systems International has been awarded US Patent #9,096,383 for our innovative Dual Pin Crossover design, a breakthrough solution for maintaining exact cart spacing in synchronous conveying applications.',
+		benefits: [
+			'Eliminates need for air-actuated cylinders at drive sections',
+			'Maintains exact center spacing for consistent takt times',
+			'Reduces system complexity and maintenance',
+			'Improves reliability in critical assembly operations',
+			'Applicable to both center and side tow cart systems'
+		],
+		quote: 'This patent represents the kind of practical problem-solving that defines RSI. We don\'t just engineer systems—we engineer solutions to real-world manufacturing challenges.',
+		link: '/about-rsi/'
+	},
+	{
+		id: 6,
+		category: 'Innovation',
+		date: 'April 12, 2023',
+		author: 'RSI Engineering Team',
+		title: 'Dripless Enclosed Track Eliminates Contamination in Finishing Operations',
+		excerpt: 'RSI\'s proprietary dripless enclosed track design for the Highline Overhead Conveyor represents a major advancement in finishing line technology, eliminating oil and dirt contamination that plagues traditional overhead systems.',
+		benefits: [
+			'Eliminates finish contamination',
+			'Reduces rejected parts and rework costs',
+			'Improves product quality',
+			'Cleaner production environment',
+			'Lower maintenance requirements'
+		],
+		quote: 'In finishing operations, contamination is the enemy of quality. Our dripless track design solves a problem that has cost manufacturers millions in rejected parts and rework.',
+		link: '/overhead-conveyors/rhodes-highline/'
+	}
+];
+---
+
+<Layout 
+	title="News & Updates | RSI Conveyor Innovations | Rhodes Systems"
+	description="Stay updated on the latest conveyor system innovations from Rhodes Systems International. New patents, product launches, and industry insights from three generations of inventors."
+>
+	<GradientHero 
+		title="News & Innovation Updates"
+		subtitle="The Latest from Three Generations of Conveyor Innovators"
+		primaryCta={{ text: "Get a Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "View Products", href: "/towline" }}
+	/>
+
+	<section class="section-white">
+		<div class="container intro-content">
+			<Lightbulb size={64} strokeWidth={1.5} color="#003D7A" />
+			<h2>Innovation Never Stops at RSI</h2>
+			<p>Stay informed about the latest developments in conveyor technology from Rhodes Systems International. From new patents to product launches, we're continuously pushing the boundaries of what's possible in material handling and assembly line systems.</p>
+			<blockquote>"We will never become a sleepy company! Never!" <span>- Art Rhodes, President & CEO</span></blockquote>
+		</div>
+	</section>
+
+	<section class="section-light">
+		<div class="container">
+			<div class="articles-grid">
+				{articles.map(article => (
+					<ArticleCard {...article} />
+				))}
+			</div>
+		</div>
+	</section>
+
+	<NewsletterSection />
+
+	<CTASection 
+		title="Ready to Experience RSI Innovation?"
+		description="Let's discuss how our patented conveyor systems can transform your production line."
+		primaryCta={{ text: "Request a Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-light {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.intro-content {
+		max-width: 900px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.intro-content svg {
+		margin: 0 auto 32px;
+		opacity: 0.9;
+	}
+
+	.intro-content h2 {
+		font-size: 2.25rem;
+		color: #002147;
+		margin-bottom: 24px;
+	}
+
+	.intro-content p {
+		font-size: 18px;
+		line-height: 1.8;
+		color: #212529;
+		margin-bottom: 32px;
+	}
+
+	.intro-content blockquote {
+		font-size: 20px;
+		font-style: italic;
+		color: #003D7A;
+		margin: 40px 0 0;
+		padding: 24px;
+		background: #F8F9FA;
+		border-left: 4px solid #FF6B35;
+		border-radius: 4px;
+	}
+
+	.intro-content blockquote span {
+		display: block;
+		margin-top: 12px;
+		font-size: 16px;
+		font-style: normal;
+		font-weight: 600;
+		color: #6C757D;
+	}
+
+	.articles-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 40px;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (max-width: 1023px) {
+		.articles-grid {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-white,
+		.section-light {
+			padding: 40px 16px;
+		}
+
+		.intro-content h2 {
+			font-size: 1.75rem;
+		}
+
+		.intro-content p {
+			font-size: 16px;
+		}
+
+		.intro-content blockquote {
+			font-size: 18px;
+			padding: 20px;
+		}
+	}
+</style>
+</Layout>

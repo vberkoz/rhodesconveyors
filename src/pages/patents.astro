@@ -1,0 +1,464 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { FileText, Download, Award } from 'lucide-astro';
+
+const patents = [
+	{
+		number: 'US9096383',
+		title: 'Advanced Overhead Conveyor System',
+		year: '2015',
+		generation: 'Third Generation',
+		description: 'Patent-pending innovations in overhead conveyor technology with zero-resistance trolley design.',
+		pdf: '/US9096383.pdf'
+	},
+	{
+		number: 'US5549050',
+		title: 'Conveyor Drive System',
+		year: '1996',
+		generation: 'Second Generation',
+		description: 'Improved drive mechanism for enhanced efficiency and reduced maintenance requirements.',
+		pdf: '/US5549050.pdf'
+	},
+	{
+		number: 'US5538126',
+		title: 'Tow Cart Assembly',
+		year: '1996',
+		generation: 'Second Generation',
+		description: 'Custom tow cart design for variable spacing and flexible production lines.',
+		pdf: '/US5538126.pdf'
+	},
+	{
+		number: 'US5368152',
+		title: 'Material Handling System',
+		year: '1994',
+		generation: 'Second Generation',
+		description: 'Innovative material handling solutions for assembly line applications.',
+		pdf: '/US5368152.pdf'
+	},
+	{
+		number: 'US5299680',
+		title: 'Conveyor Track System',
+		year: '1994',
+		generation: 'Second Generation',
+		description: 'Enhanced track design for improved load capacity and durability.',
+		pdf: '/US5299680.pdf'
+	},
+	{
+		number: 'US5065678',
+		title: 'Power and Free Conveyor',
+		year: '1991',
+		generation: 'Second Generation',
+		description: 'Power and free system with accumulation capabilities for flexible manufacturing.',
+		pdf: '/US5065678.pdf'
+	},
+	{
+		number: 'US4944228',
+		title: 'Trolley Assembly',
+		year: '1990',
+		generation: 'First Generation',
+		description: 'Foundational trolley design that set the standard for overhead conveyor systems.',
+		pdf: '/US4944228.pdf'
+	},
+	{
+		number: 'US4770285',
+		title: 'Chain Drive Mechanism',
+		year: '1988',
+		generation: 'First Generation',
+		description: 'Revolutionary chain drive system for reliable long-term operation.',
+		pdf: '/US4770285.pdf'
+	},
+	{
+		number: 'US4638740',
+		title: 'Overhead Conveyor System',
+		year: '1987',
+		generation: 'First Generation',
+		description: 'Original patented overhead conveyor design by Elmer Rhodes.',
+		pdf: '/US4638740.pdf'
+	}
+];
+---
+
+<Layout title="Our Patents | 23+ US Patents | Rhodes Systems International" description="Explore RSI's 23+ US patents spanning three generations of conveyor innovation. View our patented overhead conveyor systems, tow cart designs, and drive mechanisms.">
+	<!-- Hero Section -->
+	<section class="hero-patents">
+		<div class="hero-overlay"></div>
+		<div class="container hero-content">
+			<h1>23+ US Patents: Three Generations of Innovation</h1>
+			<p class="hero-subtitle">Six decades of engineering excellence and proprietary conveyor technology</p>
+			<div class="hero-cta-group">
+				<a href="#patents-grid" class="btn-primary">View Our Patents</a>
+				<a href="/contact" class="btn-secondary-light">Request Consultation</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Innovation Story Section -->
+	<section class="section-white">
+		<div class="container">
+			<div class="innovation-intro">
+				<Award size={64} strokeWidth={1.5} color="#003D7A" />
+				<h2>A Legacy of Invention</h2>
+				<p>Since 1961, Rhodes Systems International has been at the forefront of conveyor innovation. Our 23+ US patents represent three generations of inventors dedicated to solving complex material handling challenges with proprietary technology.</p>
+				<p>From Elmer Rhodes' original overhead conveyor designs to today's patent-pending Highline system, RSI continues to push the boundaries of what's possible in conveyor engineering.</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- Patents Grid Section -->
+	<section id="patents-grid" class="section-gray">
+		<div class="container">
+			<h2>Our Patent Portfolio</h2>
+			<p class="section-subtitle">Explore our patented innovations in conveyor technology</p>
+			
+			<div class="patents-grid">
+				{patents.map((patent) => (
+					<div class="patent-card">
+						<div class="patent-header">
+							<FileText size={48} strokeWidth={1.5} color="#003D7A" />
+							<span class="patent-generation">{patent.generation}</span>
+						</div>
+						<h3>{patent.number}</h3>
+						<h4>{patent.title}</h4>
+						<p class="patent-year">Granted: {patent.year}</p>
+						<p class="patent-description">{patent.description}</p>
+						<div class="patent-actions">
+							<a href={patent.pdf} target="_blank" rel="noopener noreferrer" class="btn-view-patent">
+								<FileText size={20} />
+								View Patent PDF
+							</a>
+							<a href={patent.pdf} download class="btn-download-patent">
+								<Download size={20} />
+							</a>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<!-- CTA Section -->
+	<section class="cta-section">
+		<div class="container text-center">
+			<h2>Ready to Experience Patented Innovation?</h2>
+			<p>Discover how our proprietary technology can transform your production line</p>
+			<div class="cta-buttons">
+				<a href="/contact" class="btn-primary">Get Your Custom Quote</a>
+				<a href="/products" class="btn-secondary-light">Explore Our Products</a>
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	/* Hero Section */
+	.hero-patents {
+		position: relative;
+		min-height: 500px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background: linear-gradient(135deg, #002147 0%, #003D7A 100%);
+		color: white;
+		text-align: center;
+		padding: 80px 20px;
+	}
+
+	.hero-overlay {
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: url('/conveyor-hero.jpg') center/cover;
+		opacity: 0.15;
+	}
+
+	.hero-content {
+		position: relative;
+		z-index: 1;
+		max-width: 900px;
+	}
+
+	.hero-patents h1 {
+		font-size: 48px;
+		margin-bottom: 24px;
+		color: white;
+	}
+
+	.hero-subtitle {
+		font-size: 20px;
+		margin-bottom: 40px;
+		color: rgba(255, 255, 255, 0.9);
+	}
+
+	.hero-cta-group {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	/* Innovation Intro */
+	.innovation-intro {
+		max-width: 900px;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.innovation-intro svg {
+		margin: 0 auto 24px;
+	}
+
+	.innovation-intro h2 {
+		margin-bottom: 24px;
+	}
+
+	.innovation-intro p {
+		font-size: 18px;
+		line-height: 1.8;
+		color: #212529;
+		margin-bottom: 16px;
+	}
+
+	/* Patents Grid */
+	.patents-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 24px;
+		margin-top: 48px;
+	}
+
+	.patent-card {
+		background: white;
+		border-radius: 12px;
+		padding: 32px;
+		box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+		transition: transform 300ms ease, box-shadow 300ms ease;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.patent-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	}
+
+	.patent-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		margin-bottom: 16px;
+	}
+
+	.patent-generation {
+		font-size: 12px;
+		font-weight: 600;
+		color: #FF6B35;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+
+	.patent-card h3 {
+		font-size: 24px;
+		color: #003D7A;
+		margin-bottom: 8px;
+		font-family: 'Abril Fatface', serif;
+	}
+
+	.patent-card h4 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 8px;
+		font-weight: 600;
+	}
+
+	.patent-year {
+		font-size: 14px;
+		color: #6C757D;
+		margin-bottom: 16px;
+	}
+
+	.patent-description {
+		font-size: 16px;
+		line-height: 1.6;
+		color: #212529;
+		margin-bottom: 24px;
+		flex-grow: 1;
+	}
+
+	.patent-actions {
+		display: flex;
+		gap: 8px;
+		margin-top: auto;
+	}
+
+	.btn-view-patent {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		padding: 12px 20px;
+		background: #003D7A;
+		color: white;
+		text-decoration: none;
+		border-radius: 4px;
+		font-size: 14px;
+		font-weight: 600;
+		transition: background 200ms ease;
+	}
+
+	.btn-view-patent:hover {
+		background: #002147;
+	}
+
+	.btn-download-patent {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 12px 16px;
+		background: #F8F9FA;
+		color: #003D7A;
+		text-decoration: none;
+		border-radius: 4px;
+		transition: background 200ms ease;
+	}
+
+	.btn-download-patent:hover {
+		background: #E9ECEF;
+	}
+
+	/* Section Styles */
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	.section-subtitle {
+		text-align: left;
+		font-size: 18px;
+		color: #6C757D;
+		margin-top: 8px;
+		margin-bottom: 24px;
+	}
+
+	/* CTA Section */
+	.cta-section {
+		background: #002147;
+		color: white;
+		padding: 96px 20px;
+		text-align: center;
+	}
+
+	.cta-section h2 {
+		color: white;
+		margin-bottom: 16px;
+	}
+
+	.cta-section p {
+		font-size: 18px;
+		color: rgba(255, 255, 255, 0.9);
+		margin-bottom: 40px;
+	}
+
+	.cta-buttons {
+		display: flex;
+		gap: 16px;
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	/* Buttons */
+	.btn-primary {
+		background: #FF6B35;
+		color: white;
+		padding: 16px 32px;
+		text-decoration: none;
+		border-radius: 4px;
+		font-size: 16px;
+		font-weight: 600;
+		transition: all 200ms ease;
+		display: inline-block;
+	}
+
+	.btn-primary:hover {
+		background: #E55A28;
+		transform: scale(1.05);
+		box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+	}
+
+	.btn-secondary-light {
+		background: transparent;
+		color: white;
+		padding: 16px 32px;
+		text-decoration: none;
+		border-radius: 4px;
+		border: 2px solid white;
+		font-size: 16px;
+		font-weight: 600;
+		transition: all 200ms ease;
+		display: inline-block;
+	}
+
+	.btn-secondary-light:hover {
+		background: white;
+		color: #002147;
+	}
+
+	/* Responsive */
+	@media (max-width: 1023px) {
+		.patents-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.hero-patents h1 {
+			font-size: 32px;
+		}
+
+		.hero-subtitle {
+			font-size: 18px;
+		}
+
+		.hero-cta-group {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.hero-cta-group .btn-primary,
+		.hero-cta-group .btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+
+		.patents-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+
+		.cta-section {
+			padding: 64px 16px;
+		}
+
+		.cta-buttons {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.cta-buttons .btn-primary,
+		.cta-buttons .btn-secondary-light {
+			width: 100%;
+			max-width: 300px;
+		}
+	}
+</style>

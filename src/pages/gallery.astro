@@ -1,0 +1,430 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GradientHero from '../components/GradientHero.astro';
+import IntroSection from '../components/IntroSection.astro';
+import CTASection from '../components/CTASection.astro';
+import { Play, Video, Wrench, Lightbulb, MoveVertical, RotateCw, Layers, Puzzle, Gauge, Shield, Car, Armchair, Droplet, Factory } from 'lucide-astro';
+
+const videos = [
+	{ id: '7b24129nP_E', title: 'Towline Conveyor Overview', description: 'Complete overview of the RSI Tow Line Conveyor System showing in-floor and on-floor configurations for assembly and finishing applications.', category: 'overview' },
+	{ id: 'iGgG3qCi06Y', title: 'Cart Release Mechanism', description: 'Detailed animation showing pneumatic and electric cart release systems. See how carts are controlled at workstations with 4-way valves and cylinders.', category: 'animation' },
+	{ id: 'uM_yvwO6V4s', title: 'Workstation Operation', description: 'How workstations function along the conveyor path. Carts disengage for predetermined times, allowing work to be performed without walking with the conveyor.', category: 'animation' },
+	{ id: 'lxLgIb2BfMM', title: 'Wheel Turner (Pin Turner)', description: 'RSI Pin Turner rotates cart tops 90 degrees before accumulation areas, minimizing space requirements with smooth, steady translation.', category: 'feature' },
+	{ id: 'Xx1YyLP7IZ4', title: 'Vertical Lift System', description: 'Adjustable vertical lift fixture allows varying work heights at different stations, meeting ergonomic positioning requirements for operators.', category: 'feature' },
+	{ id: 'ZO-RG83gV6Y', title: 'Conveyor Transfer System', description: 'Transfer system moves product between multiple conveyors, bypassing stations as needed. Perfect for Just-in-Time and Lean manufacturing (Kaizen).', category: 'feature' },
+	{ id: 'r4QQqYewjh8', title: 'Side Pin Cart', description: 'Side-pin cart allows personnel to work on 3 sides without stepping over the conveyor. Surface-mounted towline with all benefits of in-floor systems.', category: 'feature' },
+	{ id: 'eqCqb_01YbU', title: 'Easy Modifications', description: 'See how simple it is to modify existing RSI Towline systems. Add sections, turns, and workstations with minimal downtime.', category: 'feature' },
+	{ id: '33LEggSQuuA', title: 'Easy Installation', description: 'Installation process from start to finish. All engineering performed beforehand gives RSI Towline an air of simplicity.', category: 'installation' },
+	{ id: 'RTNDbOdTv4U', title: 'Drive Systems', description: 'Overview of RSI drive systems showing low-maintenance, self-contained units with integrated take-up and oiler.', category: 'drive' },
+	{ id: 'nTiCUAQgE_U', title: 'Drive Options', description: 'Series #3000 in-floor pitted drive and Series #5000 surface-mounted drive. Both are low-maintenance, self-contained, and time-tested.', category: 'drive' },
+	{ id: 'F9Kymi3vgm4', title: 'Cart Rotation', description: 'Cart top rotation allows operators to stay in one area without moving. Product always between operator and filters. Locks every 90 degrees.', category: 'feature' },
+	{ id: '8tDH4b0n5UE', title: 'Anti-Backup System', description: 'Anti-backup with backup rail allows last cart in accumulation to fully disengage, eliminating rocking or surging for totally smooth operation.', category: 'feature' },
+	{ id: '9au4925ekVw', title: 'Accumulation Areas', description: 'Cart accumulation with 90-degree rotation allows end-to-end queuing with smaller footprint, saving valuable plant space.', category: 'feature' },
+	{ id: 'ImR2q-eoIQI', title: 'System Demonstration', description: 'Live demonstration of RSI Towline Conveyor System showing all features working together in real-world application.', category: 'demo' },
+	{ id: 'CI1E0ZqH6Lw', title: 'Full System Overview', description: 'Comprehensive overview of complete RSI conveyor system installation showing integration of all components.', category: 'overview' }
+];
+
+const photos = [
+	'/20170512_105330.png', '/20160805_085850.jpg', '/20170512_105338.png', '/20171006_101826.jpg',
+	'/IMG_0632.jpg', '/20171006_101740.jpg', '/20170629_082400.jpg', '/20170629_082348.jpg',
+	'/20170627_095832.jpg', '/20170627_095402.jpg', '/20170626_115021.jpg', '/20170626_112218.jpg',
+	'/20170626_112200.jpg', '/20170526_154746.jpg', '/20170526_154633.jpg', '/20170526_154619.jpg',
+	'/20170520_104759.jpg', '/20170512_105352.jpg'
+];
+---
+
+<Layout title="Project Gallery | RSI Conveyor System Installations & Videos" description="Explore Rhodes Systems International's project gallery. Watch conveyor system videos and view installation photos showcasing our patented overhead and floor conveyor technology.">
+	<GradientHero 
+		title="See Our Conveyor Systems in Action"
+		subtitle="Videos, Animations & Installation Photos"
+		primaryCta={{ text: 'Get Your Custom Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'View Products', href: '/products' }}
+	/>
+
+	<IntroSection 
+		icon={Play}
+		title="Innovation You Can See"
+		paragraphs={[
+			"Explore our gallery of conveyor system installations, technical animations, and demonstration videos. See how RSI's patented technology solves real-world material handling challenges across multiple industries.",
+			"From assembly line conveyors to finishing systems, our gallery showcases the versatility, reliability, and innovation that sets RSI apart."
+		]}
+	/>
+
+	<section class="section-gray">
+		<div class="container">
+			<h2>Conveyor System Videos & Animations</h2>
+			<p class="section-subtext">Watch our systems in action and learn how each component works</p>
+			
+			<div class="video-grid">
+				{videos.map(video => (
+					<div class="video-card">
+						<div class="video-wrapper">
+							<iframe 
+								src={`https://www.youtube.com/embed/${video.id}`}
+								title={video.title}
+								frameborder="0"
+								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+								allowfullscreen
+								loading="lazy"
+							></iframe>
+						</div>
+						<div class="video-info">
+							<h3>{video.title}</h3>
+							<p>{video.description}</p>
+						</div>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="section-white">
+		<div class="container">
+			<h2>What You'll See in Our Gallery</h2>
+			<div class="cards-grid cols-4">
+				<div class="icon-card">
+					<Video size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Technical Animations</h3>
+					<p>Detailed animations showing how each component works, from cart release to accumulation systems.</p>
+				</div>
+				<div class="icon-card">
+					<Play size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Live Demonstrations</h3>
+					<p>Real-world footage of RSI systems in operation at customer facilities worldwide.</p>
+				</div>
+				<div class="icon-card">
+					<Wrench size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Installation Process</h3>
+					<p>See how straightforward RSI installation is, from planning to commissioning.</p>
+				</div>
+				<div class="icon-card">
+					<Lightbulb size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Innovative Features</h3>
+					<p>Discover patented technology like zero-resistance trolleys, pin turners, and anti-backup systems.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section-gray">
+		<div class="container">
+			<h2>Completed Installation Gallery</h2>
+			<p class="section-subtext">Real projects from automotive, aerospace, furniture, and industrial facilities</p>
+			
+			<div class="photo-grid">
+				{photos.map(photo => (
+					<div class="photo-item">
+						<img src={photo} alt="RSI Conveyor System Installation" loading="lazy" />
+					</div>
+				))}
+			</div>
+			
+			<div class="gallery-cta">
+				<a href="/recent-client-project-list" class="btn-primary">View All Projects →</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="section-white">
+		<div class="container">
+			<h2>See These Features in Action</h2>
+			<div class="cards-grid cols-3">
+				<div class="icon-card">
+					<MoveVertical size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Power & Free Operation</h3>
+					<p>Variable cart spacing and zero-pressure accumulation. Carts engage and disengage automatically at workstations.</p>
+				</div>
+				<div class="icon-card">
+					<RotateCw size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Cart Rotation</h3>
+					<p>360-degree cart top rotation with 90-degree locking detents. Operators stay in one position while product rotates.</p>
+				</div>
+				<div class="icon-card">
+					<Layers size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Close Pack Accumulation</h3>
+					<p>Queue 100+ carts end-to-end with 90-degree rotation, saving valuable floor space in critical areas.</p>
+				</div>
+				<div class="icon-card">
+					<Puzzle size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Modular Design</h3>
+					<p>Easy modifications and expansions. Add sections, turns, and workstations with minimal downtime.</p>
+				</div>
+				<div class="icon-card">
+					<Gauge size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Variable Centers</h3>
+					<p>Infinite cart spacing options. Every horizontal chain link is a potential cart center for ultimate flexibility.</p>
+				</div>
+				<div class="icon-card">
+					<Shield size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Zero-Resistance Trolleys</h3>
+					<p>Patent-pending design eliminates friction. Operators can disengage trolleys with ease for smooth operation.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section-gray">
+		<div class="container">
+			<h2>Applications Across Multiple Industries</h2>
+			<div class="cards-grid cols-4">
+				<div class="icon-card">
+					<Car size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Automotive & Aerospace</h3>
+					<p>Assembly lines, finishing systems, axle transport, dashboard assembly, fuel system assembly.</p>
+				</div>
+				<div class="icon-card">
+					<Armchair size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Furniture & Cabinetry</h3>
+					<p>Chop and gel finishing systems, paint lines, stain lines, material handling for wood products.</p>
+				</div>
+				<div class="icon-card">
+					<Droplet size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>Composites & Plastics</h3>
+					<p>Turn-key finishing systems for composite parts, gelcoat application, material transport.</p>
+				</div>
+				<div class="icon-card">
+					<Factory size={48} strokeWidth={1.5} color="#003D7A" />
+					<h3>General Industrial</h3>
+					<p>Material handling, assembly operations, finishing lines for diverse manufacturing applications.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="section-white">
+		<div class="container">
+			<h2>System Specifications</h2>
+			<div class="specs-grid">
+				<div class="spec-column">
+					<h3>Towline Conveyor Systems</h3>
+					<ul class="checkmark-list">
+						<li><strong>System Length:</strong> 30 feet to 7,200+ feet</li>
+						<li><strong>Cart Spacing:</strong> Variable (infinite centers)</li>
+						<li><strong>Load Capacity:</strong> Custom per application</li>
+						<li><strong>Speed:</strong> Variable (adjustable drives)</li>
+						<li><strong>Configuration:</strong> In-floor or on-floor</li>
+						<li><strong>Turns:</strong> 90° and 180° available</li>
+						<li><strong>Accumulation:</strong> 100+ carts close-pack</li>
+					</ul>
+				</div>
+				<div class="spec-column">
+					<h3>Highline Overhead Systems</h3>
+					<ul class="checkmark-list">
+						<li><strong>Load Capacity:</strong> Up to 1,000 lbs per load bar</li>
+						<li><strong>Turn Radius:</strong> 2-foot minimum</li>
+						<li><strong>Track:</strong> Dripless enclosed design</li>
+						<li><strong>Trolleys:</strong> Zero-resistance, patent-pending</li>
+						<li><strong>Elevation:</strong> Variable height capability</li>
+						<li><strong>Switching:</strong> Alternate route capability</li>
+						<li><strong>Control:</strong> HMI with real-time data</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<CTASection 
+		title="Ready to See RSI in Your Facility?"
+		description="Schedule a consultation to discuss how our conveyor systems can transform your production line."
+		primaryCta={{ text: 'Request a Custom Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'Call Us: (502) 213-3865', href: 'tel:+15022133865' }}
+	/>
+</Layout>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.section-gray {
+		background: #F8F9FA;
+		padding: 80px 20px;
+	}
+
+	h2 {
+		text-align: center;
+		font-size: 36px;
+		color: #002147;
+		margin-bottom: 16px;
+	}
+
+	.section-subtext {
+		text-align: center;
+		font-size: 18px;
+		color: #6C757D;
+		margin-bottom: 48px;
+	}
+
+	.video-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 32px;
+		margin-top: 48px;
+	}
+
+	.video-card {
+		background: white;
+		border-radius: 8px;
+		overflow: hidden;
+		box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+		transition: transform 300ms ease, box-shadow 300ms ease;
+	}
+
+	.video-card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+	}
+
+	.video-wrapper {
+		position: relative;
+		padding-bottom: 56.25%;
+		height: 0;
+		overflow: hidden;
+	}
+
+	.video-wrapper iframe {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	.video-info {
+		padding: 24px;
+	}
+
+	.video-info h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 8px;
+	}
+
+	.video-info p {
+		font-size: 14px;
+		line-height: 1.6;
+		color: #6C757D;
+	}
+
+	.photo-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 16px;
+		margin-top: 48px;
+	}
+
+	.photo-item {
+		aspect-ratio: 4/3;
+		overflow: hidden;
+		border-radius: 4px;
+		cursor: pointer;
+		transition: transform 300ms ease;
+	}
+
+	.photo-item:hover {
+		transform: scale(1.05);
+	}
+
+	.photo-item img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.gallery-cta {
+		text-align: center;
+		margin-top: 48px;
+	}
+
+	.specs-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 48px;
+		max-width: 1000px;
+		margin: 48px auto 0;
+	}
+
+	.spec-column h3 {
+		font-size: 24px;
+		color: #002147;
+		margin-bottom: 24px;
+	}
+
+	.cards-grid {
+		display: grid;
+		gap: 24px;
+		margin-top: 48px;
+	}
+
+	.cols-3 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.cols-4 {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.icon-card {
+		text-align: center;
+		padding: 32px 24px;
+	}
+
+	.icon-card svg {
+		margin: 0 auto 16px;
+	}
+
+	.icon-card h3 {
+		font-size: 18px;
+		color: #002147;
+		margin-bottom: 12px;
+	}
+
+	.icon-card p {
+		font-size: 15px;
+		line-height: 1.6;
+		color: #6C757D;
+	}
+
+	@media (max-width: 1023px) {
+		.video-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		.photo-grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		.cols-3,
+		.cols-4 {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-white,
+		.section-gray {
+			padding: 40px 16px;
+		}
+
+		h2 {
+			font-size: 28px;
+		}
+
+		.video-grid,
+		.photo-grid {
+			grid-template-columns: 1fr;
+			gap: 24px;
+		}
+
+		.specs-grid {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+
+		.cols-3,
+		.cols-4 {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

@@ -1,0 +1,221 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { StopCircle, Layers, Phone, Weight, RotateCw, TrendingUp, Zap, Monitor } from 'lucide-astro';
+---
+
+<Layout 
+	title="Rhodes Highline Overhead Conveyor | RSI" 
+	description="Patent-pending dripless overhead conveyor. Handle up to 1,000 lbs per load bar with zero contamination. Top-open enclosed track design for finishing operations requiring capacity and cleanliness."
+>
+	<GradientHero 
+		title="Patent-Pending Dripless Overhead Conveyor"
+		subtitle="Handle up to 1,000 lbs per load bar while protecting finished products from oil drips and debris"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Patent-Pending Dripless Overhead Conveyor</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">Rhodes Highline combines the load capacity of I-beam systems with the contamination control of enclosed track. Handle up to 1,000 lbs per load bar while protecting finished products from oil drips and debris.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">The unique top-open enclosed track design keeps lubricants contained while providing easy access for maintenance. Perfect for finishing operations requiring both capacity and cleanliness.</p>
+			<img src="/highline2.jpg" alt="Rhodes Highline Overhead Conveyor" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Zero Contamination, Heavy Capacity</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p style="margin-bottom: 24px;">Traditional overhead conveyors force a choice: heavy capacity with exposed chains (contamination risk) or enclosed track with limited capacity.</p>
+					<p style="margin-bottom: 24px; font-weight: 600; font-size: 18px; color: #002147;">Rhodes Highline eliminates the compromise.</p>
+					<h3>Unique Top-Open Enclosed Track:</h3>
+					<ul class="checkmark-list">
+						<li>Oil and dirt contained (open only on top)</li>
+						<li>No drips onto products below</li>
+						<li>Handles up to 1,000 lbs per load bar</li>
+						<li>Easy maintenance access from above</li>
+					</ul>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Eliminate finish defects from conveyor contamination</li>
+						<li>Handle heavier loads than standard enclosed track</li>
+						<li>Reduce rework and rejected parts</li>
+						<li>Lower maintenance costs vs. traditional I-beam</li>
+					</ul>
+					<p style="margin-top: 24px; font-weight: 600;">Proven Results:</p>
+					<p>Finishing operations report 90%+ reduction in conveyor-related defects while handling 2-3x heavier loads than standard enclosed systems.</p>
+				</div>
+				<div>
+					<img src="/highline2.jpg" alt="Highline dripless design" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Advanced Control for Complex Operations"
+		columns={2}
+		cards={[
+			{
+				icon: StopCircle,
+				title: 'Stop Stations',
+				description: 'Stop carriers at specific locations for extended processing while the rest of the line continues operating. Use Case: Rotate parts in paint booths for complete coverage while other carriers keep moving. Benefit: Optimize processing time without stopping production.'
+			},
+			{
+				icon: Layers,
+				title: 'Carrier Accumulation (Close Pack)',
+				description: 'Queue carriers tightly together to save floor space in critical areas like ovens, flash tunnels, and cool-down zones. Real Impact: Save 40% floor space in expensive processing equipment. Reduce capital costs for ovens and booths.'
+			},
+			{
+				icon: Phone,
+				title: 'Carrier-on-Call',
+				description: 'Queue carriers before and after variable-time stations. Complex parts get extra processing time, simple parts move through quickly. Flexibility: Handle mixed production runs without line reconfiguration.'
+			},
+			{
+				icon: Weight,
+				title: 'Heavy Capacity',
+				description: 'Up to 1,000 lbs per load bar with proper spacing. Run a wide mix of part sizes and weights on the same line. Advantage: One system handles your entire product range.'
+			},
+			{
+				icon: RotateCw,
+				title: 'Compact Turns',
+				description: '2-foot radius turns minimize floor space. Fit more processing stations in less space.'
+			},
+			{
+				icon: TrendingUp,
+				title: 'Elevation Changes',
+				description: 'Adjust conveyor height for different workstation requirements. Optimize ergonomics and processing access.'
+			},
+			{
+				icon: Zap,
+				title: 'Switching',
+				description: 'Divert carriers to alternate routes for different processing paths or bypass stations. Production Flexibility: Route parts to specific stations based on processing needs.'
+			}
+		]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">HMI Control with Remote Access</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
+						<Monitor size={48} color="#FF6B35" />
+						<h3 style="font-size: 24px; color: #002147; margin: 0;">Dynamic Graphics Display</h3>
+					</div>
+					<ul class="checkmark-list">
+						<li>Real-time system status and carrier locations</li>
+						<li>Production data and throughput metrics</li>
+						<li>Component status monitoring</li>
+						<li>Usage tracking over time</li>
+					</ul>
+					<h3>Remote Access (Optional):</h3>
+					<p style="margin-bottom: 16px;">Access production data from anywhere with modem hookup. Monitor system performance, diagnose issues, and optimize operations remotely.</p>
+					<h3>Benefits:</h3>
+					<ul class="checkmark-list">
+						<li>Identify bottlenecks in real-time</li>
+						<li>Optimize asset utilization</li>
+						<li>Reduce downtime with proactive maintenance</li>
+						<li>Track production metrics for continuous improvement</li>
+					</ul>
+					<p style="margin-top: 24px; font-style: italic; color: #6C757D;">The control system enables data-driven decisions to maximize production efficiency and equipment utilization.</p>
+				</div>
+				<div>
+					<img src="/highline2.jpg" alt="HMI control system" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">Pre-Assembled Components, Bolt-Together Installation</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 32px; text-align: center;">Components arrive ready to install. Minimize field assembly time and installation costs.</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div>
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px; text-align: center;">Bolt-Together Design</h3>
+					<ul class="checkmark-list">
+						<li>No welding to building structure</li>
+						<li>Pre-engineered support stands included</li>
+						<li>Faster installation vs. traditional systems</li>
+						<li>Lower installation costs</li>
+					</ul>
+				</div>
+				<div>
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px; text-align: center;">Easy Maintenance</h3>
+					<ul class="checkmark-list">
+						<li>Accessible components (top-open design)</li>
+						<li>Standard replacement parts</li>
+						<li>Minimal downtime for service</li>
+					</ul>
+				</div>
+				<div>
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px; text-align: center;">Lower Total Cost</h3>
+					<ul class="checkmark-list">
+						<li>Reduced installation time</li>
+						<li>Lower maintenance costs</li>
+						<li>Longer component life</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 18px; color: #6C757D;">The simplified installation and maintenance design reduces total cost of ownership compared to complex overhead systems.</p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">Patent-Pending Innovation</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">Rhodes Highline represents three generations of conveyor innovation. The patent-pending top-open enclosed track design solves contamination problems that have plagued finishing operations for decades.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;"><strong>Proven in:</strong> Automotive finishing systems, Aerospace component coating, Industrial equipment painting, Heavy assembly operations.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529;">Combines RSI's 60+ years of conveyor expertise with modern control technology.</p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Get Dripless Heavy-Duty Performance"
+		description="Tell us about your finishing operation and load requirements. We'll design a Highline system that delivers both capacity and cleanliness."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'View All Products', href: '/products' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 32px 0 16px;
+	}
+
+	section div[style*="grid-template-columns"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 32px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+
+		section div[style*="grid-template-columns"] {
+			gap: 24px !important;
+		}
+	}
+</style>

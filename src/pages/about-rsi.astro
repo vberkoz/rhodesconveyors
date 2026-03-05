@@ -1,0 +1,171 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import IntroSection from '../components/IntroSection.astro';
+import GenerationCard from '../components/GenerationCard.astro';
+import MissionSection from '../components/MissionSection.astro';
+import StatsGrid from '../components/StatsGrid.astro';
+import IndustriesGrid from '../components/IndustriesGrid.astro';
+import CapabilitiesGrid from '../components/CapabilitiesGrid.astro';
+import SimpleTrustBar from '../components/SimpleTrustBar.astro';
+import CTASection from '../components/CTASection.astro';
+import { Building2, Lightbulb, FileText, Compass, Calendar, Award, Factory, Globe, Car, Armchair, Box, Coffee, Shield, Tractor, Flame, Cog, CheckCircle, Wrench, Handshake } from 'lucide-astro';
+---
+
+<Layout 
+	title="About RSI | Three Generations of Conveyor Innovation Since 1961"
+	description="Discover the Rhodes Systems International story. Three generations of inventors with 23+ US patents creating industry-leading overhead and floor conveyor systems since 1961."
+>
+	<PageHero
+		title="Three Generations of Conveyor Innovation"
+		subtitle="Building Superior Material Handling Solutions Since 1961"
+		backgroundImage="/tech.jpg"
+		primaryCta={{ text: "Get a Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "View Our Systems", href: "/products" }}
+	/>
+
+	<IntroSection
+		icon={Building2}
+		title="The Rhodes Legacy: Innovation in Our DNA"
+		paragraphs={[
+			"Founded in 1961, Rhodes Systems International (RSI) represents three generations of inventors dedicated to revolutionizing material handling and conveyor technology. What started as A and B Products, Inc. in Chicago has evolved into a world-leading manufacturer of patented overhead and floor conveyor systems.",
+			"Today, RSI stands as a testament to American innovation, engineering excellence, and unwavering commitment to quality. We're not a me-too company—we design, patent, and manufacture our own proprietary systems that set industry standards."
+		]}
+	/>
+
+	<section class="section-white">
+		<div class="container">
+			<h2 style="text-align: center; margin-bottom: 64px; color: #002147;">A Family of Inventors</h2>
+			<div class="generations-grid">
+				<GenerationCard
+					icon={Lightbulb}
+					title="GENERATION 1: THE FOUNDERS"
+					years="1961-1971"
+					name="Arthur J. Rhodes & Bernard Rhodes"
+					description="The Rhodes brothers identified a critical need in manufacturing: enhanced material handling and unit transport systems. Their experience in furniture manufacturing revealed inefficiencies that sparked the creation of A and B Products, Inc., specializing in custom machine rebuilding and conveyor solutions."
+					legacy="Founded the company principles of custom engineering and application-specific design."
+				/>
+				<GenerationCard
+					icon={FileText}
+					title="GENERATION 2: THE INNOVATOR"
+					years="1972-2015"
+					name="Arthur Bernard 'Bernie' Rhodes"
+					description="Bernie transformed the company into Rhodes Machinery International (RMI) in 1972, focusing exclusively on custom material handling equipment. His breakthrough came in 1979 with the invention of the Rhodes Towline and Highline Conveyor Systems—innovations that became household names in manufacturing."
+					legacy="Established RSI as an innovation leader with proprietary, patented technology."
+					highlight={true}
+				/>
+				<GenerationCard
+					icon={Compass}
+					title="GENERATION 3: THE VISIONARY"
+					years="1981-Present"
+					name="Arthur Bernard Rhodes II 'Art'"
+					description="Art Rhodes joined his father in 1981 as National Sales Manager, becoming Vice President in 1996 and President in 2004. He continues his father's legacy of innovation, developing additional patents and expanding RSI's global reach while maintaining the company's core values of quality, integrity, and customer service."
+					vision="'We will never become a sleepy company! Never!'"
+					legacy="Driving RSI into the future while honoring three generations of excellence."
+				/>
+			</div>
+		</div>
+	</section>
+
+	<MissionSection
+		title="Patented Technology That Sets Us Apart"
+		heading="23 US Patents. 4 International Patents. Countless Innovations."
+		paragraphs={[
+			"At RSI, innovation is not just a buzzword—it is our foundation. Our proprietary designs for Towline Floor and Highline Overhead Conveyor Systems represent decades of engineering breakthroughs that solve real-world manufacturing challenges.",
+			"<strong>What Makes RSI Different:</strong>",
+			"✓ Proprietary Patents: Technology you cannot get anywhere else<br>✓ Custom Engineering: Every system designed for your specific application<br>✓ Proven Durability: Systems built to last for generations<br>✓ Simple Maintenance: Low-maintenance designs minimize downtime<br>✓ Superior Performance: Zero-resistance trolleys, dripless tracks, power & free operation",
+			"Our patents are not just legal documents—they are solutions to problems other companies could not solve."
+		]}
+		quote={{ text: "Innovation is our foundation", author: "RSI Team" }}
+		image="/ceo.jpg"
+		imageAlt="RSI Leadership"
+		ctaText="View Our Technology"
+		ctaHref="/products"
+	/>
+
+	<StatsGrid
+		title="Our Impact in Numbers"
+		stats={[
+			{ icon: Calendar, value: "60+", title: "YEARS", label: "In Business Since 1961" },
+			{ icon: Award, value: "23+", title: "PATENTS", label: "US & International" },
+			{ icon: Factory, value: "1,200+", title: "SYSTEMS", label: "Installed Worldwide" },
+			{ icon: Globe, value: "8", title: "INDUSTRIES", label: "Served Globally" }
+		]}
+	/>
+
+	<IndustriesGrid
+		title="Trusted Across Multiple Industries"
+		subtext="Our conveyor systems serve a diverse range of manufacturing sectors, each with unique challenges and requirements. From automotive assembly lines to furniture finishing systems, RSI delivers custom solutions that enhance productivity and quality."
+		industries={[
+			{ icon: Car, name: "Automotive & Aerospace" },
+			{ icon: Armchair, name: "Furniture & Cabinetry" },
+			{ icon: Box, name: "Composites & Plastics" },
+			{ icon: Coffee, name: "Food & Beverage" },
+			{ icon: Shield, name: "Military & Defense" },
+			{ icon: Tractor, name: "Farm Equipment" },
+			{ icon: Flame, name: "Foundry & Metal Finishing" },
+			{ icon: Cog, name: "General Industrial" }
+		]}
+	/>
+
+	<SimpleTrustBar
+		text="Notable Clients"
+		clients={["DAIMLER", "MERCEDES TRUCK", "VOLVO SWEDEN", "TRANE MEXICO", "SPIRITAERO", "MASTERBRAND"]}
+	/>
+
+	<CapabilitiesGrid
+		title="Why Manufacturers Choose RSI"
+		capabilities={[
+			{
+				icon: CheckCircle,
+				title: "PROVEN TRACK RECORD",
+				description: "60+ years in business, 1,200+ installations worldwide, and clients who return for multiple projects. Our reputation speaks for itself."
+			},
+			{
+				icon: Wrench,
+				title: "SUPERIOR ENGINEERING",
+				description: "Patented designs that solve problems other companies cannot. Simple, durable, low-maintenance systems engineered for decades of operation."
+			},
+			{
+				icon: Handshake,
+				title: "PARTNERSHIP APPROACH",
+				description: "We do not just sell conveyors—we partner with you to design the perfect solution. From concept to installation to after-sale service, we are with you every step."
+			}
+		]}
+	/>
+
+	<CTASection
+		title="Ready to Experience the RSI Difference?"
+		description="Join industry leaders like Daimler, Mercedes, Volvo, and Trane who trust RSI for their conveyor systems."
+		primaryCta={{ text: "Get Your Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>
+
+<style>
+	.section-white {
+		background: white;
+		padding: 80px 20px;
+	}
+
+	.generations-grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 32px;
+		max-width: 1400px;
+		margin: 0 auto;
+	}
+
+	@media (max-width: 1023px) {
+		.generations-grid {
+			grid-template-columns: 1fr;
+			max-width: 600px;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.section-white {
+			padding: 40px 16px;
+		}
+	}
+</style>

@@ -1,0 +1,129 @@
+---
+import { Building2, Globe, Ruler, Award, Car, Armchair, Factory, Settings, Shield, Droplet, Wheat, Anvil, Wrench, Headset, CheckCircle } from 'lucide-astro';
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import IntroSection from '../components/IntroSection.astro';
+import ImageGallery from '../components/ImageGallery.astro';
+import ClientsGrid from '../components/ClientsGrid.astro';
+import IndustriesGrid from '../components/IndustriesGrid.astro';
+import StatsGrid from '../components/StatsGrid.astro';
+import CapabilitiesGrid from '../components/CapabilitiesGrid.astro';
+import CTASection from '../components/CTASection.astro';
+
+const clients = [
+	{ name: 'DAIMLER', industry: 'Automotive', location: '3 Locations, USA', type: 'Assembly Line Conveyors', description: 'Multiple custom tow line conveyor systems for automotive assembly and material handling operations.' },
+	{ name: 'MERCEDES TRUCK (DETROIT DIESEL)', industry: 'Automotive', location: 'Detroit, Michigan', type: 'Heavy-Duty Assembly Conveyor', description: 'Robust conveyor system designed for truck engine assembly with heavy load capacity.' },
+	{ name: 'VOLVO', industry: 'Automotive', location: 'Gothenburg, Sweden', type: 'International Installation', description: 'Custom overhead conveyor system for automotive manufacturing facility in Sweden.' },
+	{ name: 'TRANE', industry: 'HVAC Manufacturing', location: 'Monterrey, Mexico', type: 'Finishing Line System', description: 'Complete finishing line conveyor system for HVAC equipment manufacturing.' },
+	{ name: 'SPIRITAERO SYSTEMS', industry: 'Aerospace', location: 'USA', type: 'Overhead Conveyor', description: 'Precision overhead conveyor system for aerospace component assembly and finishing.' },
+	{ name: 'MASTERBRAND', industry: 'Furniture & Cabinetry', location: 'USA', type: 'Finishing Line Conveyor', description: 'High-capacity finishing line system for cabinet and furniture manufacturing.' },
+	{ name: 'ZOETIS', industry: 'Pharmaceutical/Industrial', location: 'USA', type: 'Material Handling System', description: 'Custom material handling conveyor for pharmaceutical manufacturing operations.' },
+	{ name: 'TOPY', industry: 'Automotive/Industrial', location: 'Frankfort, Kentucky', type: 'Assembly & Finishing', description: 'Integrated conveyor system for automotive component manufacturing.' },
+	{ name: 'LEER', industry: 'Manufacturing', location: 'USA', type: 'Custom Conveyor System', description: 'Specialized conveyor solution for manufacturing operations.' },
+	{ name: 'RIMEX', industry: 'Industrial', location: 'USA', type: 'Material Handling', description: 'Custom material handling conveyor system.' },
+	{ name: 'AAON', industry: 'HVAC Manufacturing', location: 'USA', type: 'Assembly Line Conveyor', description: 'Custom conveyor system for HVAC equipment assembly.' },
+	{ name: 'WOODCRAFTERS HOME PRODUCTS', industry: 'Furniture & Cabinetry', location: 'USA', type: 'Finishing Line System', description: 'Complete finishing line conveyor for wood products manufacturing.' },
+	{ name: 'THERMEX', industry: 'Industrial', location: 'USA', type: 'Custom Conveyor', description: 'Specialized conveyor system for industrial applications.' },
+	{ name: 'TAYLOR COMPANY', industry: 'Food Equipment Manufacturing', location: 'USA', type: 'Assembly Conveyor', description: 'Custom assembly line conveyor for food equipment manufacturing.' },
+	{ name: 'COUNTRY WOODSHOP', industry: 'Furniture & Cabinetry', location: 'USA', type: 'Finishing System', description: 'Finishing line conveyor for custom woodworking operations.' },
+	{ name: 'ZEPPELIN', industry: 'Industrial', location: 'USA', type: 'Material Handling', description: 'Custom material handling conveyor solution.' },
+	{ name: 'TRIAD SERVICES GROUP', industry: 'Industrial Services', location: 'USA', type: 'Custom System', description: 'Specialized conveyor system for industrial service operations.' }
+];
+
+const galleryImages = [
+	'/20170512_105330.png',
+	'/20160805_085850.jpg',
+	'/20170512_105338.png',
+	'/20171006_101826.jpg',
+	'/IMG_0632.jpg',
+	'/20171006_101740.jpg',
+	'/20170629_082400.jpg',
+	'/20170629_082348.jpg',
+	'/20170627_095832.jpg',
+	'/20170627_095402.jpg',
+	'/20170626_115021.jpg',
+	'/20170626_112218.jpg',
+	'/20170626_112200.jpg',
+	'/20170526_154746.jpg',
+	'/20170526_154633.jpg',
+	'/20170526_154619.jpg',
+	'/20170520_104759.jpg',
+	'/20170512_105352.jpg'
+];
+
+const industries = [
+	{ icon: Car, name: 'Automotive & Aerospace', description: 'Assembly lines, finishing systems, material handling for automotive and aerospace manufacturing.' },
+	{ icon: Armchair, name: 'Furniture & Cabinetry', description: 'Finishing line systems, paint lines, material transport for furniture and cabinet manufacturers.' },
+	{ icon: Factory, name: 'General Industrial', description: 'Custom conveyor solutions for diverse manufacturing and material handling applications.' },
+	{ icon: Settings, name: 'HVAC & Equipment', description: 'Assembly and finishing systems for HVAC and industrial equipment manufacturers.' },
+	{ icon: Shield, name: 'Military & Defense', description: 'Specialized conveyor systems for military equipment and defense manufacturing.' },
+	{ icon: Droplet, name: 'Composites & Plastics', description: 'Finishing and material handling systems for composite and plastic manufacturing.' },
+	{ icon: Wheat, name: 'Food & Beverage', description: 'Sanitary conveyor systems for food processing and beverage manufacturing.' },
+	{ icon: Anvil, name: 'Foundry & Metal', description: 'Heavy-duty conveyor systems for foundry operations and metal finishing.' }
+];
+
+const stats = [
+	{ icon: Building2, value: '1,200+ SYSTEMS', title: 'INSTALLED', label: 'Worldwide Since 1961' },
+	{ icon: Globe, value: '17+ COUNTRIES', title: 'GLOBAL', label: 'Installations' },
+	{ icon: Ruler, value: '7,200+ FT', title: 'LARGEST SYSTEM', label: 'Custom Engineered' },
+	{ icon: Award, value: '60+ YEARS', title: 'EXPERIENCE', label: 'Three Generations' }
+];
+
+const capabilities = [
+	{ icon: Wrench, title: 'CUSTOM ENGINEERING', description: 'Every system is designed specifically for your application, facility layout, and production requirements.' },
+	{ icon: Globe, title: 'GLOBAL REACH', description: 'We design, manufacture, and install conveyor systems anywhere in the world with the same quality standards.' },
+	{ icon: Headset, title: 'LIFETIME SUPPORT', description: 'After-sale service is our claim to fame. We support our systems long after installation with responsive service.' }
+];
+---
+
+<Layout 
+	title="Recent Projects | RSI Conveyor System Installations | Rhodes Systems"
+	description="View recent conveyor system installations by Rhodes Systems International. Custom overhead and floor conveyor projects for automotive, aerospace, furniture, and industrial clients worldwide."
+>
+	<Hero 
+		title="Recent Conveyor System Installations"
+		subtitle="Proven Solutions for Industry Leaders Worldwide"
+		backgroundImage="/20170512_105330.png"
+		primaryCta={{ text: "Get Your Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "View All Products", href: "/products" }}
+	/>
+
+	<IntroSection 
+		icon={CheckCircle}
+		title="1,200+ Systems Installed Worldwide Since 1961"
+		content="At Rhodes Systems International, every project represents a custom-engineered solution designed to solve unique material handling challenges. From 30-foot inline systems to 7,200+ foot finishing lines, we deliver conveyor systems built to last generations. Our recent installations showcase the versatility and reliability of RSI's patented overhead and floor conveyor technology across multiple industries and applications."
+	/>
+
+	<ImageGallery 
+		title="Completed Project Gallery"
+		images={galleryImages}
+	/>
+
+	<ClientsGrid 
+		title="Trusted by Industry Leaders"
+		subtitle="Recent installations for leading manufacturers across multiple industries"
+		clients={clients}
+	/>
+
+	<IndustriesGrid 
+		title="Serving Multiple Industries Worldwide"
+		industries={industries}
+	/>
+
+	<StatsGrid 
+		title="Our Track Record"
+		stats={stats}
+	/>
+
+	<CapabilitiesGrid 
+		title="Why Manufacturers Choose RSI"
+		capabilities={capabilities}
+	/>
+
+	<CTASection 
+		title="Ready to Join Our List of Satisfied Clients?"
+		description="Let's discuss how RSI's patented conveyor systems can transform your production line."
+		primaryCta={{ text: "Request a Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:+15022133865" }}
+	/>
+</Layout>

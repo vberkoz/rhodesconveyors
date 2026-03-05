@@ -1,0 +1,163 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import TwoColumnContent from '../../components/TwoColumnContent.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import SimpleSection from '../../components/SimpleSection.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Factory, Zap, Truck, Hammer } from 'lucide-astro';
+---
+
+<Layout 
+	title="Towline Conveyor Applications | RSI" 
+	description="RSI Towline Conveyor Systems solve production bottlenecks in aerospace, automotive, marine, foundry, military, and molding operations with proven accumulation technology."
+>
+	<GradientHero 
+		title="Proven Towline Solutions Across Industries"
+		subtitle="Custom-designed systems for aerospace, automotive, marine, foundry, military, and molding operations"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Proven Towline Solutions Across Industries</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">RSI Towline Conveyor Systems solve production bottlenecks in aerospace, automotive, marine, foundry, military, and molding operations. Our custom-designed systems handle everything from small parts to heavy assemblies, adapting to your specific workflow.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">With 100+ systems running 20+ years in harsh finishing environments, we've proven our towline technology works where others fail.</p>
+			<img src="/logox4.png" alt="RSI Towline Conveyor System" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Queue 100+ Carts, Save Floor Space</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p>The biggest challenge in assembly and finishing? Balancing production flow when workstations operate at different speeds.</p>
+					<p>RSI Towline Conveyors solve this with "close-pack" accumulation. Queue 100+ carts end-to-end in a compact footprint. When one station slows down, carts accumulate without stopping upstream work. When it speeds up, carts release automatically.</p>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Save 40% floor space vs. traditional queuing</li>
+						<li>Eliminate production bottlenecks between stations</li>
+						<li>Maintain continuous flow even with variable cycle times</li>
+					</ul>
+					<p>This is true Power & Free functionality—independent cart control without complex programming or sensors.</p>
+				</div>
+				<div>
+					<img src="/accumulation-1.png" alt="Towline accumulation system" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<IconCardsGrid
+		title="Built for Your Industry"
+		columns={2}
+		cards={[
+					{
+						icon: Factory,
+						title: 'Finishing Systems',
+						description: 'Our specialty. 100+ finishing lines running 20+ years in paint, powder coat, and e-coat operations. Towline handles the heat, chemicals, and continuous operation that destroy standard conveyors. Enclosed track protects chain from overspray. Carts accumulate outside booths while parts cure inside.'
+					},
+					{
+						icon: Zap,
+						title: 'Assembly Lines',
+						description: 'Variable-speed workstations? No problem. Towline queues carts between stations, giving each operator the time they need without stopping the line. Example: Automotive seat assembly with 8 stations, each with different cycle times. Carts accumulate at slower stations, release to faster ones.'
+					},
+					{
+						icon: Truck,
+						title: 'Material Transport',
+						description: 'Move parts, assemblies, or raw materials through your facility. Straight runs, L-shapes, U-shapes, or zigzag configurations up to 7,200+ feet. One continuous system replaces forklifts, manual carts, and multiple conveyors.'
+					},
+					{
+						icon: Hammer,
+						title: 'Heavy-Duty Applications',
+						description: 'Foundries, military equipment, farm machinery—if it\'s heavy and harsh, we\'ve built a system for it. Systems handling 2,000+ lb loads in 120°F foundry environments, running 24/7 for 15+ years.'
+				}
+			]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">No Two Systems Are Identical</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<img src="/dash.jpg" alt="Custom towline engineering" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+				<div>
+					<p>Every RSI Towline system is custom-designed for your application. We don't sell off-the-shelf solutions.</p>
+					<h3>Our Process:</h3>
+					<ol style="margin: 24px 0; padding-left: 24px;">
+						<li style="margin-bottom: 12px;">Analyze your production flow and bottlenecks</li>
+						<li style="margin-bottom: 12px;">Design system layout and cart configuration</li>
+						<li style="margin-bottom: 12px;">Engineer custom tow carts for your parts</li>
+						<li style="margin-bottom: 12px;">Build and test before installation</li>
+					</ol>
+					<h3>Recent Custom Solutions:</h3>
+					<ul class="checkmark-list">
+						<li>Zigzag layout for 300-foot system in 50-foot space</li>
+						<li>Dual-level carts for simultaneous part processing</li>
+						<li>Heated carts for composite curing during transport</li>
+					</ul>
+					<p>If you have a unique challenge, we'll engineer a solution.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">Proven in the Toughest Conditions</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">100+ finishing systems running 20+ years in environments that destroy standard conveyors:</p>
+			<ul class="checkmark-list" style="max-width: 600px; margin: 0 auto 24px; text-align: left;">
+				<li>Paint overspray and chemical exposure</li>
+				<li>120°F+ foundry temperatures</li>
+				<li>24/7 continuous operation</li>
+				<li>Heavy loads (2,000+ lbs per cart)</li>
+			</ul>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-top: 24px;"><strong>Industries relying on RSI Towline:</strong> Aerospace, Automotive, Marine, Foundry, Military, Molding.</p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Get Your Custom Solution"
+		description="Tell us about your application. We'll design a system that solves your specific production challenges."
+		primaryCta={{ text: 'Request a Quote', href: '/contact' }}
+		secondaryCta={{ text: 'View Products', href: '/products' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 32px 0 16px;
+	}
+
+	section div[style*="grid-template-columns: 1fr 1fr"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"] {
+			grid-template-columns: 1fr !important;
+			gap: 32px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+
+		section div[style*="grid-template-columns: 1fr 1fr"] {
+			gap: 24px !important;
+		}
+	}
+</style>

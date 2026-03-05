@@ -1,0 +1,176 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Lightbulb, FileText, ShieldCheck, Wrench, Car, Armchair, Droplet, UtensilsCrossed, Shield, Tractor, Anvil, Factory, Calendar, FileCheck, Building2, Ruler, Settings, Gauge, Layers, RotateCw, Zap, Hammer, Puzzle } from 'lucide-astro';
+import Hero from '../components/Hero.astro';
+import SimpleTrustBar from '../components/SimpleTrustBar.astro';
+import IntroSection from '../components/IntroSection.astro';
+import ValuePropsGrid from '../components/ValuePropsGrid.astro';
+import ProductGrid from '../components/ProductGrid.astro';
+import IndustriesGrid from '../components/IndustriesGrid.astro';
+import MissionSection from '../components/MissionSection.astro';
+import StatsGrid from '../components/StatsGrid.astro';
+import ProjectsGallery from '../components/ProjectsGallery.astro';
+import CapabilitiesGrid from '../components/CapabilitiesGrid.astro';
+import IconCardsGrid from '../components/IconCardsGrid.astro';
+import CTASection from '../components/CTASection.astro';
+---
+
+<Layout title="RSI | Custom Conveyor Systems | Overhead & Floor Conveyors Since 1961" description="Rhodes Systems International designs and manufactures patented overhead and floor conveyor systems for assembly, finishing, and material handling. 60+ years, 23+ patents, 1,200+ installations worldwide.">
+	<Hero 
+		title="Custom Conveyor Systems<br>Built to Last"
+		subtitle="Patented Overhead & Floor Conveyors for Assembly, Finishing & Material Handling"
+		backgroundImage="/chop-and-gel-towline-finishing-systems.jpg"
+		primaryCta={{ text: "Get Your Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "View Our Systems", href: "#products" }}
+	/>
+
+	<SimpleTrustBar 
+		text="Trusted by Industry Leaders Worldwide"
+		clients={['DAIMLER', 'MERCEDES', 'VOLVO', 'TRANE', 'MASTERBRAND', 'SPIRITAERO']}
+		subtext="Over 1,200 systems installed since 1961"
+	/>
+
+	<IntroSection 
+		icon={Lightbulb}
+		title="Welcome to Innovation"
+		content="At Rhodes Systems International (RSI), we're not a 'me too' company. We're based on three generations of inventors who strive to set the pace in material handling solutions. Through innovation, we custom-design our systems for each customer's individual needs. Our unique, patented products set us apart from the competition with simple, easy-to-utilize, low-maintenance designs built to last for many years to come."
+		features={[
+			"23+ US Patents & 4 International Patents",
+			"Custom-engineered for your specific application",
+			"Three generations of inventors (1961-present)",
+			"Simple, durable, low-maintenance designs",
+			"1,200+ installations worldwide"
+		]}
+		ctaText="Learn About Our History"
+		ctaHref="/about-rsi"
+	/>
+
+	<ValuePropsGrid 
+		title="Why Manufacturers Choose RSI"
+		props={[
+			{ icon: FileText, title: "Patented Innovation", description: "23+ US Patents and proprietary designs you can't get anywhere else. We engineer breakthrough solutions, not 'me too' products." },
+			{ icon: ShieldCheck, title: "Built to Last", description: "Superior, low-maintenance systems engineered for decades of reliable operation. Our conveyors run 20+ years with minimal downtime." },
+			{ icon: Wrench, title: "Custom Solutions", description: "Every system is custom-designed for your specific application, from 30 feet to 7,200+ feet. No cookie-cutter solutions." }
+		]}
+	/>
+
+	<ProductGrid 
+		title="Our Conveyor Systems"
+		subtext="Patented technology for assembly, finishing, and material handling applications"
+		products={[
+			{
+				image: "/fuel-system-assembly-inline-tow-conveyor.jpg",
+				title: "RSI Inline Tow Conveyor",
+				description: "Superior for applications that need to transport product from point 'A' to point 'B'. Used for assembly lines and material handling. Configure as straight line, 'L' shape, 'U' shape, or zigzag.",
+				features: ["Straight line, L, U, or zigzag configurations", "In-floor or on-floor installation", "Minimal concrete work required", "Simple entry/exit with gravity engagement"],
+				link: "/towline/inline-tow-conveyor-system/"
+			},
+			{
+				image: "/axle-assembly-tow-line.jpg",
+				title: "RSI Assembly Tow Conveyor",
+				description: "Power & free system with variable cart spacing and custom tow carts. We design and manufacture custom systems to suit any application—no challenge is too complex.",
+				features: ["Variable cart spacing (infinite centers)", "Custom-designed tow carts", "Power & free operation", "Close-pack accumulation (100+ carts)", "Cart rotation at workstations"],
+				link: "/towline/"
+			},
+			{
+				image: "/highline2.jpg",
+				title: "RSI Highline Overhead Conveyor",
+				description: "Patent-pending design with zero-resistance trolleys and dripless enclosed track. The ultimate overhead conveyor system combining simplicity and ingenuity.",
+				features: ["Zero-resistance trolleys (patent-pending)", "Dripless enclosed track", "Up to 1,000 lbs per load bar", "2-foot minimum turn radius", "Carrier-on-call capability", "HMI control with real-time data"],
+				link: "/overhead-conveyors/rhodes-highline/"
+			}
+		]}
+	/>
+
+	<IndustriesGrid 
+		title="Industries We Serve"
+		subtext="Custom conveyor solutions for diverse manufacturing applications"
+		industries={[
+			{ icon: Car, name: "Automotive & Aerospace", description: "Assembly lines, finishing systems, axle transport, dashboard assembly, fuel system assembly" },
+			{ icon: Armchair, name: "Furniture & Cabinetry", description: "Chop and gel finishing systems, paint lines, stain lines, material handling for wood products" },
+			{ icon: Droplet, name: "Composites & Plastics", description: "Turn-key finishing systems for composite parts, gelcoat application, material transport" },
+			{ icon: UtensilsCrossed, name: "Food & Beverage", description: "Sanitary conveyor systems for food processing and beverage manufacturing operations" },
+			{ icon: Shield, name: "Military & Defense", description: "Specialized conveyor systems for military equipment and defense manufacturing applications" },
+			{ icon: Tractor, name: "Farm Equipment", description: "Heavy-duty conveyor systems for agricultural equipment manufacturing and assembly" },
+			{ icon: Anvil, name: "Foundry & Metal Finishing", description: "Robust conveyor systems for foundry operations and metal finishing applications" },
+			{ icon: Factory, name: "General Industrial", description: "Custom material handling and assembly conveyor solutions for diverse manufacturing needs" }
+		]}
+	/>
+
+	<MissionSection 
+		title="Our Mission & Vision"
+		heading="Message from Art Rhodes"
+		paragraphs={[
+			"We are committed to serving our customers with honesty, integrity and respect along with superior products that last for many generations due to the many patents that only Rhodes Systems International, Inc. (RSI) can do.",
+			"<strong>Our Mission:</strong> We will never tire or think we have accomplished our best. We forge forward daily, continuing to innovate and improve our processes, manufacturing, and engineering. All products must meet our strict standards. We will not put our name on it until it is a superior product. We stand behind our products with multiple warranties for our equipment and installation. After-sale service is our claim to fame!",
+			"<strong>Our Vision:</strong> Our vision is to be recognized as the world leader in 'One of a Kind' overhead and floor conveyor systems. We are NOT a 'me too' company, as RSI stands alone with our own patents, engineering, and designs! We are proud of our product."
+		]}
+		quote={{ text: "We will never become a sleepy company! Never!", author: "Art Rhodes, President & CEO" }}
+		image="/ceo.jpg"
+		imageAlt="Art Rhodes, President & CEO, Rhodes Systems International"
+		ctaText="Learn About Our History"
+		ctaHref="/about-rsi"
+	/>
+
+	<StatsGrid 
+		title="Our Track Record"
+		stats={[
+			{ icon: Calendar, value: "60+", title: "YEARS", label: "In Business Since 1961" },
+			{ icon: FileCheck, value: "23+", title: "PATENTS", label: "US & International" },
+			{ icon: Building2, value: "1,200+", title: "SYSTEMS", label: "Installed Worldwide" },
+			{ icon: Ruler, value: "7,200+", title: "FT", label: "Largest System Installed" }
+		]}
+	/>
+
+	<ProjectsGallery 
+		title="Recent Project Installations"
+		subtitle="Real conveyor systems in operation at customer facilities worldwide"
+		images={[
+			{ src: "/20170512_105330.png", alt: "RSI Conveyor System Installation" },
+			{ src: "/20160805_085850.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170512_105338.png", alt: "RSI Conveyor System Installation" },
+			{ src: "/20171006_101826.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/IMG_0632.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20171006_101740.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170629_082400.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170629_082348.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170627_095832.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170627_095402.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170626_115021.jpg", alt: "RSI Conveyor System Installation" },
+			{ src: "/20170626_112218.jpg", alt: "RSI Conveyor System Installation" }
+		]}
+		clients="DAIMLER (3 locations) | MERCEDES TRUCK | VOLVO SWEDEN | TRANE MEXICO | SPIRITAERO SYSTEMS | MASTERBRAND | ZOETIS | AOON | TOPY | LEER | RIMEX | ZEPPELIN"
+		ctaText="View All Projects"
+		ctaHref="/recent-client-project-list"
+	/>
+
+	<CapabilitiesGrid 
+		title="What Sets RSI Apart"
+		capabilities={[
+			{ icon: Settings, title: "Custom Engineering", description: "Every system is designed specifically for your application. No two RSI systems are identical—each is engineered to solve your unique challenges." },
+			{ icon: Gauge, title: "Variable Centers", description: "Infinite cart spacing options. Every horizontal chain link is a potential cart center, giving you ultimate flexibility in production." },
+			{ icon: Layers, title: "Close-Pack Accumulation", description: "Queue 100+ carts end-to-end with zero-pressure accumulation. Save valuable floor space in critical areas like flash tunnels and ovens." },
+			{ icon: RotateCw, title: "Cart Rotation", description: "360-degree cart top rotation with 90-degree locking detents. Operators stay in one position while product rotates to them." },
+			{ icon: Zap, title: "Power & Free Operation", description: "Carts engage and disengage automatically at workstations. Variable processing times without stopping the entire line." },
+			{ icon: Wrench, title: "Easy Modifications", description: "Modular design allows simple expansions and modifications. Add sections, turns, and workstations with minimal downtime." }
+		]}
+	/>
+
+	<IconCardsGrid 
+		title="Simple Installation & Easy Modifications"
+		columns={2}
+		cards={[
+			{ icon: Hammer, title: "Easy Installation", description: "Installation of the RSI Towline is straightforward from start to finish. All engineering is performed beforehand, giving the system an air of simplicity. Components are factory pre-assembled to minimize installation time. Bolt-together assembly speeds installation and keeps costs low." },
+			{ icon: Puzzle, title: "Simple Modifications", description: "Modifying an existing RSI Towline is simplicity itself. Design the change, order components, install new sections and connect to existing chain. Systems can be expanded with minimal downtime and no loss of production." }
+		]}
+	/>
+
+	<CTASection 
+		title="Ready to Transform Your Production Line?"
+		description="Get a custom quote for your conveyor system project. Our engineering team will work with you to design the perfect solution."
+		primaryCta={{ text: "Get Your Custom Quote", href: "/contact-us" }}
+		secondaryCta={{ text: "Call Us: (502) 213-3865", href: "tel:5022133865" }}
+	/>
+</Layout>
+
+

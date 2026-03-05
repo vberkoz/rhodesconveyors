@@ -1,0 +1,240 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import IconCardsGrid from '../../components/IconCardsGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { Layers, RotateCw, Gauge, Zap } from 'lucide-astro';
+---
+
+<Layout 
+	title="Towline Conveyor Systems | Floor Conveyors | RSI" 
+	description="RSI Towline floor conveyors with Power & Free functionality. Variable spacing, close-pack accumulation (100+ carts), 360° rotation. Up to 5,000 lbs per cart. Custom-designed systems."
+>
+	<GradientHero 
+		title="Power & Free Floor Conveyors for Assembly & Finishing"
+		subtitle="Variable spacing, close-pack accumulation, and custom tow carts. Handle up to 5,000 lbs per cart"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Power & Free Floor Conveyors for Assembly & Finishing</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">RSI Towline Conveyor Systems move products through assembly lines, finishing operations, and material handling applications with Power & Free functionality. In-floor or on-floor installation with custom tow carts designed for your specific parts.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">Handle up to 5,000 lbs per cart with variable spacing, close-pack accumulation (100+ carts), and 360° cart rotation. Systems range from 30 feet to 7,200+ feet, configured as inline, loop, L-shape, U-shape, or zigzag.</p>
+			<div style="margin-bottom: 40px;">
+				<iframe width="100%" height="450" src="https://www.youtube.com/embed/7b24129nP_E" title="RSI Towline Conveyor System" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"></iframe>
+			</div>
+			<img src="/towline-conveyor-system-by-rsi.jpg" alt="RSI Towline Conveyor System" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Variable Spacing, Variable Processing Times</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p style="margin-bottom: 24px;">Traditional conveyors lock you into fixed cart spacing and synchronized movement. Every station must work at the same speed or the entire line stops.</p>
+					<h3>RSI Towline Eliminates This:</h3>
+					<ul class="checkmark-list">
+						<li><strong>Variable Cart Spacing:</strong> Infinite centers—every chain link is a potential cart position</li>
+						<li><strong>Independent Cart Control:</strong> Stop carts at workstations without stopping the line</li>
+						<li><strong>Variable Processing Times:</strong> Fast stations keep moving, slow stations take the time they need</li>
+						<li><strong>Close-Pack Accumulation:</strong> Queue 100+ carts end-to-end to buffer between stations</li>
+					</ul>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Eliminate production bottlenecks between stations</li>
+						<li>Handle mixed production runs without line reconfiguration</li>
+						<li>Save 40% floor space with accumulation zones</li>
+						<li>Improve takt time with strategic buffering</li>
+					</ul>
+					<p style="margin-top: 24px; font-style: italic; color: #6C757D;">True Power & Free functionality—not just marketing language.</p>
+				</div>
+				<div>
+					<img src="/accumulation.png" alt="Towline accumulation" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<ProductGrid
+		title="Towline System Configurations"
+		subtext="Choose based on your application requirements"
+		products={[
+			{
+				image: '/inline2-1.jpg',
+				title: 'Inline Tow Conveyor',
+				description: 'Simplest towline solution for transporting products from one location to another without a loop. Configure as straight line, L-shape, U-shape, or zigzag. Roll carts to entry box where tow pins engage automatically using gravity.',
+				features: ['No loop required (point-to-point)', 'Straight, L, U, or zigzag configurations', 'Automatic pin engagement/disengagement', 'Minimal concrete work with Gorilla drive', 'Up to 2,000 lbs per cart'],
+				link: '/towline/inline-tow-conveyor-system/'
+			},
+			{
+				image: '/axle-assembly-tow-line.jpg',
+				title: 'Assembly Tow Conveyor',
+				description: 'Full-loop towline system with complete Power & Free functionality. Variable cart spacing, close-pack accumulation, cart rotation, and custom tow carts for any application. Carts circulate continuously on closed loop.',
+				features: ['Continuous loop operation', 'Variable cart spacing (infinite centers)', 'Close-pack accumulation (100+ carts)', '360° cart rotation with 90° detents', 'Up to 5,000 lbs per cart'],
+				link: '/towline/applications/'
+			}
+		]}
+	/>
+
+	<IconCardsGrid
+		title="Key Towline Features"
+		columns={2}
+		cards={[
+			{
+				icon: Layers,
+				title: 'Close-Pack Accumulation',
+				description: 'Queue 100+ carts end-to-end in chain reaction. Save 40% floor space in critical areas like flash tunnels, cure ovens, and paint booth queuing. Zero-pressure accumulation with automatic engagement/disengagement.'
+			},
+			{
+				icon: RotateCw,
+				title: 'Cart Rotation',
+				description: '360° cart top rotation with 90° locking detents. Operators stay in one position while product rotates to them. Rotate 5,000 lbs with one hand using mechanical advantage design. Manual or automatic rotation available.'
+			},
+			{
+				icon: Gauge,
+				title: 'Variable Centers',
+				description: 'Infinite cart spacing options. Every horizontal chain link is a potential cart center. Ultimate production flexibility to handle different part sizes on same line. Adjust spacing without system modification.'
+			},
+			{
+				icon: Zap,
+				title: 'Total System Access',
+				description: 'Virtually free of structural interferences. Employees have freedom of mobility with access around and between carts. Easy system expansion and quick modifications with minimal downtime.'
+			}
+		]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Cart System Options</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<img src="/cptowcart.jpg" alt="Center Tow Cart System" style="width: 100%; border-radius: 8px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 16px;">Center Tow Cart System</h3>
+					<p style="color: #6C757D; margin-bottom: 16px;">Standard configuration for most applications. Tow pin located at cart center. Operators access carts from sides.</p>
+					<ul class="checkmark-list">
+						<li>36" x 34" standard base</li>
+						<li>Optional 36" x 72" rotary top (360° rotation)</li>
+						<li>Gorilla Drive requires minimal concrete work</li>
+						<li>Dual Pin Crossover maintains exact spacing</li>
+						<li>Ideal for standard assembly and finishing</li>
+					</ul>
+					<a href="/towline/center-tow-cart-system/" style="display: inline-block; margin-top: 16px; color: #FF6B35; font-weight: 600; text-decoration: none;">Learn More →</a>
+				</div>
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<img src="/sptowcart.jpg" alt="Side Tow Cart System" style="width: 100%; border-radius: 8px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 16px;">Side Tow Cart System</h3>
+					<p style="color: #6C757D; margin-bottom: 16px;">Zero concrete work, 3-sided access. Tow pin located on cart side. All four wheels offset from track.</p>
+					<ul class="checkmark-list">
+						<li>Absolutely NO concrete work required</li>
+						<li>Operators work on 3 sides without stepping over track</li>
+						<li>Dual tow pins (front and rear)</li>
+						<li>Loop or inline configurations</li>
+						<li>Fastest installation, improved ergonomics</li>
+					</ul>
+					<a href="/towline/side-tow/" style="display: inline-block; margin-top: 16px; color: #FF6B35; font-weight: 600; text-decoration: none;">Learn More →</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">100+ Systems Running 20+ Years</h2>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 40px;">
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Assembly Operations</h3>
+					<p style="color: #6C757D; font-size: 15px; margin-bottom: 12px;">Automotive, Aerospace, Industrial Equipment</p>
+					<p style="color: #6C757D; font-size: 14px;">Axle assembly, dashboard assembly, fuel system assembly, variable-speed workstations</p>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Finishing Systems</h3>
+					<p style="color: #6C757D; font-size: 15px; margin-bottom: 12px;">Furniture, Cabinetry, Composites, Automotive</p>
+					<p style="color: #6C757D; font-size: 14px;">Paint, powder coat, e-coat, stain and lacquer, composite gelcoat application</p>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Material Handling</h3>
+					<p style="color: #6C757D; font-size: 15px; margin-bottom: 12px;">All Manufacturing Sectors</p>
+					<p style="color: #6C757D; font-size: 14px;">Cross-facility transport (30 ft to 7,200+ ft), department-to-department movement</p>
+				</div>
+			</div>
+			<p style="text-align: center; font-size: 18px; color: #212529; margin-bottom: 16px;"><strong>Major Clients:</strong> Daimler (3 locations), Mercedes Truck, Volvo Sweden, Trane Mexico, MasterBrand, SpiritAero Systems</p>
+			<p style="text-align: center;"><a href="/towline/applications/" style="color: #FF6B35; font-weight: 600; text-decoration: none; font-size: 16px;">View All Applications →</a></p>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px;">No Application Too Complex</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">Every RSI Towline system is custom-designed. We don't sell off-the-shelf solutions.</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px;">
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">Zigzag layout: 300-foot system in 50-foot space</p>
+				</div>
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">5,000 lb cart rotation with one-hand operation</p>
+				</div>
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">Dual-level carts for simultaneous part processing</p>
+				</div>
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">Heated carts for composite curing during transport</p>
+				</div>
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">Side pin carts eliminating concrete work</p>
+				</div>
+				<div style="background: #F8F9FA; padding: 24px; border-radius: 8px;">
+					<p style="color: #6C757D; font-size: 15px;">Vertical lift systems for ergonomic positioning</p>
+				</div>
+			</div>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529;">So far, there has not been an application we couldn't tackle.</p>
+			<p style="margin-top: 16px;"><a href="/towline/custom-designs/" style="color: #FF6B35; font-weight: 600; text-decoration: none; font-size: 16px;">View Custom Designs →</a></p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Get Your Custom Towline Solution"
+		description="Tell us about your assembly or finishing operation. We'll design a custom system that solves your specific challenges."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'Call (502) 213-3865', href: 'tel:5022133865' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 0 0 16px;
+	}
+
+	section div[style*="grid-template-columns"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 24px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+
+		iframe {
+			height: 250px !important;
+		}
+	}
+</style>

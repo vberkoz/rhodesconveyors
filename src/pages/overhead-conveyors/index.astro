@@ -1,0 +1,219 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GradientHero from '../../components/GradientHero.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<Layout 
+	title="Overhead Conveyor Systems | RSI" 
+	description="RSI overhead conveyors free up floor space. Monorail Enclosed Track (500 lbs), I-Beam (6,800 lbs), Rhodes Highline (1,000 lbs). Power & Free functionality. Custom-designed systems."
+>
+	<GradientHero 
+		title="Free Up Floor Space with Overhead Transport"
+		subtitle="Move products above your production floor. Handle 500 to 6,800 lbs per load bar with Power & Free functionality"
+	/>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 24px;">Free Up Floor Space with Overhead Transport</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 24px;">RSI overhead conveyors move products above your production floor, eliminating forklift traffic and freeing valuable space for workstations and material flow. Choose from three systems based on load capacity and contamination control needs.</p>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px;">Handle from 500 lbs (Monorail Enclosed Track) to 6,800 lbs (I-Beam) per load bar. All systems feature Power & Free functionality for independent carrier control.</p>
+			<img src="/highline2.jpg" alt="RSI Overhead Conveyor Systems" style="width: 75%; margin: 0 auto; display: block; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Overhead Transport = More Production Space</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+				<div>
+					<p style="margin-bottom: 24px;">Floor space is expensive. Every square foot occupied by conveyors is space you can't use for assembly, material staging, or equipment.</p>
+					<h3>Overhead Conveyors Solve This:</h3>
+					<ul class="checkmark-list">
+						<li>Products move above the production floor</li>
+						<li>Workers access products from below</li>
+						<li>No floor obstructions or trip hazards</li>
+						<li>Eliminate forklift traffic in production areas</li>
+						<li>Free up space for value-added operations</li>
+					</ul>
+					<h3>Real Impact:</h3>
+					<ul class="checkmark-list">
+						<li>Reclaim 30-40% of floor space vs. floor conveyors</li>
+						<li>Reduce forklift accidents and product damage</li>
+						<li>Improve workflow efficiency</li>
+						<li>Cleaner operation (elevated above floor debris)</li>
+					</ul>
+					<p style="margin-top: 24px; font-style: italic; color: #6C757D;">Overhead conveyance isn't just about moving products—it's about optimizing your entire facility layout.</p>
+				</div>
+				<div>
+					<img src="/highline2.jpg" alt="Overhead conveyor benefits" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<ProductGrid
+		title="Overhead Conveyor Systems"
+		subtext="Choose based on load capacity and contamination control requirements"
+		products={[
+			{
+				image: '/stevesnsons-1.png',
+				title: 'Monorail Enclosed Track',
+				description: 'Zero contamination for finishing. Fully enclosed chain and trolley system with no exposed moving parts. Zero oil drips onto products below. Perfect for powder coating, paint lines, and light assembly where contamination control is critical.',
+				features: ['Up to 500 lbs per carrier', '80%+ reduction in finish defects', '2-3x longer life in corrosive environments', 'Protected from harsh chemicals', 'Simple, low-maintenance design'],
+				link: '/overhead-conveyors/monorail-enclosed-track/'
+			},
+			{
+				image: '/ibeam.jpg',
+				title: 'Power & Free I-Beam',
+				description: 'Heavy-duty industry standard. Built with 3", 4", or 6" I-beam construction for maximum load capacity. Proven 20+ year service life in automotive, aerospace, and heavy manufacturing applications.',
+				features: ['Up to 6,800 lbs per load bar', 'Power & free functionality', 'Accumulation and switching', 'Standard design with available parts', 'Maximum overhead capacity'],
+				link: '/overhead-conveyors/power-free-i-beam/'
+			},
+			{
+				image: '/highline2.jpg',
+				title: 'Rhodes Highline',
+				description: 'Patent-pending dripless design. Unique top-open enclosed track handles up to 1,000 lbs while keeping oil and debris contained. HMI control with real-time data and advanced features for complex operations.',
+				features: ['Up to 1,000 lbs per load bar', 'Dripless top-open enclosed track', '2-foot minimum turn radius', 'HMI control with remote monitoring', '90%+ reduction in defects'],
+				link: '/overhead-conveyors/rhodes-highline/'
+			}
+		]}
+	/>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1200px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 48px; text-align: center;">Which Overhead System Do You Need?</h2>
+			<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px;">
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">By Load Capacity</h3>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Light Loads (up to 500 lbs):</p>
+						<p style="color: #6C757D; margin-bottom: 4px;">→ Monorail Enclosed Track</p>
+						<p style="color: #6C757D; font-size: 14px;">Best for finishing operations where contamination control matters more than capacity.</p>
+					</div>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Medium Loads (500-1,000 lbs):</p>
+						<p style="color: #6C757D; margin-bottom: 4px;">→ Rhodes Highline</p>
+						<p style="color: #6C757D; font-size: 14px;">Best when you need both capacity and contamination control, plus advanced features.</p>
+					</div>
+					<div>
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Heavy Loads (1,000-6,800 lbs):</p>
+						<p style="color: #6C757D; margin-bottom: 4px;">→ Power & Free I-Beam</p>
+						<p style="color: #6C757D; font-size: 14px;">Best for maximum capacity and proven heavy-duty performance.</p>
+					</div>
+				</div>
+				<div style="background: #F8F9FA; padding: 32px; border-radius: 8px;">
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">By Priority</h3>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Contamination Control:</p>
+						<p style="color: #6C757D; font-size: 14px;">1. Monorail (zero contamination)<br>2. Highline (dripless design)<br>3. I-Beam (exposed chain)</p>
+					</div>
+					<div style="margin-bottom: 24px;">
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Load Capacity:</p>
+						<p style="color: #6C757D; font-size: 14px;">1. I-Beam (6,800 lbs)<br>2. Highline (1,000 lbs)<br>3. Monorail (500 lbs)</p>
+					</div>
+					<div>
+						<p style="font-weight: 600; color: #002147; margin-bottom: 8px;">Space Constraints:</p>
+						<p style="color: #6C757D; font-size: 14px;">1. Highline (2-foot turns)<br>2. Monorail (compact profile)<br>3. I-Beam (larger radius)</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: #F8F9FA;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">Power & Free Functionality Across All Systems</h2>
+			<p style="font-size: 18px; line-height: 1.8; color: #212529; margin-bottom: 40px; text-align: center;">All RSI overhead conveyors include Power & Free operation for maximum production flexibility</p>
+			<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;">
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Independent Control</h3>
+					<p style="color: #6C757D; font-size: 15px;">Stop individual carriers at workstations without stopping the entire line</p>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Accumulation Zones</h3>
+					<p style="color: #6C757D; font-size: 15px;">Queue carriers before and after workstations to buffer between cycle times</p>
+				</div>
+				<div style="text-align: center;">
+					<h3 style="font-size: 20px; color: #002147; margin-bottom: 16px;">Versatile Layouts</h3>
+					<p style="color: #6C757D; font-size: 15px;">Straight runs, curves, elevation changes, and multiple routing options</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="padding: 80px 20px; background: white;">
+		<div style="max-width: 1000px; margin: 0 auto;">
+			<h2 style="font-size: 36px; color: #002147; margin-bottom: 32px; text-align: center;">Overhead vs. Floor: Which Is Right?</h2>
+			<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+				<div>
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose Overhead When:</h3>
+					<ul class="checkmark-list">
+						<li>Floor space is limited or expensive</li>
+						<li>Forklift traffic conflicts with conveyors</li>
+						<li>Multi-level facility layout</li>
+						<li>Finishing operations (keeps products elevated)</li>
+						<li>Loads under 6,800 lbs per carrier</li>
+						<li>Cleaner operation needed (above floor debris)</li>
+					</ul>
+				</div>
+				<div>
+					<h3 style="font-size: 24px; color: #002147; margin-bottom: 24px;">Choose Floor (Towline) When:</h3>
+					<ul class="checkmark-list">
+						<li>Loads exceed 6,800 lbs</li>
+						<li>Workers need all-around access to products</li>
+						<li>Cart rotation required (360°)</li>
+						<li>Floor space available</li>
+						<li>Heavy assembly operations</li>
+						<li>Maximum load capacity needed (up to 5,000 lbs per cart)</li>
+					</ul>
+				</div>
+			</div>
+			<p style="text-align: center; margin-top: 40px; font-size: 18px; color: #6C757D;">Both systems offer Power & Free functionality and custom engineering. The choice depends on your facility layout, load requirements, and access needs.</p>
+			<p style="text-align: center; margin-top: 16px;"><a href="/products" style="color: #FF6B35; font-weight: 600; text-decoration: none; font-size: 16px;">Compare All Systems →</a></p>
+		</div>
+	</section>
+
+	<CTASection
+		title="Get Your Custom Overhead Solution"
+		description="Tell us about your overhead transport needs. We'll design a system that maximizes your floor space and production efficiency."
+		primaryCta={{ text: 'Request a Quote', href: '/contact-us' }}
+		secondaryCta={{ text: 'Call (502) 213-3865', href: 'tel:5022133865' }}
+	/>
+</Layout>
+
+<style>
+	h3 {
+		font-size: 24px;
+		color: #002147;
+		margin: 0 0 16px;
+	}
+
+	section div[style*="grid-template-columns"] {
+		display: grid;
+	}
+
+	@media (max-width: 1023px) {
+		section div[style*="grid-template-columns: 1fr 1fr"],
+		section div[style*="grid-template-columns: repeat(2, 1fr)"],
+		section div[style*="grid-template-columns: repeat(3, 1fr)"] {
+			grid-template-columns: 1fr !important;
+			gap: 32px !important;
+		}
+	}
+
+	@media (max-width: 767px) {
+		h2 {
+			font-size: 28px !important;
+		}
+
+		h3 {
+			font-size: 20px;
+		}
+
+		section {
+			padding: 40px 16px !important;
+		}
+	}
+</style>

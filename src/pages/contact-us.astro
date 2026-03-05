@@ -1,0 +1,196 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import ContactForm from '../components/ContactForm.astro';
+import ContactInfo from '../components/ContactInfo.astro';
+import ProcessGrid from '../components/ProcessGrid.astro';
+import FAQSection from '../components/FAQSection.astro';
+import TrustBar from '../components/TrustBar.astro';
+import CTASection from '../components/CTASection.astro';
+import { MessageCircle, ClipboardList, FileText } from 'lucide-astro';
+
+const projectTypes = [
+	{ value: 'overhead', label: 'Overhead Conveyor System' },
+	{ value: 'floor-tow', label: 'Floor Tow Line Conveyor' },
+	{ value: 'assembly', label: 'Assembly Line System' },
+	{ value: 'finishing', label: 'Finishing Line System' },
+	{ value: 'material-handling', label: 'Material Handling System' },
+	{ value: 'upgrade', label: 'System Upgrade/Expansion' },
+	{ value: 'parts', label: 'Replacement Parts' },
+	{ value: 'service', label: 'Service & Maintenance' },
+	{ value: 'general', label: 'General Inquiry' }
+];
+
+const industries = [
+	{ value: 'automotive', label: 'Automotive & Aerospace' },
+	{ value: 'furniture', label: 'Furniture & Cabinetry' },
+	{ value: 'composites', label: 'Composites & Plastics' },
+	{ value: 'food', label: 'Food & Beverage' },
+	{ value: 'military', label: 'Military & Defense' },
+	{ value: 'farm', label: 'Farm Equipment' },
+	{ value: 'foundry', label: 'Foundry & Metal Finishing' },
+	{ value: 'industrial', label: 'General Industrial' },
+	{ value: 'other', label: 'Other' }
+];
+
+const sources = [
+	{ value: 'google', label: 'Google Search' },
+	{ value: 'referral', label: 'Industry Referral' },
+	{ value: 'customer', label: 'Existing Customer' },
+	{ value: 'trade-show', label: 'Trade Show' },
+	{ value: 'linkedin', label: 'LinkedIn' },
+	{ value: 'other', label: 'Other' }
+];
+
+const processSteps = [
+	{
+		icon: MessageCircle,
+		title: 'WE RESPOND',
+		description: "We'll contact you within 24 hours to discuss your project requirements and answer initial questions."
+	},
+	{
+		icon: ClipboardList,
+		title: 'CONSULTATION',
+		description: 'Our engineering team will work with you to design a custom solution tailored to your specific application.'
+	},
+	{
+		icon: FileText,
+		title: 'CUSTOM QUOTE',
+		description: "You'll receive a detailed quote with specifications, timeline, and pricing for your custom conveyor system."
+	}
+];
+
+const faqs = [
+	{
+		question: 'How long does it take to get a quote?',
+		answer: 'We typically provide initial quotes within 3-5 business days after our consultation call. Complex projects may require additional time for custom engineering.'
+	},
+	{
+		question: 'Do you offer site visits for project assessment?',
+		answer: 'Yes! For larger projects, we can arrange on-site consultations to better understand your facility layout and requirements.'
+	},
+	{
+		question: 'What information should I include in my inquiry?',
+		answer: 'Please provide details about your application, product dimensions, production volume, facility layout constraints, and any specific challenges you\'re facing.'
+	},
+	{
+		question: 'Do you service existing conveyor systems?',
+		answer: 'Absolutely. We provide maintenance, upgrades, and replacement parts for RSI systems, as well as consultation for other conveyor systems.'
+	},
+	{
+		question: 'What industries do you serve?',
+		answer: 'We serve automotive, aerospace, furniture, cabinetry, composites, plastics, food & beverage, military, farm equipment, foundry, and general industrial applications.'
+	},
+	{
+		question: 'Can you handle international projects?',
+		answer: 'Yes! We have installations in the USA, Mexico, Sweden, and other countries worldwide.'
+	},
+	{
+		question: 'What makes RSI different from other conveyor manufacturers?',
+		answer: 'We\'re not a "me too" company. Our 23+ US patents represent proprietary technology you can\'t get anywhere else. Every system is custom-designed for your application.'
+	},
+	{
+		question: 'Do you offer financing options?',
+		answer: 'Please discuss financing options during your consultation. We can work with you to find the best solution for your budget.'
+	}
+];
+---
+
+<Layout 
+	title="Contact RSI | Get a Custom Conveyor Quote | (502) 213-3865"
+	description="Contact Rhodes Systems International for custom conveyor solutions. Call (502) 213-3865 or request a quote online. Expert consultation for your material handling needs."
+>
+	<PageHero 
+		title="Get Your Custom Conveyor Quote Today"
+		subtitle="Expert Consultation for Your Material Handling Needs"
+		backgroundImage="/inline2-1.jpg"
+		primaryCta={{ text: "Call Now: (502) 213-3865", href: "tel:+15022133865" }}
+		secondaryCta={{ text: "Fill Out Form Below", href: "#contact-form" }}
+	/>
+
+	<section class="contact-section">
+		<div class="container">
+			<div class="contact-grid">
+				<ContactForm 
+					title="Request a Quote or Consultation"
+					projectTypes={projectTypes}
+					industries={industries}
+					sources={sources}
+				/>
+				<ContactInfo 
+					phone="(502) 213-3865"
+					fax="(502) 213-0096"
+					email="kmiller@rsisystemsinc.net"
+					hours="Monday - Friday\n8:00 AM - 5:00 PM EST"
+					address={{
+						title: 'RSI HEADQUARTERS',
+						lines: ['9951 Bunsen Way, Suite B', 'Louisville, KY 40299']
+					}}
+					whyChoose={[
+						'60+ Years of Experience',
+						'23+ US Patents',
+						'1,200+ Systems Installed',
+						'Custom Solutions',
+						'Exceptional After-Sale Service'
+					]}
+					resources={[
+						{ text: 'View Our Products', href: '/products' },
+						{ text: 'Recent Projects', href: '/projects' },
+						{ text: 'About RSI', href: '/about' }
+					]}
+				/>
+			</div>
+		</div>
+	</section>
+
+	<ProcessGrid 
+		title="What Happens After You Contact Us?"
+		steps={processSteps}
+	/>
+
+	<FAQSection 
+		title="Frequently Asked Questions"
+		faqs={faqs}
+	/>
+
+	<TrustBar 
+		title="Trusted by Industry Leaders"
+		subtext="Join over 1,200 satisfied customers worldwide who trust RSI for their conveyor systems"
+		clients={['Daimler', 'Mercedes', 'Volvo', 'Trane', 'MasterBrand', 'SpiritAero']}
+	/>
+
+	<CTASection 
+		title="Ready to Transform Your Production Line?"
+		description="Let's discuss how RSI's patented conveyor systems can solve your material handling challenges."
+		primaryCta={{ text: "Call Us Now: (502) 213-3865", href: "tel:+15022133865" }}
+		secondaryCta={{ text: "Request a Quote", href: "#contact-form" }}
+	/>
+</Layout>
+
+<style>
+	.contact-section {
+		padding: 80px 20px;
+		background: white;
+	}
+
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 60% 40%;
+		gap: 64px;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (max-width: 1023px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+			gap: 48px;
+		}
+	}
+
+	@media (max-width: 767px) {
+		.contact-section {
+			padding: 40px 16px;
+		}
+	}
+</style>
